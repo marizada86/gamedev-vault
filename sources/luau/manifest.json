@@ -1,0 +1,563 @@
+{
+  "upstream": {
+    "repo": "luau-lang/site",
+    "commit": "6bf9416e51eb1ef53f8161ddb31265c4719a26ae",
+    "studio_version": null
+  },
+  "retrieved": "2026-12-18",
+  "scope": "A",
+  "license": "MIT",
+  "generator": "tools/sync.cjs (adapter luau-md)",
+  "file_count": 61,
+  "files": [
+    {
+      "path": "INDEX.md",
+      "upstream": null,
+      "blob_sha1": null,
+      "upstream_sha256": null,
+      "output_sha256": "3a950c8ebeb804e4e7ba0ae8d6c5f5a3f53d2c9ae4cb34c2a70ab7cb0c4761a6",
+      "kind": "map",
+      "modified": false
+    },
+    {
+      "path": "curated/README.md",
+      "upstream": null,
+      "blob_sha1": null,
+      "upstream_sha256": null,
+      "output_sha256": "df163472fc1d49eab7b561cd919b7bf8e314a13c77b7ac63e727cba9a959edee",
+      "kind": "curated",
+      "modified": false
+    },
+    {
+      "path": "docs/getting-started/compatibility.md",
+      "upstream": "src/content/docs/getting-started/compatibility.md",
+      "blob_sha1": "a6fd8716df9098f29adba59f83dea4a129994262",
+      "upstream_sha256": "f5159a54aa23cbfe43dc4ebd6a1b2a9c0f6091fead18a7271e8497f8449acf89",
+      "output_sha256": "e3ac78905807603ce918c3240c1859b125c6ebb4df44d225360c40a791cc271e",
+      "kind": "guide",
+      "modified": true
+    },
+    {
+      "path": "docs/getting-started/intro.md",
+      "upstream": "src/content/docs/getting-started/intro.md",
+      "blob_sha1": "2166aacab0b69dd24028276f0c986ba90d3b3b15",
+      "upstream_sha256": "bba15cd9312c9f3fbc8fecf7f0dc9e5f75815f55249ba0d52cae4dddc1ee89d1",
+      "output_sha256": "a0f5851747bb35d122d2332861cc662332ed94f33205ce09a161097d01cf076e",
+      "kind": "guide",
+      "modified": true
+    },
+    {
+      "path": "docs/getting-started/lint.md",
+      "upstream": "src/content/docs/getting-started/lint.md",
+      "blob_sha1": "88aeaa65049881f40772ce2733a42d418216d88c",
+      "upstream_sha256": "94fc8816767a0d9cb50d0a9ec082484aa59cc77c1d3ef495b9eb980ec03745e0",
+      "output_sha256": "35136ed196c6ed981fb3d8c38f020af1240bbf77466c473cc103136470f63a75",
+      "kind": "guide",
+      "modified": true
+    },
+    {
+      "path": "docs/getting-started/syntax.md",
+      "upstream": "src/content/docs/getting-started/syntax.md",
+      "blob_sha1": "e23cec3eedaae7af02bf8a85af58117f925124c7",
+      "upstream_sha256": "911022280bfbcc4aecf53c6b8358fbb50e87fb48228b20d029d5a36a0565aa22",
+      "output_sha256": "3b27d18d0d87b54f5e1f62aef64eedf26e0b2be206ecd64fe21b8f7bf970cc25",
+      "kind": "guide",
+      "modified": true
+    },
+    {
+      "path": "docs/getting-started/why.md",
+      "upstream": "src/content/docs/getting-started/why.md",
+      "blob_sha1": "d8a16f8c70a9c52e0552a127937a469839b97f6e",
+      "upstream_sha256": "21abb8d00eb965900db9860e452bfa7f05198a41c38d0ee01b46c38615636a04",
+      "output_sha256": "213916864bd8e370ad0ffa8daaa8c32434eff7a02f6fe5784e32d8d9fc0181af",
+      "kind": "guide",
+      "modified": true
+    },
+    {
+      "path": "docs/guides/performance.md",
+      "upstream": "src/content/docs/guides/performance.md",
+      "blob_sha1": "de833cef5a5d6f7282107649f3e277e33505a2de",
+      "upstream_sha256": "55d499971f2e9c2ed6a2016c95f4b9737a28118f0f73227c0dc9c5adaf9d630e",
+      "output_sha256": "5ed5eca73e6171e72a68303f7d2de3289faece4f8215e38c12ce6eeb95b06eeb",
+      "kind": "guide",
+      "modified": true
+    },
+    {
+      "path": "docs/guides/profile.md",
+      "upstream": "src/content/docs/guides/profile.md",
+      "blob_sha1": "58ca6181e42888fbc3db5a8ea0f6771dbdd60dec",
+      "upstream_sha256": "71c0375388b3cca1d94f7dd77d7323f2cfd405b38d94b4c3d0f79dd1815c5a5d",
+      "output_sha256": "896f3cf4537e6a6c05a8de0a81b0f40a7fe03530f2cab0bd8c359ce6169810cd",
+      "kind": "guide",
+      "modified": true
+    },
+    {
+      "path": "docs/guides/sandbox.md",
+      "upstream": "src/content/docs/guides/sandbox.md",
+      "blob_sha1": "50cf720b39f24ed7d9de577f65957b270eca384b",
+      "upstream_sha256": "2ea1dfc05e1a193fb8a108a67804f59f508454357a7698502d064cd6e5c47f6a",
+      "output_sha256": "a40d09b5e25e872d7d6f231a01145bf00be42c418cf11d4135bfaaad869a5a1a",
+      "kind": "guide",
+      "modified": true
+    },
+    {
+      "path": "docs/news/2019-11-11-luau-recap-november-2019.md",
+      "upstream": "src/content/news/2019-11-11-luau-recap-november-2019.md",
+      "blob_sha1": "807ad66c6d07407cbe308388ed9773f05c9bdcb6",
+      "upstream_sha256": "64d6aba3ac46cdbfcfccbd193ce53817dfc0695f7c9ca11e8463276ae99fc0ef",
+      "output_sha256": "7b13b441b85da265af58d1e103662abfc55668aa6d5eca5747192fc09a1adc25",
+      "kind": "news",
+      "modified": true
+    },
+    {
+      "path": "docs/news/2020-01-16-luau-type-checking-beta.md",
+      "upstream": "src/content/news/2020-01-16-luau-type-checking-beta.md",
+      "blob_sha1": "eee4090bb1d5fc7f5d24faf8f1ee0d16b01a788e",
+      "upstream_sha256": "cf85e9495f78e7592390488ee7689e9403bcd34864ff2715a45f208897ea7aa0",
+      "output_sha256": "9089dd26a229cca4ce04f06f965f5553b66b24199c1fb9825dffdda2f85d7d99",
+      "kind": "news",
+      "modified": true
+    },
+    {
+      "path": "docs/news/2020-02-25-luau-recap-february-2020.md",
+      "upstream": "src/content/news/2020-02-25-luau-recap-february-2020.md",
+      "blob_sha1": "9a367c90b5c69e574d336cce3b0e92296fdcb9ea",
+      "upstream_sha256": "a000099247e8e3302a7d2f2f3c5be4deb296024b1457da6ed8cb378d814fb323",
+      "output_sha256": "459afa89f7fbaf2ed50b22f3a94a4349e8002865a037ef18cb988207fe923b9f",
+      "kind": "news",
+      "modified": true
+    },
+    {
+      "path": "docs/news/2020-05-18-luau-recap-may-2020.md",
+      "upstream": "src/content/news/2020-05-18-luau-recap-may-2020.md",
+      "blob_sha1": "6b944e61a2600ef276814cf7689a6d1269551f25",
+      "upstream_sha256": "34898f999c330f760d787c26f2b9e99c530204426e24cb196e09d31a9eb9c782",
+      "output_sha256": "240e5b21520007ce96babcdcf62f7b0e2292656594be2b0a2cfff60d83ca25f8",
+      "kind": "news",
+      "modified": true
+    },
+    {
+      "path": "docs/news/2020-06-20-luau-recap-june-2020.md",
+      "upstream": "src/content/news/2020-06-20-luau-recap-june-2020.md",
+      "blob_sha1": "dcc4da7cff418857a66ad6dbcdec5fc950073e13",
+      "upstream_sha256": "18397f7f7f3ceb9421efc1bd41ee9738bf2314f58c13838355f5f4534fe0ded2",
+      "output_sha256": "8d1c1b3fe13afcde593f8910f857a5b7c0a9ae97d90aa7e3e39a1c7667d4c32a",
+      "kind": "news",
+      "modified": true
+    },
+    {
+      "path": "docs/news/2020-08-11-luau-recap-august-2020.md",
+      "upstream": "src/content/news/2020-08-11-luau-recap-august-2020.md",
+      "blob_sha1": "1fcef475d26c6e48e13774fd7cbd83a2e9717006",
+      "upstream_sha256": "51b391bcb0f924bef0f3352b5c8b67480b927385f485fa80be8f4dc0dd76c48a",
+      "output_sha256": "ea3343f9aa2faf70a0a65c21c3e4cefa8a57901354f168dcf40eef20553c6d43",
+      "kind": "news",
+      "modified": true
+    },
+    {
+      "path": "docs/news/2020-10-30-luau-recap-october-2020.md",
+      "upstream": "src/content/news/2020-10-30-luau-recap-october-2020.md",
+      "blob_sha1": "1c8d8558506c6f93d69a4c8fdd95faa3e3c57af8",
+      "upstream_sha256": "352bba2c390286b1fdfbac0d7daea00dcd280641d5bf41a39172ce12a846c8f9",
+      "output_sha256": "6359efc40e9192aee6076aa9eb381d5c6df6eb1cdd8d58e943adc0bdcf31174f",
+      "kind": "news",
+      "modified": true
+    },
+    {
+      "path": "docs/news/2020-11-19-luau-type-checking-release.md",
+      "upstream": "src/content/news/2020-11-19-luau-type-checking-release.md",
+      "blob_sha1": "864ae04a09e08a652ae89eab16b036bcbff37646",
+      "upstream_sha256": "d948836ec6ef86505f406f2afe324a6b2b65cd658e876d5dc37e285aa6c08a5e",
+      "output_sha256": "664e87731b0882467dbaad97b108089fff2cd5c1830ca123f13acf1ec9aec4bb",
+      "kind": "news",
+      "modified": true
+    },
+    {
+      "path": "docs/news/2021-03-01-luau-recap-february-2021.md",
+      "upstream": "src/content/news/2021-03-01-luau-recap-february-2021.md",
+      "blob_sha1": "7b6a6a906fd104d1790c1311446269285a09ec7d",
+      "upstream_sha256": "d0d69332075f1e3b51d13acbb1dfe926ce6b3f36e1f233e20bf6e95b4256ee7e",
+      "output_sha256": "272ee67b61f4ed854572b15bbcf884344a36139de07915f02634e393c46b3901",
+      "kind": "news",
+      "modified": true
+    },
+    {
+      "path": "docs/news/2021-03-29-luau-recap-march-2021.md",
+      "upstream": "src/content/news/2021-03-29-luau-recap-march-2021.md",
+      "blob_sha1": "e59abc2f24e8394d736744ba8a013467c4b30d2f",
+      "upstream_sha256": "9c2ce564ef5f23d342e6e1a62e11b514c1f5ff288e3fa53f0668fc59d839a531",
+      "output_sha256": "83f962682d7d45562acf08baf473c7aba5558e8b0429384cef1fb8ee0d94ea5f",
+      "kind": "news",
+      "modified": true
+    },
+    {
+      "path": "docs/news/2021-04-30-luau-recap-april-2021.md",
+      "upstream": "src/content/news/2021-04-30-luau-recap-april-2021.md",
+      "blob_sha1": "2e3458ad239e4ae8ab86a41412264a80ac2ceee6",
+      "upstream_sha256": "7455ca92836d143cad8c4ee3a7169ed5eb9a48ddcd5eb47c764258792c8378aa",
+      "output_sha256": "638d3ff079a382979ba765247ba1846fd94bfc73e61aa68c9202e34b1900e866",
+      "kind": "news",
+      "modified": true
+    },
+    {
+      "path": "docs/news/2021-05-31-luau-recap-may-2021.md",
+      "upstream": "src/content/news/2021-05-31-luau-recap-may-2021.md",
+      "blob_sha1": "61476e66b597ce0bf553b6ce0fcb2988379013af",
+      "upstream_sha256": "d1aa887070c509b77e4af6b45279ed16ef0076e7e17d73347047d062751e9636",
+      "output_sha256": "0e6e0d2e2e1fde404f526e564de2fb5dc0944231e6ea7161a9e5f6ad16e3885a",
+      "kind": "news",
+      "modified": true
+    },
+    {
+      "path": "docs/news/2021-06-30-luau-recap-june-2021.md",
+      "upstream": "src/content/news/2021-06-30-luau-recap-june-2021.md",
+      "blob_sha1": "df71568c56078b8bde9b430efab00f89182b9be7",
+      "upstream_sha256": "f1c0fd672a6d54fea3043eb93af259b297ab44e1ed095881db033f42ddc9f351",
+      "output_sha256": "8cee8b26e2d58be331992f12c535125dc7576fd47f1ff331937325570f3227ff",
+      "kind": "news",
+      "modified": true
+    },
+    {
+      "path": "docs/news/2021-07-30-luau-recap-july-2021.md",
+      "upstream": "src/content/news/2021-07-30-luau-recap-july-2021.md",
+      "blob_sha1": "75bcf52f89b0562d1cadc99706bf8c3693c278c1",
+      "upstream_sha256": "41041d64e3e2a843649aec3559f1fc1a541f10da4474fed16cb915f9e47503bd",
+      "output_sha256": "ed2d0f1f30732c444d5d2e41fed679a6d2f1cf6b159ca197a3a75cf58e58b125",
+      "kind": "news",
+      "modified": true
+    },
+    {
+      "path": "docs/news/2021-08-31-luau-recap-august-2021.md",
+      "upstream": "src/content/news/2021-08-31-luau-recap-august-2021.md",
+      "blob_sha1": "8f8acdf2a3972be2170955e636790a5174faefcd",
+      "upstream_sha256": "fcc07a480d63add6bcb759b571c1073435f20b7a644ccf4cf073f604b4e77f4c",
+      "output_sha256": "07aad837ec2338a7b809a1af12c9282f17adb5140712c7c682e04de43a7f488f",
+      "kind": "news",
+      "modified": true
+    },
+    {
+      "path": "docs/news/2021-09-30-luau-recap-september-2021.md",
+      "upstream": "src/content/news/2021-09-30-luau-recap-september-2021.md",
+      "blob_sha1": "21ce8eea795cc244a960b0176d8387ffa3b4d4b5",
+      "upstream_sha256": "85153940fce3f571cb9a7e6c1143591b73e5fc9919bc6c5d0b5a19408e1832c4",
+      "output_sha256": "dc1334615d58987165dc95f3c48284bc064597957418368a8acd2ba2ad1031cb",
+      "kind": "news",
+      "modified": true
+    },
+    {
+      "path": "docs/news/2021-10-31-luau-recap-october-2021.md",
+      "upstream": "src/content/news/2021-10-31-luau-recap-october-2021.md",
+      "blob_sha1": "b26c1349ab761fc27cf0d6eea9d785730b04aea7",
+      "upstream_sha256": "fa4e03ef7e20e60a800ad62e8ad3529ae01f43073b567d6867e9cb8c4b5e8943",
+      "output_sha256": "184e9042c850b885a5881d11a7b2e8d41fcfc13a1170fd1e083ee57a9491bb7e",
+      "kind": "news",
+      "modified": true
+    },
+    {
+      "path": "docs/news/2021-11-03-luau-goes-open-source.md",
+      "upstream": "src/content/news/2021-11-03-luau-goes-open-source.md",
+      "blob_sha1": "d729fdb267774978506e7cd033bb86bcd860f54d",
+      "upstream_sha256": "00beb17e353edf7e39b0b88930eca8220f2c5ea4f9d45aaa66b6c12f8429cca1",
+      "output_sha256": "e05185eb900ca37e4538b30fd7915403d925db597a235a5452ba8b788c5c710f",
+      "kind": "news",
+      "modified": true
+    },
+    {
+      "path": "docs/news/2021-11-29-luau-recap-november-2021.md",
+      "upstream": "src/content/news/2021-11-29-luau-recap-november-2021.md",
+      "blob_sha1": "99f72773683841ae1b167194d3ddd7b9271f5aa5",
+      "upstream_sha256": "82aae186012a1c7ef929456b4d8ae228ae47a0572a808a1ab79e645054567b68",
+      "output_sha256": "eb8606e760101989706bc7946c3a8869ce1d955512a047541993b5c6a91bdc1c",
+      "kind": "news",
+      "modified": true
+    },
+    {
+      "path": "docs/news/2022-01-27-luau-recap-january-2022.md",
+      "upstream": "src/content/news/2022-01-27-luau-recap-january-2022.md",
+      "blob_sha1": "c1f9fa8e4430e63d9e7afa30d3b40729dea38731",
+      "upstream_sha256": "c6b81015bee401a7b2745a187f3439706bc6a3357fb1c24993a71ce12d68636c",
+      "output_sha256": "007f0fa9a43748f009865ee4f093d4cfb74746c13acabd83f293e47fd188bab8",
+      "kind": "news",
+      "modified": true
+    },
+    {
+      "path": "docs/news/2022-02-28-luau-recap-february-2022.md",
+      "upstream": "src/content/news/2022-02-28-luau-recap-february-2022.md",
+      "blob_sha1": "d651509dbdc75cd0e9781d43fd598326d2c59f96",
+      "upstream_sha256": "f6105ffb79feaea3a743ead2805a6d230a31453045203c4b7c59494efbfb363f",
+      "output_sha256": "017d8fe2e85da8096b4bba553e0132a713460b2d7d704bbc44313a09f14574b6",
+      "kind": "news",
+      "modified": true
+    },
+    {
+      "path": "docs/news/2022-03-31-luau-recap-march-2022.md",
+      "upstream": "src/content/news/2022-03-31-luau-recap-march-2022.md",
+      "blob_sha1": "b1a7f7034426a6e45cc1939d02031739680b85fd",
+      "upstream_sha256": "c16db48e971dd9a4fbb372a6c67e57bdc98ba4fba126bea7e509cb858e693a4f",
+      "output_sha256": "cad96946bc41b4544e494701aaac532cc4aab414bd40cfc1b5ba4b9fdac95e9f",
+      "kind": "news",
+      "modified": true
+    },
+    {
+      "path": "docs/news/2022-05-02-luau-recap-april-2022.md",
+      "upstream": "src/content/news/2022-05-02-luau-recap-april-2022.md",
+      "blob_sha1": "221fcc536fbcf12156f67251f05c461c1c113d78",
+      "upstream_sha256": "ca85f8aa9843b05d4a4bff3ab5a8342e730c176ed00c78737e683da9466f6e05",
+      "output_sha256": "3891cbce0a51ea80c71118b8116d63d5d4591fb32a2cc75ffe3aff9ecaa3a3f2",
+      "kind": "news",
+      "modified": true
+    },
+    {
+      "path": "docs/news/2022-06-01-luau-recap-may-2022.md",
+      "upstream": "src/content/news/2022-06-01-luau-recap-may-2022.md",
+      "blob_sha1": "fcf326ea9269980134efae0c78d2ec1006682e5e",
+      "upstream_sha256": "9c0c42fdd2464df705d6e1a5d544bcad970a2b9a1cf9f902dd7382e942813a93",
+      "output_sha256": "71ed47f319d477c2b5bc6b16d1200c18cabae3dbb83d2a2e62409216638395ca",
+      "kind": "news",
+      "modified": true
+    },
+    {
+      "path": "docs/news/2022-07-07-luau-recap-june-2022.md",
+      "upstream": "src/content/news/2022-07-07-luau-recap-june-2022.md",
+      "blob_sha1": "2ed2dee8be3c080ae95733dd9685fd406fced680",
+      "upstream_sha256": "212e99c7ad3c37ead35e2b46ec568ae6fc974645a819beaa0f6322b0aacabe15",
+      "output_sha256": "f7e6e30cab876248de075b332ea908efcc2561fe0baddd2c039f74c36d22849a",
+      "kind": "news",
+      "modified": true
+    },
+    {
+      "path": "docs/news/2022-08-29-luau-recap-august-2022.md",
+      "upstream": "src/content/news/2022-08-29-luau-recap-august-2022.md",
+      "blob_sha1": "582d8c66e31da6bd38d93c62d6dec7b6614b5332",
+      "upstream_sha256": "bdd83859d9f343edc2e955235bf219da6bf34a6c35e5f0e3d9440b65bec8ea11",
+      "output_sha256": "5a5d535728a9269b35649a02932d8584a1dd570e39c47fd50ad9ad5c1c8e813f",
+      "kind": "news",
+      "modified": true
+    },
+    {
+      "path": "docs/news/2022-10-31-luau-semantic-subtyping.md",
+      "upstream": "src/content/news/2022-10-31-luau-semantic-subtyping.md",
+      "blob_sha1": "dfb83e3f8f671d2fb3b2edb8cb5227afc3152bd1",
+      "upstream_sha256": "8943932cdb17ff801b6f5ca62dbd8f009146de9a1ef9d5ef249cef7ba67b9c77",
+      "output_sha256": "dd02f9862d302428fe07f5561aff97a4b8855da2dbb3a08c150fa10172a3695c",
+      "kind": "news",
+      "modified": true
+    },
+    {
+      "path": "docs/news/2022-11-01-luau-recap-september-october-2022.md",
+      "upstream": "src/content/news/2022-11-01-luau-recap-september-october-2022.md",
+      "blob_sha1": "47d8cd79511ebd77ecace337a4ffedaec190a2e3",
+      "upstream_sha256": "540cb0f0f9db64ce096a995097734e41b9b01b57f2efd6653f3a3d869f8a48e8",
+      "output_sha256": "50da72d60c16172b9f1fb4138a19a8e3b9d4d3a21103f8a5ace1c43527f39bcb",
+      "kind": "news",
+      "modified": true
+    },
+    {
+      "path": "docs/news/2022-11-04-luau-origins-and-evolution.md",
+      "upstream": "src/content/news/2022-11-04-luau-origins-and-evolution.md",
+      "blob_sha1": "e5d3bb39bbb091d201e2460a6199a4e28cedeb00",
+      "upstream_sha256": "e360a1006ab8de3355963b91c85b805c8afde92b8a25c04daaa3d385efa83c80",
+      "output_sha256": "b184a140fef3b4f2ac213df2e0a01605e735531bc41d4d9ac96d95e7e808a550",
+      "kind": "news",
+      "modified": true
+    },
+    {
+      "path": "docs/news/2022-11-30-luau-recap-november-2022.md",
+      "upstream": "src/content/news/2022-11-30-luau-recap-november-2022.md",
+      "blob_sha1": "dc220d9f1d235210d6ca7b01e7bd487cf9e0f7b9",
+      "upstream_sha256": "ee815476e171838480d5055611385f0bce20138d519b13b1f17bb03e53efefbc",
+      "output_sha256": "afbebb272622e5e9acb5406eaeda16e1d45ceed4d21d70617cdf59188896703d",
+      "kind": "news",
+      "modified": true
+    },
+    {
+      "path": "docs/news/2023-02-02-luau-string-interpolation.md",
+      "upstream": "src/content/news/2023-02-02-luau-string-interpolation.md",
+      "blob_sha1": "a53f97a949b3aa6b3b6cb20afd78e3ef2922bd4b",
+      "upstream_sha256": "576ca79dbe7dd57d0fd913244b77ca771d82a7741f56b43bfac44cdd65c6f334",
+      "output_sha256": "07feecad479cc40c600c4acf6931b6d4bf87a1ccbb0b21bbb3243b5cecc16636",
+      "kind": "news",
+      "modified": true
+    },
+    {
+      "path": "docs/news/2023-03-31-luau-recap-march-2023.md",
+      "upstream": "src/content/news/2023-03-31-luau-recap-march-2023.md",
+      "blob_sha1": "376175dcc6ac44ce56016b5d887341d5e24e9115",
+      "upstream_sha256": "8b00a92865c035530eebb62a86d22f78becf53bc083bb2d9358f9efe790f76ed",
+      "output_sha256": "feaaf4c39c66e4ff285f2262935d2a3ea2ffd3ad0eef12af199a38ff0eba9547",
+      "kind": "news",
+      "modified": true
+    },
+    {
+      "path": "docs/news/2023-07-28-luau-recap-july-2023.md",
+      "upstream": "src/content/news/2023-07-28-luau-recap-july-2023.md",
+      "blob_sha1": "4a6378fc35e930a887331e8bcaaaa1a06d0cc913",
+      "upstream_sha256": "f0d6d989de5a5a33c3d3c1e56d28baf590b03b939802d8f9ae002e4e4e135a67",
+      "output_sha256": "b486e57c6fef7933f173ac9fe438bf4f30d17eca33489a84b32ebf72dcf44965",
+      "kind": "news",
+      "modified": true
+    },
+    {
+      "path": "docs/news/2023-11-01-luau-recap-october-2023.md",
+      "upstream": "src/content/news/2023-11-01-luau-recap-october-2023.md",
+      "blob_sha1": "1304114597614830e4861a1e7f6d9f04c1f2ca06",
+      "upstream_sha256": "dec2b92a3bc5a85280b7eac99dfed86649797f06f23d2fb7c474aacba881c51c",
+      "output_sha256": "aae8515466ea561a33126682c83588c72e253f62dff09188558be614e86cf80e",
+      "kind": "news",
+      "modified": true
+    },
+    {
+      "path": "docs/news/2024-07-23-luau-recap-july-2024.md",
+      "upstream": "src/content/news/2024-07-23-luau-recap-july-2024.md",
+      "blob_sha1": "f42aaedb525e2728ef2d96b3161283f3a488016f",
+      "upstream_sha256": "dc8c843a27bbb8eedc175ad288880785b9a2c92d22e219c598c66edde96a8a05",
+      "output_sha256": "3556746b226d3fd4edfd15bb9ea0f2a5cf691cd39cfb1a1832bc8297c13b10fe",
+      "kind": "news",
+      "modified": true
+    },
+    {
+      "path": "docs/news/2025-12-19-luau-recap-runtime-2025.md",
+      "upstream": "src/content/news/2025-12-19-luau-recap-runtime-2025.md",
+      "blob_sha1": "001e7ce61f76d23dfdca57a5baf66d088bce699b",
+      "upstream_sha256": "5bb8eeeea3ce0bc66fbded7ab232454bc4780af54acde7cab98ee5abc1e7da60",
+      "output_sha256": "9dbc7d9e004e38a54caab0d88f3e68c5bd6ac62ace758c8e39dfb67c13c65919",
+      "kind": "news",
+      "modified": true
+    },
+    {
+      "path": "docs/reference/api.md",
+      "upstream": "src/content/docs/reference/api.md",
+      "blob_sha1": "022ac8f6221f6ce3f1741044838fa88567194d58",
+      "upstream_sha256": "8c5add29730c292e89e81f7de000aec0e926b4020ac0f0cd609a59ec63cbb773",
+      "output_sha256": "7049383b4538d6c5394821220e490a3d7735509b108b14a7e2327512a5aa0960",
+      "kind": "guide",
+      "modified": true
+    },
+    {
+      "path": "docs/reference/attributes.md",
+      "upstream": "src/content/docs/reference/attributes.md",
+      "blob_sha1": "c0c6eb7231f60612227ae609945245e8c270b613",
+      "upstream_sha256": "5e2bbcda098e696f031536ef399fb22846167b81d388fa37636f05979104dd0e",
+      "output_sha256": "9da8326992370415541d0acdb42c20d7c1359e818facf8df0e984a9eb6fae53b",
+      "kind": "guide",
+      "modified": true
+    },
+    {
+      "path": "docs/reference/grammar.md",
+      "upstream": "src/content/docs/reference/grammar.md",
+      "blob_sha1": "636ed33701402eb50615d0ee90ee44183eb772b4",
+      "upstream_sha256": "aff12c4d9766842a913672279c43eb6d88200331c52b0232e515da9ef057d919",
+      "output_sha256": "24a52aac7f62fa533a6d53e2ce1e7a268889acda68a4dd67dbece5285285d647",
+      "kind": "guide",
+      "modified": true
+    },
+    {
+      "path": "docs/reference/library.md",
+      "upstream": "src/content/docs/reference/library.md",
+      "blob_sha1": "30e59719f915baf6579bd29a94517e7fb0aa57b7",
+      "upstream_sha256": "444c5f1798beda97840f578038a3c33e3710b32a61e47eeaeff8e34c7fe8d2b1",
+      "output_sha256": "7fce834aa52d6bddb330bf38dd33d33a1a656e50a002de02d25b0514eecd17d6",
+      "kind": "guide",
+      "modified": true
+    },
+    {
+      "path": "docs/reference/types-library.md",
+      "upstream": "src/content/docs/reference/types-library.md",
+      "blob_sha1": "606fec01eada9ad18d8e03ffbcc7a4500baa66cb",
+      "upstream_sha256": "4f9b6901ae03905f33ea092920d9f6f6f62f9a764d00358970da574facfbc6ff",
+      "output_sha256": "5ff43dc7a877dc1614fdbb62772be4d2c12ee9dcb7596c680b8260342593bd18",
+      "kind": "guide",
+      "modified": true
+    },
+    {
+      "path": "docs/types/basic-types.md",
+      "upstream": "src/content/docs/types/basic-types.md",
+      "blob_sha1": "29a08d87855112130608523aa6b161e33935167f",
+      "upstream_sha256": "1d6880e80205d9a849cfc802861c677b9acf7d5f5e89507e39025d0fc66f49b9",
+      "output_sha256": "7bac1a30f638687869702d4890aeec3207931831629a0f37c1f950ddcefb5475",
+      "kind": "guide",
+      "modified": true
+    },
+    {
+      "path": "docs/types/considerations.md",
+      "upstream": "src/content/docs/types/considerations.md",
+      "blob_sha1": "33c01b3d2d5be11e9c7b9b0a07e8b5f45b54d805",
+      "upstream_sha256": "7997bc8c2c0c70ba663139ddef2f5f81a11b8fb01648dd3f1ade9ed62c5e017a",
+      "output_sha256": "d126183040c322755e08b6c139b80080302b1aac7b5730ff8b1b4e2a83e211fc",
+      "kind": "guide",
+      "modified": true
+    },
+    {
+      "path": "docs/types/generics.md",
+      "upstream": "src/content/docs/types/generics.md",
+      "blob_sha1": "eddc0331ffe25a4af3db063f78d992a6c126b5b8",
+      "upstream_sha256": "c7d5ddee4c72b0afdd22b64203ec2a21c6bb8223e38e89b4ea7dd0b3f5fe62f3",
+      "output_sha256": "f357c891d9afebf85e7fe61e08677aeae224c5171b650ee9cdbdf5e4af5098b4",
+      "kind": "guide",
+      "modified": true
+    },
+    {
+      "path": "docs/types/object-oriented-programs.md",
+      "upstream": "src/content/docs/types/object-oriented-programs.md",
+      "blob_sha1": "a21033dbf69ccbc53f99bb1ef4707965aaeaa1d6",
+      "upstream_sha256": "8480d692f4599e9b52119f41b96d4eaf0c98311c174ae5fb96cd31b2e8403945",
+      "output_sha256": "f7ab2a50664b59df06a5fc660521fb2871dacbc32d1d8d2e7a646e3d082f6345",
+      "kind": "guide",
+      "modified": true
+    },
+    {
+      "path": "docs/types/overview.md",
+      "upstream": "src/content/docs/types/overview.md",
+      "blob_sha1": "3d4226ba1df342bc8c7af27292a3473a63236bc5",
+      "upstream_sha256": "4bdc289afc7ff9004aba3ba2245e2bc4ec9dccb5040d040e34f3b6d227e6461f",
+      "output_sha256": "084d544a5a09125beaf89b970ffe74ffc769988644e99227c805d182a49873eb",
+      "kind": "guide",
+      "modified": true
+    },
+    {
+      "path": "docs/types/refinements.md",
+      "upstream": "src/content/docs/types/refinements.md",
+      "blob_sha1": "66e755e04b51ef4df47dcf7c37d13a2a512c6c4c",
+      "upstream_sha256": "5a89f1822f7be8d51a072b978fcc2bb9691ff29b02e35b6aea6154d65f97beb9",
+      "output_sha256": "db0de5899f6cd701b50e75761ea3eb733d4e698ab6374c6e1380482efe18fb30",
+      "kind": "guide",
+      "modified": true
+    },
+    {
+      "path": "docs/types/roblox-types.md",
+      "upstream": "src/content/docs/types/roblox-types.md",
+      "blob_sha1": "17f10749042f033a61e4bd94401daa5631eb672d",
+      "upstream_sha256": "90065e677af7329883a6e0a4a10f81fb8e0cbe2f6e8a252bf13f569cf8b15961",
+      "output_sha256": "ee16b9f7a2ceb3e5ef8b884872313145d359f1b1a196b119a4c746f748142a10",
+      "kind": "guide",
+      "modified": true
+    },
+    {
+      "path": "docs/types/tables.md",
+      "upstream": "src/content/docs/types/tables.md",
+      "blob_sha1": "439e169ae8cb4e1c8ec407f6eeca75b713917cbb",
+      "upstream_sha256": "3e4b7817dfc0c21f9828683f42f094407f1a3da1b6952fc4323b2ecefb7f4b38",
+      "output_sha256": "ee467fbde92271f2e12c69d14324d3fba4b9ebdf27ef071b39ad0127e78fbe9a",
+      "kind": "guide",
+      "modified": true
+    },
+    {
+      "path": "docs/types/type-functions.md",
+      "upstream": "src/content/docs/types/type-functions.md",
+      "blob_sha1": "3da01d235475a8fe18d206b18604c0cd9474a744",
+      "upstream_sha256": "06c0be4a0cf57bfe03be9fe579a6681b7605bfa2d9214f5c73ab110ca0aa09ae",
+      "output_sha256": "e4badc871a540cba0aaed0ba5b6cab8f69d4a12d75aec3a8b69fbaa9c23b3d6a",
+      "kind": "guide",
+      "modified": true
+    },
+    {
+      "path": "docs/types/unions-and-intersections.md",
+      "upstream": "src/content/docs/types/unions-and-intersections.md",
+      "blob_sha1": "2119a5cc59c10b3168dfbbb08cd0c5943cf809c6",
+      "upstream_sha256": "a6111275a65688038778f7bd17343abc4ce3343ebf160d5123b42d757d81cd24",
+      "output_sha256": "1cdcfb459e7ef4f86dc1324e7c5f8628d9a7c75f852a84f6fab93b8eb9d1a0ea",
+      "kind": "guide",
+      "modified": true
+    }
+  ]
+}

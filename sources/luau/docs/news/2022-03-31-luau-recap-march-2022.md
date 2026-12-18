@@ -1,0 +1,131 @@
+---
+title: "Recap: March 2022"
+tags:
+  - luau
+  - luau/news
+roles:
+  - miyazaki
+vault_kind: news
+vault_date: 2022-03-31
+vault_source: luau-lang/site
+vault_source_path: src/content/news/2022-03-31-luau-recap-march-2022.md
+vault_source_url: https://github.com/luau-lang/site/blob/6bf9416e51eb1ef53f8161ddb31265c4719a26ae/src/content/news/2022-03-31-luau-recap-march-2022.md
+vault_page_url: https://luau.org/news/2022-03-31-luau-recap-march-2022
+vault_commit: 6bf9416e51eb1ef53f8161ddb31265c4719a26ae
+vault_license: "MIT"
+vault_attribution: "Copyright (c) 2019-2026 Roblox Corporation; Copyright (c) 1994-2019 Lua.org, PUC-Rio"
+vault_retrieved: 2026-12-18
+vault_upstream_sha256: c16db48e971dd9a4fbb372a6c67e57bdc98ba4fba126bea7e509cb858e693a4f
+vault_modified: "frontmatter replaced by provenance block; body kept verbatim except local image links, replaced by an image-omitted marker"
+vault_unofficial: "Unofficial derivative; not affiliated with or endorsed by Roblox Corporation or the Luau project."
+---
+# Recap: March 2022
+
+## Singleton types
+
+We added support for singleton types! These allow you to use string or
+boolean literals in types. These types are only inhabited by the
+literal, for example if a variable `x` has type `"foo"`, then `x ==
+"foo"` is guaranteed to be true.
+
+Singleton types are particularly useful when combined with union types,
+for example:
+
+```luau
+type Animals = "Dog" | "Cat" | "Bird"
+```
+
+or:
+
+```luau
+type Falsey = false | nil
+```
+
+In particular, singleton types play well with unions of tables,
+allowing tagged unions (also known as discriminated unions):
+
+```luau
+type Ok<T> = { type: "ok", value: T }
+type Err<E> = { type: "error", error: E }
+type Result<T, E> = Ok<T> | Err<E>
+
+local result: Result<number, string> = ...
+if result.type == "ok" then
+    -- result :: Ok<number>
+    print(result.value)
+elseif result.type == "error" then
+    -- result :: Err<string>
+    error(result.error)
+end
+```
+
+The RFC for singleton types is https://github.com/Roblox/luau/blob/master/rfcs/syntax-singleton-types.md
+
+## Width subtyping
+
+A common idiom for programming with tables is to provide a public interface type, but to keep some of the concrete implementation private, for example:
+
+```luau
+type Interface = {
+    name: string,
+}
+
+type Concrete = {
+    name: string,
+    id: number,
+}
+```
+
+Within a module, a developer might use the concrete type, but export functions using the interface type:
+
+```luau
+type Interface = {
+    name: string,
+}
+
+type Concrete = {
+    name: string,
+    id: number,
+}
+
+local x: Concrete = {
+    name = "foo",
+    id = 123,
+}
+
+local function get(): Interface
+    return x
+end
+```
+
+Previously examples like this did not typecheck but now they do!
+
+This language feature is called *width subtyping* (it allows tables to get *wider*, that is to have more properties).
+
+The RFC for width subtyping is https://github.com/Roblox/luau/blob/master/rfcs/sealed-table-subtyping.md
+
+## Typechecking improvements
+
+ * Generic function type inference now works the same for generic types and generic type packs.
+ * We improved some error messages.
+ * There are now fewer crashes (hopefully none!) due to mutating types inside the Luau typechecker.
+ * We fixed a bug that could cause two incompatible copies of the same class to be created.
+ * Luau now copes better with cyclic metatable types (it gives a type error rather than hanging).
+ * Fixed a case where types are not properly bound to all of the subtype when the subtype is a union.
+ * We fixed a bug that confused union and intersection types of table properties.
+ * Functions declared as `function f(x : any)` can now be called as `f()` without a type error.
+
+## API improvements
+
+ * Implement `table.clone` which takes a table and returns a new table that has the same keys/values/metatable. The cloning is shallow - if some keys refer to tables that need to be cloned, that can be done manually by modifying the resulting table.
+
+## Debugger improvements
+
+ * Use the property name as the name of methods in the debugger.
+
+## Performance improvements
+
+ * Optimize table rehashing (~15% faster dictionary table resize on average)
+ * Improve performance of freeing tables (~5% lift on some GC benchmarks)
+ * Improve gathering performance metrics for GC.
+ * Reduce stack memory reallocation.

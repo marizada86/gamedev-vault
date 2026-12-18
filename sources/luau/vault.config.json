@@ -1,0 +1,18 @@
+{
+  "adapter": "luau-md",
+  "upstream": {
+    "repo": "luau-lang/site",
+    "commit": "6bf9416e51eb1ef53f8161ddb31265c4719a26ae",
+    "contentRoot": "src/content/",
+    "pageBase": "https://luau.org/",
+    "blobBase": "https://github.com/luau-lang/site/blob/"
+  },
+  "retrieved": "2026-12-18",
+  "licenseProse": "MIT",
+  "licenseCode": "MIT",
+  "attribution": "Copyright (c) 2019-2026 Roblox Corporation; Copyright (c) 1994-2019 Lua.org, PUC-Rio",
+  "roles": ["miyazaki"],
+  "scopes": {
+    "A": { "prefixes": ["src/content/docs/", "src/content/news/"], "extensions": [".md"] }
+  }
+}
