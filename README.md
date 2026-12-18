@@ -5,8 +5,9 @@ Public, unofficial Markdown snapshots of game-engine documentation, built to be 
 | Source | Upstream | Prose license | Status |
 |---|---|---|---|
 | [`sources/roblox/`](sources/roblox/README.md) | Roblox/creator-docs | CC BY 4.0 (+ MIT code samples) | published (1,377 files) |
-| [`sources/godot/`](sources/godot/README.md) | godotengine/godot-docs | CC BY 3.0 (+ MIT class reference) | in preparation |
-| [`sources/luau/`](sources/luau/README.md) | luau-lang/site | MIT | in preparation (local, not published) |
+| [`sources/godot/`](sources/godot/README.md) | godotengine/godot-docs | CC BY 3.0 (+ MIT class reference) | published (1,639 files) |
+| [`sources/luau/`](sources/luau/README.md) | luau-lang/site | MIT | published (61 files) |
+| [`sources/rojo/`](sources/rojo/README.md) | rojo-rbx/rojo.space | MIT | in preparation (local, not published) |
 
 Not affiliated with, endorsed by or sponsored by Roblox Corporation or the Godot Foundation. Licenses differ per source: read each `NOTICE.md` before reusing anything. This is not legal advice.
 

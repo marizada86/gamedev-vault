@@ -9,7 +9,7 @@ const names = k < 0 ? fs.readdirSync(path.join(REPO, 'sources')).filter(n => fs.
 const errors = [];
 const sha256 = b => crypto.createHash('sha256').update(b).digest('hex');
 function walk(d) { return fs.existsSync(d) ? fs.readdirSync(d, { withFileTypes: true }).flatMap(e => e.isDirectory() ? walk(path.join(d, e.name)) : [path.join(d, e.name)]) : []; }
-const LICENSE_CHECK = { roblox: [['LICENSE', /^Attribution 4\.0 International/, 'CC BY 4.0'], ['LICENSE-CODE', /Copyright \(c\) 2023 Roblox Corporation/, 'upstream MIT text']], luau: [['LICENSE', /^MIT License/, 'MIT text']], godot: [['LICENSE', /Attribution 3\.0 Unported/, 'CC BY 3.0'], ['LICENSE-CODE', /^MIT License|Permission is hereby granted/m, 'MIT text']] };
+const LICENSE_CHECK = { roblox: [['LICENSE', /^Attribution 4\.0 International/, 'CC BY 4.0'], ['LICENSE-CODE', /Copyright \(c\) 2023 Roblox Corporation/, 'upstream MIT text']], luau: [['LICENSE', /^MIT License/, 'MIT text']], rojo: [['LICENSE', /Permission is hereby granted/, 'MIT text']], godot: [['LICENSE', /Attribution 3\.0 Unported/, 'CC BY 3.0'], ['LICENSE-CODE', /^MIT License|Permission is hereby granted/m, 'MIT text']] };
 const summary = {};
 
 for (const name of names) {
@@ -34,7 +34,7 @@ for (const name of names) {
     if (x.kind !== 'curated' && x.kind !== 'map' && !fm.includes(m.upstream.commit)) errors.push(tag + 'commit not pinned in frontmatter: ' + x.path);
     if (!/^# /m.test(t)) errors.push(tag + 'no H1: ' + x.path);
   }
-  for (const p of ['INDEX.md', 'README.md', 'NOTICE.md', 'LICENSE', ...(name === 'luau' ? [] : ['LICENSE-CODE']), 'manifest.json', 'vault.config.json']) if (!fs.existsSync(path.join(ROOT, p))) errors.push(`${tag}required file missing: ${p}`);
+  for (const p of ['INDEX.md', 'README.md', 'NOTICE.md', 'LICENSE', ...(['luau', 'rojo'].includes(name) ? [] : ['LICENSE-CODE']), 'manifest.json', 'vault.config.json']) if (!fs.existsSync(path.join(ROOT, p))) errors.push(`${tag}required file missing: ${p}`);
   for (const [f, re, what] of LICENSE_CHECK[name] || []) if (fs.existsSync(path.join(ROOT, f)) && !re.test(fs.readFileSync(path.join(ROOT, f), 'utf8'))) errors.push(`${tag}${f} is not the ${what}`);
   let docLinks = 0, docMissing = 0;
   for (const p of onDisk) {

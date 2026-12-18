@@ -1,0 +1,131 @@
+{
+  "upstream": {
+    "repo": "rojo-rbx/rojo.space",
+    "commit": "8dbffe025b928e2ff62969b386813a88b5eb593f",
+    "studio_version": null
+  },
+  "retrieved": "2026-12-18",
+  "scope": "A",
+  "license": "MIT",
+  "generator": "tools/sync.cjs (adapter rojo-docusaurus)",
+  "file_count": 13,
+  "files": [
+    {
+      "path": "INDEX.md",
+      "upstream": null,
+      "blob_sha1": null,
+      "upstream_sha256": null,
+      "output_sha256": "d49379b07c0497e9b85d39d43950de06539a48a1a6be1bd15f398679e405f690",
+      "kind": "map",
+      "modified": false
+    },
+    {
+      "path": "curated/README.md",
+      "upstream": null,
+      "blob_sha1": null,
+      "upstream_sha256": null,
+      "output_sha256": "294638a15e9100d26eaaed33afd8d8aab4f15e355501b62680e062318dab88a9",
+      "kind": "curated",
+      "modified": false
+    },
+    {
+      "path": "docs/getting-started/existing-game.md",
+      "upstream": "docs/getting-started/existing-game.md",
+      "blob_sha1": "e7178d86794a35814352b3d23c818cd8bd3a9ce8",
+      "upstream_sha256": "93c044823c9430f5c4c211d53e5bdf76ef15bd07fdf9bda015553212c4867e89",
+      "output_sha256": "d29b09a9c0a713a845408e27602c2b0d88fe87c3870c79f03dc01313fed22d2e",
+      "kind": "guide",
+      "modified": true
+    },
+    {
+      "path": "docs/getting-started/installation.md",
+      "upstream": "docs/getting-started/installation.mdx",
+      "blob_sha1": "a672dc60578e2e4d36c59e4e6e52e0ea6177a78e",
+      "upstream_sha256": "7f563cdb2794c0a1395904bd9d09f71a9a7ef14cae49ad5320ed264b3eb3bb5b",
+      "output_sha256": "7824c26579974f529016fdc53e21d2eb81d564da882b7de3f3ff36f817f0405a",
+      "kind": "guide",
+      "modified": true
+    },
+    {
+      "path": "docs/getting-started/new-game.md",
+      "upstream": "docs/getting-started/new-game.mdx",
+      "blob_sha1": "6425e0f72bdcb934ac5fb068fe6e04c302d5eddc",
+      "upstream_sha256": "83e0c15adfb7d0676fd7fac5cd71d100b782263cd010a59f1e08ad9f6713d56b",
+      "output_sha256": "fdab2a355dc1dd5049f7f6762a3d98fb882e791f26b3e18936bd283d671ca977",
+      "kind": "guide",
+      "modified": true
+    },
+    {
+      "path": "docs/help.md",
+      "upstream": "docs/help.mdx",
+      "blob_sha1": "d3be0eca7a71274bc771ccfadf08182567246b3d",
+      "upstream_sha256": "5d34c291340b754800271d5a59ba94706adb188a455d0636d6a694715b46a95c",
+      "output_sha256": "d0102feead90c2d49a6dbd01d56a656952e75b75c384d8f97f95be428793cdcd",
+      "kind": "guide",
+      "modified": true
+    },
+    {
+      "path": "docs/intro.md",
+      "upstream": "docs/intro.md",
+      "blob_sha1": "0ab0932f99c9cc884916598828c9fa881fc7b87c",
+      "upstream_sha256": "ae86e422e92d60541c8eead3b4fcd2762059a8b2d0f3d10ea05e242a34db8b7c",
+      "output_sha256": "77031655190d76c57293ce6f9abdcf44364b3a50e9da88721cffb5e266106581",
+      "kind": "guide",
+      "modified": true
+    },
+    {
+      "path": "docs/project-format.md",
+      "upstream": "docs/project-format.md",
+      "blob_sha1": "3131abf6f17997c43f558530db60eb455c163df4",
+      "upstream_sha256": "437ca0b93a10ad1b818afcad3eb09f11ea7d893015d962d2f6cb71cda77274b5",
+      "output_sha256": "1964d441d3968042b3a7664c9fb4bdc1d80254a31bdb602f40c1b80e1f2c4869",
+      "kind": "guide",
+      "modified": true
+    },
+    {
+      "path": "docs/properties.md",
+      "upstream": "docs/properties.md",
+      "blob_sha1": "fa5c757610b9a0cb6e9f879a7be33715a4e9a17a",
+      "upstream_sha256": "7a2ef0a0795ef10df39d5b1e6938cf0b8fb3ee857419bb75beed221dcf4a3963",
+      "output_sha256": "af9a678d070eee6e0dff5033ea4b43b4488bf8b7f142f6c4f89e4b119da3ff7a",
+      "kind": "guide",
+      "modified": true
+    },
+    {
+      "path": "docs/rojo-alternatives.md",
+      "upstream": "docs/rojo-alternatives.md",
+      "blob_sha1": "3cd8a6025b5ed5c4124cd8ff416a1812c71f1b8d",
+      "upstream_sha256": "e851fdd09fae8f3e4706d24e4a31ccdf72df818fc49748cbd21ae98c0ff30953",
+      "output_sha256": "13cb35f49af7fc95544452bded7415fafc70718d7139e54631f5cb61f159a2ae",
+      "kind": "guide",
+      "modified": true
+    },
+    {
+      "path": "docs/sync-details.md",
+      "upstream": "docs/sync-details.md",
+      "blob_sha1": "ec224747e25d670ca270561c73251240a979af8a",
+      "upstream_sha256": "1e021ff9bef8ec0d24ca5edfdf34ee2ba2b61d478f813a538e4a2d514b28ee52",
+      "output_sha256": "4e140a4dd2d01e8ed75b6f7b95c78b064a13f7612abb4e02d84640efeab1a740",
+      "kind": "guide",
+      "modified": true
+    },
+    {
+      "path": "docs/upgrade.md",
+      "upstream": "docs/upgrade.md",
+      "blob_sha1": "0737f5c8104a7f2823a4478843f7575e7d1213a1",
+      "upstream_sha256": "52b109bd862b90cfeecd732fd1d5727bb5fe434368f0c74aa11d10f428535a64",
+      "output_sha256": "1f3d049704c9568e91a2eae782f192800d447eb6de8e92896ea3495d36c1a168",
+      "kind": "guide",
+      "modified": true
+    },
+    {
+      "path": "docs/workflows.md",
+      "upstream": "docs/workflows.md",
+      "blob_sha1": "1c1847eb6f13487b7d0e8580760f84c30ac6b19a",
+      "upstream_sha256": "43422c5713f5f6f32e887bd2b8d3ba31c6c51fa49ecf7bb03c62221c7c3112c1",
+      "output_sha256": "08aa673a1f3ab1c955dae4725c27baa44265e323a94da75e3d9d1a8f7ea8b70e",
+      "kind": "guide",
+      "modified": true
+    }
+  ]
+}

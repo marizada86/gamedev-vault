@@ -1,0 +1,39 @@
+---
+title: "Rojo Alternatives"
+tags:
+  - rojo
+roles:
+  - miyazaki
+vault_kind: guide
+vault_source: rojo-rbx/rojo.space
+vault_source_path: docs/rojo-alternatives.md
+vault_source_url: https://github.com/rojo-rbx/rojo.space/blob/8dbffe025b928e2ff62969b386813a88b5eb593f/docs/rojo-alternatives.md
+vault_page_url: https://rojo.space/docs/rojo-alternatives
+vault_commit: 8dbffe025b928e2ff62969b386813a88b5eb593f
+vault_license: "MIT"
+vault_attribution: "Copyright (c) 2021 Lucien Greathouse"
+vault_retrieved: 2026-12-18
+vault_upstream_sha256: e851fdd09fae8f3e4706d24e4a31ccdf72df818fc49748cbd21ae98c0ff30953
+vault_modified: "frontmatter replaced by provenance block; Docusaurus/JSX scaffolding (imports, tabs, embeds) removed or flattened; local images replaced by a marker; prose kept verbatim"
+vault_unofficial: "Unofficial derivative; not affiliated with or endorsed by the Rojo project or its maintainers."
+---
+# Rojo Alternatives
+
+When Rojo was first produced, there were several competing standards for getting external code and models into Roblox. This page initially stood as an explanation of why Rojo was made and linked to several other options.
+
+In the intervening years, the number of alternatives has dramatically reduced. All but one of the tools that *were* on this page have been deprecated or are otherwise unmaintained. Rojo is the de-facto standard for Roblox file syncing and has few serious alternatives. Nonetheless, the remaining alternatives are documented and presented here to provide a full picture.
+
+Keep in mind that none of the tools listed on this page are maintained or audited by Rojo's maintainers so your mileage may vary. Additionally, not every tool listed here replaces *all* of Rojo's functionality.
+
+- [Lune](https://github.com/lune-org/lune/)
+- [rbxmk by Anaminus](https://github.com/anaminus/rbxmk)
+- [Argon by DervexDev](https://github.com/argon-rbx/argon)
+- [Lync by Iron Stag Games](https://github.com/Iron-Stag-Games/Lync)
+
+## Why Not Rojo?
+
+The obvious question to ask is 'why would I use something else?' and it has an easy answer. If all you need to do is sync files into Roblox Studio, you absolutely don't need to use something other than Rojo. It is designed to be a one stop shop for syncing.
+
+However, Rojo is limited in scope and design: it doesn't allow complex scripting like Lune or rbxmk do, and it has different restrictions on its design than Argon and Lync. You should look into whether you need or want any of the features those tools have to offer and make the judgement call on your own.
+
+That said, there is special attention for Lune and rbxmk. A common workflow is to build a Rojo project into a `rbxl` or `rbxm` file and then perform post-processing using one of these tools, as their Luau runtimes enable workflows that Rojo alone does not. Most workflows don't need these, but if you have a need it'll make itself obvious.

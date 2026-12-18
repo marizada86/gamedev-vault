@@ -1,0 +1,18 @@
+{
+  "adapter": "rojo-docusaurus",
+  "upstream": {
+    "repo": "rojo-rbx/rojo.space",
+    "commit": "8dbffe025b928e2ff62969b386813a88b5eb593f",
+    "contentRoot": "docs/",
+    "pageBase": "https://rojo.space/docs/",
+    "blobBase": "https://github.com/rojo-rbx/rojo.space/blob/"
+  },
+  "retrieved": "2026-12-18",
+  "licenseProse": "MIT",
+  "licenseCode": "MIT",
+  "attribution": "Copyright (c) 2021 Lucien Greathouse",
+  "roles": ["miyazaki"],
+  "scopes": {
+    "A": { "prefixes": ["docs/"], "extensions": [".md", ".mdx"] }
+  }
+}

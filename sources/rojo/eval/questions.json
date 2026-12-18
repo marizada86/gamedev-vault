@@ -1,0 +1,19 @@
+[
+ {"id":"E01","lang":"en","q":"project file tree $className $path fields","expect":["project-format.md"]},
+ {"id":"E02","lang":"en","q":"install Rojo with Rokit","expect":["getting-started/installation.md"]},
+ {"id":"E03","lang":"en","q":"rojo init create a new project","expect":["getting-started/new-game.md"]},
+ {"id":"E04","lang":"en","q":"port an existing game to Rojo","expect":["getting-started/existing-game.md"]},
+ {"id":"E05","lang":"en","q":"init.server.lua script folder becomes Script","expect":["sync-details.md"]},
+ {"id":"E06","lang":"en","q":"meta files init.meta.json properties","expect":["sync-details.md"]},
+ {"id":"E07","lang":"en","q":"property types supported attributes tags","expect":["properties.md"]},
+ {"id":"E08","lang":"en","q":"upgrade from Rojo 6 to 7","expect":["upgrade.md"]},
+ {"id":"E09","lang":"en","q":"partially managed vs fully managed workflow","expect":["workflows.md"]},
+ {"id":"E10","lang":"en","q":"alternatives to Rojo such as Argon","expect":["rojo-alternatives.md"]},
+ {"id":"E11","lang":"en","q":"rojo serve port connect from Roblox Studio plugin","expect":["getting-started/installation.md","project-format.md","intro.md"]},
+ {"id":"E12","lang":"en","q":"rojo build rbxlx place file","expect":["getting-started/new-game.md","intro.md"]},
+ {"id":"E13","lang":"en","q":"ignoreUnknownInstances glob ignore paths","expect":["project-format.md"]},
+ {"id":"E14","lang":"en","q":"JSON model files .model.json","expect":["sync-details.md"]},
+ {"id":"E15","lang":"en","q":"where to get help Discord","expect":["help.md"]},
+ {"id":"P01","lang":"pt","q":"formato do arquivo de projeto","expect":["project-format.md"]},
+ {"id":"P02","lang":"pt","q":"como instalar o Rojo","expect":["getting-started/installation.md"]}
+]
