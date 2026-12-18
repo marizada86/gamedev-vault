@@ -1,40 +1,12 @@
 ---
-title: "Roblox docs vault — start here"
+title: "gamedev-vault — start here"
 tags:
-  - roblox
-  - roblox/map
+  - gamedev
 vault_kind: map
-vault_status: "generated index; not Roblox content"
 ---
+# gamedev-vault — start here
 
-# Roblox docs vault — start here
+Unofficial snapshots of engine documentation; see [README](README.md) and [NOTICE](NOTICE.md).
 
-Unofficial snapshot of the Roblox Creator Documentation (see [NOTICE](NOTICE.md) and [README](README.md)). Open the notes below; the graph view is more useful when filtered by the tags `roblox/guide`, `roblox/api/class` and `roblox/video`.
-
-## Curated notes (written for this vault)
-
-- [Read me first](curated/README.md)
-- [Glossary PT → EN](curated/glossario-pt-en.md)
-- [Map: client, server and security](curated/mapa-cliente-servidor-e-seguranca.md)
-- [Map: data and persistence](curated/mapa-dados-e-persistencia.md)
-- [Lessons: server-authoritative architecture for a small action game](curated/licoes-arquitetura-servidor-cliente.md)
-- [Lessons: build, test and debug-flag workflow](curated/licoes-fluxo-de-build-e-testes.md)
-- [Lessons: measuring performance in Studio](curated/licoes-medicao-de-desempenho.md)
-
-## Guides
-
-- [Scripting](docs/scripting/index.md) · [Script locations](docs/scripting/locations.md) · [Events](docs/scripting/events/index.md) · [Security](docs/scripting/security/security-tactics.md)
-- [Luau](docs/luau/index.md)
-- [Data stores](docs/cloud-services/data-stores/index.md)
-- [Performance optimization](docs/performance-optimization/index.md)
-- [Get started](docs/get-started/index.md)
-- [Video captions](docs/videos/index.md)
-
-## API reference (generated maps)
-
-- [Engine classes](maps/classes.md)
-- [Engine enums](maps/enums.md)
-- [Engine datatypes](maps/datatypes.md)
-- [Engine libraries](maps/libraries.md)
-- [Engine globals](maps/globals.md)
-
+- [Roblox](sources/roblox/INDEX.md) — Creator documentation (Luau, engine API, guides, video captions) and curated notes.
+- [Godot](sources/godot/INDEX.md) — Godot Engine manual and class reference.

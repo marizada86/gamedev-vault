@@ -1,0 +1,19 @@
+{
+  "adapter": "godot-rst",
+  "upstream": {
+    "repo": "godotengine/godot-docs",
+    "commit": "a272665d44635ec24da0d73835198b3273c58053",
+    "contentRoot": "",
+    "pageBase": "https://docs.godotengine.org/en/latest/",
+    "blobBase": "https://github.com/godotengine/godot-docs/blob/"
+  },
+  "retrieved": "2026-12-18",
+  "licenseProse": "CC-BY-3.0 (prose)",
+  "licenseCode": "MIT (classes/ reference, generated from the Godot sources)",
+  "attribution": "Juan Linietsky, Ariel Manzur and the Godot community",
+  "roles": ["miyazaki", "indiano"],
+  "scopes": {
+    "pilot": { "prefixes": ["tutorials/scripting/gdscript/", "tutorials/best_practices/", "getting_started/first_2d_game/"], "files": ["classes/class_node.rst", "classes/class_node2d.rst", "classes/class_timer.rst", "classes/class_charactercbody2d.rst", "classes/class_signal.rst", "index.rst"] },
+    "A": { "prefixes": ["about/", "community/", "engine_details/", "getting_started/", "tutorials/", "classes/"], "files": ["index.rst"] }
+  }
+}

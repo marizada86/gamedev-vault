@@ -2,5 +2,11 @@
   "useMarkdownLinks": true,
   "newLinkFormat": "relative",
   "alwaysUpdateLinks": false,
-  "userIgnoreFilters": ["tools/", "eval/", ".cache/", ".test-project/", ".atena/"]
+  "userIgnoreFilters": [
+    "tools/",
+    "sources/roblox/eval/",
+    ".cache/",
+    ".test-project/",
+    ".atena/"
+  ]
 }

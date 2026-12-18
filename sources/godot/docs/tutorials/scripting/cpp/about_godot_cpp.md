@@ -1,0 +1,100 @@
+---
+title: "About godot-cpp"
+tags:
+  - godot
+  - godot/manual
+roles:
+  - miyazaki
+  - indiano
+vault_kind: guide
+vault_source: godotengine/godot-docs
+vault_source_path: tutorials/scripting/cpp/about_godot_cpp.rst
+vault_source_url: https://github.com/godotengine/godot-docs/blob/a272665d44635ec24da0d73835198b3273c58053/tutorials/scripting/cpp/about_godot_cpp.rst
+vault_page_url: https://docs.godotengine.org/en/latest/tutorials/scripting/cpp/about_godot_cpp.html
+vault_commit: a272665d44635ec24da0d73835198b3273c58053
+vault_license: "CC-BY-3.0 (prose)"
+vault_attribution: "Juan Linietsky, Ariel Manzur and the Godot community"
+vault_retrieved: 2026-12-18
+vault_upstream_sha256: ad5ebbf514d19220fa849ae447c648c8c1b48b2342650fe6ff3d6db0e3ad1de3
+vault_modified: "converted from reStructuredText to Markdown (text and code verbatim; Sphinx roles became links or code spans; images omitted)"
+vault_unofficial: "Unofficial derivative; not affiliated with or endorsed by the Godot Foundation or the Godot Engine contributors."
+---
+# About godot-cpp
+
+[godot-cpp](https://github.com/godotengine/godot-cpp) are the official C++ GDExtension bindings, maintained
+as part of the Godot project.
+
+godot-cpp is built with the [GDExtension system](../../../engine_details/engine_api/gdextension/index.md), which allows access to Godot in almost the
+same way as [modules](../../../engine_details/engine_api/custom_modules_in_cpp.md): A lot of [engine code](https://github.com/godotengine/godot)
+can be used in your godot-cpp project almost exactly as it is.
+
+In particular, godot-cpp has access to all functions that [GDScript](../gdscript/index.md) and [C#](../c_sharp/index.md)
+have, and additional access to a few more for fast low-level access of data, or deeper integration with Godot.
+
+## Differences between godot-cpp and C++ modules
+
+You can use both [godot-cpp](https://github.com/godotengine/godot-cpp)
+and [C++ modules](../../../engine_details/engine_api/custom_modules_in_cpp.md) to run C or C++ code in a Godot project.
+
+They also both allow you to integrate third-party libraries into Godot. The one
+you should choose depends on your needs.
+
+### Advantages of godot-cpp
+
+Unlike modules, godot-cpp (and GDExtensions, in general) don't require
+compiling the engine's source code, making it easier to distribute your work.
+It gives you access to most of the API available to GDScript and C#, allowing
+you to code game logic with full control regarding performance. It's ideal if
+you need high-performance code you'd like to distribute as an add-on in the
+[Asset Store](../../../community/asset_store/what_is_asset_store.md).
+
+Also:
+
+- You can use the same compiled godot-cpp library in the editor and exported
+  project. With C++ modules, you have to recompile all the export templates you
+  plan to use if you require its functionality at runtime.
+- godot-cpp only requires you to compile your library, not the whole engine.
+  That's unlike C++ modules, which are statically compiled into the engine.
+  Every time you change a module, you need to recompile the engine. Even with
+  incremental builds, this process is slower than using godot-cpp.
+
+### Advantages of C++ modules
+
+We recommend [C++ modules](../../../engine_details/engine_api/custom_modules_in_cpp.md) in cases where
+godot-cpp (or another GDExtension system) isn't enough:
+
+- C++ modules provide deeper integration into the engine. GDExtension's access
+  is not as deep as static modules.
+- You can use C++ modules to provide additional features in a project without
+  carrying native library files around. This extends to exported projects.
+
+> **Note**
+> If you notice that specific systems are not accessible via godot-cpp
+> but are via custom modules, feel free to open an issue on the
+> [godot-cpp repository](https://github.com/godotengine/godot-cpp)
+> to discuss implementation options for exposing the missing functionality.
+
+## Version compatibility
+
+GDExtensions targeting an earlier version of Godot should work in later
+minor versions, but not vice-versa. For example, a GDExtension targeting Godot 4.2
+should work just fine in Godot 4.3, but one targeting Godot 4.3 won't work in Godot 4.2.
+
+For this reason, when creating GDExtensions, you may want to target the lowest version of
+Godot that has the features you need, *not* the most recent version of Godot. This can
+save you from needing to create multiple builds for different versions of Godot.
+
+There is one exception to this: extensions targeting Godot 4.0 will **not** work with
+Godot 4.1 and later (see [Upgrading from Godot 4.0 to Godot 4.1](../../migrating/upgrading_to_godot_4.1.md)).
+
+GDExtensions are also only compatible with engine builds that use the same
+level of floating-point precision the extension was compiled for. This means
+that if you use an engine build with double-precision floats, the extension must
+also be compiled for double-precision floats and use an `extension_api.json`
+file generated by your custom engine build. See [Large world coordinates](../../physics/large_world_coordinates.md)
+for details.
+
+Generally speaking, if you build a custom version of Godot, you should generate an
+`extension_api.json` from it for your GDExtensions, because it may have some differences
+from official Godot builds. You can learn more about the process of using custom
+`extension_api.json` files in the [build system section](build_system/scons.md).

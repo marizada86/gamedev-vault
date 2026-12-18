@@ -1,0 +1,57 @@
+---
+title: "ConvexPolygonShape3D"
+tags:
+  - godot
+  - godot/class
+roles:
+  - miyazaki
+  - indiano
+vault_kind: api-reference
+vault_source: godotengine/godot-docs
+vault_source_path: classes/class_convexpolygonshape3d.rst
+vault_source_url: https://github.com/godotengine/godot-docs/blob/a272665d44635ec24da0d73835198b3273c58053/classes/class_convexpolygonshape3d.rst
+vault_page_url: https://docs.godotengine.org/en/latest/classes/class_convexpolygonshape3d.html
+vault_commit: a272665d44635ec24da0d73835198b3273c58053
+vault_license: "MIT (classes/ reference, generated from the Godot sources)"
+vault_attribution: "Juan Linietsky, Ariel Manzur and the Godot community"
+vault_retrieved: 2026-12-18
+vault_upstream_sha256: 3e1cd8be203519366187c2432c0518e0407b43044f9844c556139263f8dfce95
+vault_modified: "converted from reStructuredText to Markdown (text and code verbatim; Sphinx roles became links or code spans; images omitted)"
+vault_unofficial: "Unofficial derivative; not affiliated with or endorsed by the Godot Foundation or the Godot Engine contributors."
+---
+# ConvexPolygonShape3D
+
+**Inherits:** [Shape3D](class_shape3d.md) **<** [Resource](class_resource.md) **<** [RefCounted](class_refcounted.md) **<** [Object](class_object.md)
+
+A 3D convex polyhedron shape used for physics collision.
+
+## Description
+
+A 3D convex polyhedron shape, intended for use in physics. Usually used to provide a shape for a [CollisionShape3D](class_collisionshape3d.md).
+
+**ConvexPolygonShape3D** is *solid*, which means it detects collisions from objects that are fully inside it, unlike [ConcavePolygonShape3D](class_concavepolygonshape3d.md) which is hollow. This makes it more suitable for both detection and physics.
+
+**Convex decomposition:** A concave polyhedron can be split up into several convex polyhedra. This allows dynamic physics bodies to have complex concave collisions (at a performance cost) and can be achieved by using several **ConvexPolygonShape3D** nodes. To generate a convex decomposition from a mesh, select the [MeshInstance3D](class_meshinstance3d.md) node, go to the **Mesh** menu that appears above the viewport, and choose **Create Multiple Convex Collision Siblings**. Alternatively, [MeshInstance3D.create_multiple_convex_collisions()](class_meshinstance3d.md) can be called in a script to perform this decomposition at run-time.
+
+**Performance:** **ConvexPolygonShape3D** is faster to check collisions against compared to [ConcavePolygonShape3D](class_concavepolygonshape3d.md), but it is slower than primitive collision shapes such as [SphereShape3D](class_sphereshape3d.md) and [BoxShape3D](class_boxshape3d.md). Its use should generally be limited to medium-sized objects that cannot have their collision accurately represented by primitive shapes.
+
+## Tutorials
+
+- [3D Physics Tests Demo](https://store.godotengine.org/asset/godot-foundation/physics-tests-3d-demo/)
+
+## Properties
+
+| [PackedVector3Array](class_packedvector3array.md) | [points](class_convexpolygonshape3d.md) | `PackedVector3Array()` |
+| --- | --- | --- |
+
+----
+
+## Property Descriptions
+
+[PackedVector3Array](class_packedvector3array.md) **points** = `PackedVector3Array()` [🔗](class_convexpolygonshape3d.md)
+
+- |void| **set_points**(value\: [PackedVector3Array](class_packedvector3array.md))
+- [PackedVector3Array](class_packedvector3array.md) **get_points**()
+
+The list of 3D points forming the convex polygon shape.
+

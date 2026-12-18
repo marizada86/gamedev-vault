@@ -1,0 +1,1126 @@
+---
+title: "Map: Godot classes (A–Z)"
+tags:
+  - godot
+  - godot/map
+vault_kind: map
+vault_status: "generated index; not Godot content"
+---
+
+# Map: Godot classes (A–Z)
+
+1113 class pages. Generated; each line is the class and the first line of its brief description.
+
+- [@GDScript](../docs/classes/class_@gdscript.md) — Built-in GDScript constants, functions, and annotations.
+- [@GlobalScope](../docs/classes/class_@globalscope.md) — Global scope constants and functions.
+- [AABB](../docs/classes/class_aabb.md) — A 3D axis-aligned bounding box.
+- [AcceptDialog](../docs/classes/class_acceptdialog.md) — A base dialog used for user notification.
+- [AccessibilityServer](../docs/classes/class_accessibilityserver.md) — A server interface for screen reader support.
+- [AESContext](../docs/classes/class_aescontext.md) — Provides access to AES encryption/decryption of raw data.
+- [AimModifier3D](../docs/classes/class_aimmodifier3d.md) — The **AimModifier3D** rotates a bone to look at a reference bone.
+- [All classes](../docs/classes/index.md) — # Globals
+- [AnimatableBody2D](../docs/classes/class_animatablebody2d.md) — A 2D physics body that can't be moved by external forces. When moved manually, it affects other bodies in its path.
+- [AnimatableBody3D](../docs/classes/class_animatablebody3d.md) — A 3D physics body that can't be moved by external forces. When moved manually, it affects other bodies in its path.
+- [AnimatedSprite2D](../docs/classes/class_animatedsprite2d.md) — Sprite node that contains multiple textures as frames to play for animation.
+- [AnimatedSprite3D](../docs/classes/class_animatedsprite3d.md) — 2D sprite node in 3D world, that can use multiple 2D textures for animation.
+- [AnimatedTexture](../docs/classes/class_animatedtexture.md) — **Deprecated:** This class does not work properly in current versions and may be removed in the future. There is currently no equivalent workaround.
+- [Animation](../docs/classes/class_animation.md) — Holds data that can be used to animate anything in the engine.
+- [AnimationLibrary](../docs/classes/class_animationlibrary.md) — Container for [Animation](class_animation.md) resources.
+- [AnimationMixer](../docs/classes/class_animationmixer.md) — Base class for [AnimationPlayer](class_animationplayer.md) and [AnimationTree](class_animationtree.md).
+- [AnimationNode](../docs/classes/class_animationnode.md) — Base class for [AnimationTree](class_animationtree.md) nodes. Not related to scene nodes.
+- [AnimationNodeAdd2](../docs/classes/class_animationnodeadd2.md) — Blends two animations additively inside of an [AnimationNodeBlendTree](class_animationnodeblendtree.md).
+- [AnimationNodeAdd3](../docs/classes/class_animationnodeadd3.md) — Blends two of three animations additively inside of an [AnimationNodeBlendTree](class_animationnodeblendtree.md).
+- [AnimationNodeAnimation](../docs/classes/class_animationnodeanimation.md) — An input animation for an [AnimationNodeBlendTree](class_animationnodeblendtree.md).
+- [AnimationNodeBlend2](../docs/classes/class_animationnodeblend2.md) — Blends two animations linearly inside of an [AnimationNodeBlendTree](class_animationnodeblendtree.md).
+- [AnimationNodeBlend3](../docs/classes/class_animationnodeblend3.md) — Blends two of three animations linearly inside of an [AnimationNodeBlendTree](class_animationnodeblendtree.md).
+- [AnimationNodeBlendSpace1D](../docs/classes/class_animationnodeblendspace1d.md) — A set of [AnimationRootNode](class_animationrootnode.md)s placed on a virtual axis, crossfading between the two adjacent ones. Used by [AnimationTree](class_ani
+- [AnimationNodeBlendSpace2D](../docs/classes/class_animationnodeblendspace2d.md) — A set of [AnimationRootNode](class_animationrootnode.md)s placed on 2D coordinates, crossfading between the three adjacent ones. Used by [AnimationTree](class_a
+- [AnimationNodeBlendTree](../docs/classes/class_animationnodeblendtree.md) — A sub-tree of many type [AnimationNode](class_animationnode.md)s used for complex animations. Used by [AnimationTree](class_animationtree.md).
+- [AnimationNodeExtension](../docs/classes/class_animationnodeextension.md) — **Experimental:** This class may be changed or removed in future versions.
+- [AnimationNodeObserver](../docs/classes/class_animationnodeobserver.md) — **Experimental:** This class may be changed or removed in future versions.
+- [AnimationNodeObserverBlendSpace](../docs/classes/class_animationnodeobserverblendspace.md) — **Experimental:** This class may be changed or removed in future versions.
+- [AnimationNodeObserverOneShot](../docs/classes/class_animationnodeobserveroneshot.md) — **Experimental:** This class may be changed or removed in future versions.
+- [AnimationNodeObserverTransition](../docs/classes/class_animationnodeobservertransition.md) — **Experimental:** This class may be changed or removed in future versions.
+- [AnimationNodeOneShot](../docs/classes/class_animationnodeoneshot.md) — Plays an animation once in an [AnimationNodeBlendTree](class_animationnodeblendtree.md).
+- [AnimationNodeOutput](../docs/classes/class_animationnodeoutput.md) — The animation output node of an [AnimationNodeBlendTree](class_animationnodeblendtree.md).
+- [AnimationNodeStateMachine](../docs/classes/class_animationnodestatemachine.md) — A state machine with multiple [AnimationRootNode](class_animationrootnode.md)s, used by [AnimationTree](class_animationtree.md).
+- [AnimationNodeStateMachinePlayback](../docs/classes/class_animationnodestatemachineplayback.md) — Provides playback control for an [AnimationNodeStateMachine](class_animationnodestatemachine.md).
+- [AnimationNodeStateMachineTransition](../docs/classes/class_animationnodestatemachinetransition.md) — A transition within an [AnimationNodeStateMachine](class_animationnodestatemachine.md) connecting two [AnimationRootNode](class_animationrootnode.md)s.
+- [AnimationNodeSub2](../docs/classes/class_animationnodesub2.md) — Blends two animations subtractively inside of an [AnimationNodeBlendTree](class_animationnodeblendtree.md).
+- [AnimationNodeSync](../docs/classes/class_animationnodesync.md) — Base class for [AnimationNode](class_animationnode.md)s with multiple input ports that must be synchronized.
+- [AnimationNodeTimeScale](../docs/classes/class_animationnodetimescale.md) — A time-scaling animation node used in [AnimationTree](class_animationtree.md).
+- [AnimationNodeTimeSeek](../docs/classes/class_animationnodetimeseek.md) — A time-seeking animation node used in [AnimationTree](class_animationtree.md).
+- [AnimationNodeTransition](../docs/classes/class_animationnodetransition.md) — A transition within an [AnimationTree](class_animationtree.md) connecting two [AnimationNode](class_animationnode.md)s.
+- [AnimationPlayer](../docs/classes/class_animationplayer.md) — A node used for animation playback.
+- [AnimationRootNode](../docs/classes/class_animationrootnode.md) — Base class for [AnimationNode](class_animationnode.md)s that hold one or multiple composite animations. Usually used for [AnimationTree.tree_root](class_animati
+- [AnimationTree](../docs/classes/class_animationtree.md) — A node used for advanced animation transitions in an [AnimationPlayer](class_animationplayer.md).
+- [Area2D](../docs/classes/class_area2d.md) — A region of 2D space that detects other [CollisionObject2D](class_collisionobject2d.md)s entering or exiting it.
+- [Area3D](../docs/classes/class_area3d.md) — A region of 3D space that detects other [CollisionObject3D](class_collisionobject3d.md)s entering or exiting it.
+- [AreaLight3D](../docs/classes/class_arealight3d.md) — An area light, such as a neon light tube or a screen.
+- [Array](../docs/classes/class_array.md) — A built-in data structure that holds a sequence of elements.
+- [ArrayMesh](../docs/classes/class_arraymesh.md) — [Mesh](class_mesh.md) type that provides utility for constructing a surface from arrays.
+- [ArrayOccluder3D](../docs/classes/class_arrayoccluder3d.md) — 3D polygon shape for use with occlusion culling in [OccluderInstance3D](class_occluderinstance3d.md).
+- [AspectRatioContainer](../docs/classes/class_aspectratiocontainer.md) — A container that preserves the proportions of its child controls.
+- [AStar2D](../docs/classes/class_astar2d.md) — An implementation of A* for finding the shortest path between two vertices on a connected graph in 2D space.
+- [AStar3D](../docs/classes/class_astar3d.md) — An implementation of A* for finding the shortest path between two vertices on a connected graph in 3D space.
+- [AStarGrid2D](../docs/classes/class_astargrid2d.md) — An implementation of A* for finding the shortest path between two points on a partial 2D grid.
+- [AtlasTexture](../docs/classes/class_atlastexture.md) — A texture that crops out part of another Texture2D.
+- [AudioBusLayout](../docs/classes/class_audiobuslayout.md) — Stores information about the audio buses.
+- [AudioEffect](../docs/classes/class_audioeffect.md) — Base class for audio effect resources.
+- [AudioEffectAmplify](../docs/classes/class_audioeffectamplify.md) — Adds a volume manipulation audio effect to an audio bus.
+- [AudioEffectBandLimitFilter](../docs/classes/class_audioeffectbandlimitfilter.md) — Adds a band-limit filter to an audio bus.
+- [AudioEffectBandPassFilter](../docs/classes/class_audioeffectbandpassfilter.md) — Adds a band-pass filter to an audio bus.
+- [AudioEffectCapture](../docs/classes/class_audioeffectcapture.md) — Exposes audio samples from an audio bus in real-time, such that it can be accessed as data.
+- [AudioEffectChorus](../docs/classes/class_audioeffectchorus.md) — Adds a chorus audio effect to an audio bus.
+- [AudioEffectCompressor](../docs/classes/class_audioeffectcompressor.md) — Adds a downward compressor audio effect to an audio bus.
+- [AudioEffectDelay](../docs/classes/class_audioeffectdelay.md) — Adds a delay audio effect to an audio bus.
+- [AudioEffectDistortion](../docs/classes/class_audioeffectdistortion.md) — Adds a distortion audio effect to an audio bus.
+- [AudioEffectEQ](../docs/classes/class_audioeffecteq.md) — Base class for audio equalizers (EQ). Gives you control over frequencies.
+- [AudioEffectEQ10](../docs/classes/class_audioeffecteq10.md) — Adds a 10-band equalizer audio effect to an audio bus.
+- [AudioEffectEQ21](../docs/classes/class_audioeffecteq21.md) — Adds a 21-band equalizer audio effect to an audio bus.
+- [AudioEffectEQ6](../docs/classes/class_audioeffecteq6.md) — Adds a 6-band equalizer audio effect to an audio bus.
+- [AudioEffectFilter](../docs/classes/class_audioeffectfilter.md) — Base class for filters. Use effects that inherit this class instead of using it directly.
+- [AudioEffectHardLimiter](../docs/classes/class_audioeffecthardlimiter.md) — Adds a limiter audio effect to an audio bus.
+- [AudioEffectHighPassFilter](../docs/classes/class_audioeffecthighpassfilter.md) — Adds a high-pass filter to an audio bus.
+- [AudioEffectHighShelfFilter](../docs/classes/class_audioeffecthighshelffilter.md) — Adds a high-shelf filter to an audio bus.
+- [AudioEffectInstance](../docs/classes/class_audioeffectinstance.md) — Manipulates the audio it receives for a given effect.
+- [AudioEffectLimiter](../docs/classes/class_audioeffectlimiter.md) — **Deprecated:** Use [AudioEffectHardLimiter](class_audioeffecthardlimiter.md) instead.
+- [AudioEffectLowPassFilter](../docs/classes/class_audioeffectlowpassfilter.md) — Adds a low-pass filter to an audio bus.
+- [AudioEffectLowShelfFilter](../docs/classes/class_audioeffectlowshelffilter.md) — Adds a low-shelf filter to an audio bus.
+- [AudioEffectNotchFilter](../docs/classes/class_audioeffectnotchfilter.md) — Adds a notch filter to an audio bus.
+- [AudioEffectPanner](../docs/classes/class_audioeffectpanner.md) — Adds a panner audio effect to an audio bus.
+- [AudioEffectPhaser](../docs/classes/class_audioeffectphaser.md) — Adds a phaser audio effect to an audio bus.
+- [AudioEffectPitchShift](../docs/classes/class_audioeffectpitchshift.md) — Adds a pitch-shifting audio effect to an audio bus.
+- [AudioEffectRecord](../docs/classes/class_audioeffectrecord.md) — Audio effect used for recording the sound from an audio bus.
+- [AudioEffectReverb](../docs/classes/class_audioeffectreverb.md) — Adds a reverberation audio effect to an audio bus.
+- [AudioEffectSpectrumAnalyzer](../docs/classes/class_audioeffectspectrumanalyzer.md) — Creates an [AudioEffectInstance](class_audioeffectinstance.md) which performs frequency analysis and exposes results to be accessed in real-time.
+- [AudioEffectSpectrumAnalyzerInstance](../docs/classes/class_audioeffectspectrumanalyzerinstance.md) — Queryable instance of an [AudioEffectSpectrumAnalyzer](class_audioeffectspectrumanalyzer.md).
+- [AudioEffectStereoEnhance](../docs/classes/class_audioeffectstereoenhance.md) — Adds a stereo manipulation audio effect to an audio bus.
+- [AudioListener2D](../docs/classes/class_audiolistener2d.md) — Overrides the location sounds are heard from.
+- [AudioListener3D](../docs/classes/class_audiolistener3d.md) — Overrides the location sounds are heard from.
+- [AudioSample](../docs/classes/class_audiosample.md) — **Experimental:** This class may be changed or removed in future versions.
+- [AudioSamplePlayback](../docs/classes/class_audiosampleplayback.md) — **Experimental:** This class may be changed or removed in future versions.
+- [AudioServer](../docs/classes/class_audioserver.md) — Server interface for low-level audio access.
+- [AudioStream](../docs/classes/class_audiostream.md) — Base class for audio streams.
+- [AudioStreamGenerator](../docs/classes/class_audiostreamgenerator.md) — An audio stream with utilities for procedural sound generation.
+- [AudioStreamGeneratorPlayback](../docs/classes/class_audiostreamgeneratorplayback.md) — Plays back audio generated using [AudioStreamGenerator](class_audiostreamgenerator.md).
+- [AudioStreamInteractive](../docs/classes/class_audiostreaminteractive.md) — Audio stream that can playback music interactively, combining clips and a transition table.
+- [AudioStreamMicrophone](../docs/classes/class_audiostreammicrophone.md) — Plays real-time audio input data.
+- [AudioStreamMP3](../docs/classes/class_audiostreammp3.md) — MP3 audio stream driver.
+- [AudioStreamOggVorbis](../docs/classes/class_audiostreamoggvorbis.md) — A class representing an Ogg Vorbis audio stream.
+- [AudioStreamPlayback](../docs/classes/class_audiostreamplayback.md) — Meta class for playing back audio.
+- [AudioStreamPlaybackInteractive](../docs/classes/class_audiostreamplaybackinteractive.md) — Playback component of [AudioStreamInteractive](class_audiostreaminteractive.md).
+- [AudioStreamPlaybackOggVorbis](../docs/classes/class_audiostreamplaybackoggvorbis.md) — Playback class used for [AudioStreamOggVorbis](class_audiostreamoggvorbis.md).
+- [AudioStreamPlaybackPlaylist](../docs/classes/class_audiostreamplaybackplaylist.md) — Playback class used for [AudioStreamPlaylist](class_audiostreamplaylist.md).
+- [AudioStreamPlaybackPolyphonic](../docs/classes/class_audiostreamplaybackpolyphonic.md) — Playback instance for [AudioStreamPolyphonic](class_audiostreampolyphonic.md).
+- [AudioStreamPlaybackResampled](../docs/classes/class_audiostreamplaybackresampled.md) — Playback class used for resampled [AudioStream](class_audiostream.md)s.
+- [AudioStreamPlaybackSynchronized](../docs/classes/class_audiostreamplaybacksynchronized.md) — Playback class used for [AudioStreamSynchronized](class_audiostreamsynchronized.md).
+- [AudioStreamPlayer](../docs/classes/class_audiostreamplayer.md) — A node for audio playback.
+- [AudioStreamPlayer2D](../docs/classes/class_audiostreamplayer2d.md) — Plays positional sound in 2D space.
+- [AudioStreamPlayer3D](../docs/classes/class_audiostreamplayer3d.md) — Plays positional sound in 3D space.
+- [AudioStreamPlaylist](../docs/classes/class_audiostreamplaylist.md) — [AudioStream](class_audiostream.md) that includes sub-streams and plays them back like a playlist.
+- [AudioStreamPolyphonic](../docs/classes/class_audiostreampolyphonic.md) — AudioStream that lets the user play custom streams at any time from code, simultaneously using a single player.
+- [AudioStreamRandomizer](../docs/classes/class_audiostreamrandomizer.md) — Wraps a pool of audio streams with pitch and volume shifting.
+- [AudioStreamSynchronized](../docs/classes/class_audiostreamsynchronized.md) — Stream that can be fitted with sub-streams, which will be played in-sync.
+- [AudioStreamWAV](../docs/classes/class_audiostreamwav.md) — Stores audio data loaded from WAV files.
+- [AwaitTweener](../docs/classes/class_awaittweener.md) — Awaits a specified signal.
+- [BackBufferCopy](../docs/classes/class_backbuffercopy.md) — A node that copies a region of the screen to a buffer for access in shader code.
+- [BaseButton](../docs/classes/class_basebutton.md) — Abstract base class for GUI buttons.
+- [BaseMaterial3D](../docs/classes/class_basematerial3d.md) — Abstract base class for defining the 3D rendering properties of meshes.
+- [Basis](../docs/classes/class_basis.md) — A 3×3 matrix for representing 3D rotation and scale.
+- [BitMap](../docs/classes/class_bitmap.md) — Boolean matrix.
+- [BlitMaterial](../docs/classes/class_blitmaterial.md) — A material that processes blit calls to a DrawableTexture.
+- [Bone2D](../docs/classes/class_bone2d.md) — A joint used with [Skeleton2D](class_skeleton2d.md) to control and animate other nodes.
+- [BoneAttachment3D](../docs/classes/class_boneattachment3d.md) — А node that dynamically copies or overrides the 3D transform of a bone in its parent [Skeleton3D](class_skeleton3d.md).
+- [BoneConstraint3D](../docs/classes/class_boneconstraint3d.md) — A node that may modify Skeleton3D's bone with associating the two bones.
+- [BoneMap](../docs/classes/class_bonemap.md) — Describes a mapping of bone names for retargeting [Skeleton3D](class_skeleton3d.md) into common names defined by a [SkeletonProfile](class_skeletonprofile.md).
+- [BoneSpaceAdjuster3D](../docs/classes/class_bonespaceadjuster3d.md) — Inputs a scale and converts it to the position of a child bone.
+- [BoneTwistDisperser3D](../docs/classes/class_bonetwistdisperser3d.md) — A node that propagates and disperses the child bone's twist to the parent bones.
+- [bool](../docs/classes/class_bool.md) — A built-in boolean type.
+- [BoxContainer](../docs/classes/class_boxcontainer.md) — A container that arranges its child controls horizontally or vertically.
+- [BoxMesh](../docs/classes/class_boxmesh.md) — Generate an axis-aligned box [PrimitiveMesh](class_primitivemesh.md).
+- [BoxOccluder3D](../docs/classes/class_boxoccluder3d.md) — Cuboid shape for use with occlusion culling in [OccluderInstance3D](class_occluderinstance3d.md).
+- [BoxShape3D](../docs/classes/class_boxshape3d.md) — A 3D box shape used for physics collision.
+- [Button](../docs/classes/class_button.md) — A themed button that can contain text and an icon.
+- [ButtonGroup](../docs/classes/class_buttongroup.md) — A group of buttons that doesn't allow more than one button to be pressed at a time.
+- [Callable](../docs/classes/class_callable.md) — A built-in type representing a method or a standalone function.
+- [CallbackTweener](../docs/classes/class_callbacktweener.md) — Calls the specified method after optional delay.
+- [Camera2D](../docs/classes/class_camera2d.md) — Camera node for 2D scenes.
+- [Camera3D](../docs/classes/class_camera3d.md) — Camera node, displays from a point of view.
+- [CameraAttributes](../docs/classes/class_cameraattributes.md) — Parent class for camera settings.
+- [CameraAttributesPhysical](../docs/classes/class_cameraattributesphysical.md) — Physically-based camera settings.
+- [CameraAttributesPractical](../docs/classes/class_cameraattributespractical.md) — Camera settings in an easy to use format.
+- [CameraFeed](../docs/classes/class_camerafeed.md) — A camera feed gives you access to a single physical camera attached to your device.
+- [CameraServer](../docs/classes/class_cameraserver.md) — Server keeping track of different cameras accessible in Godot.
+- [CameraTexture](../docs/classes/class_cameratexture.md) — Texture provided by a [CameraFeed](class_camerafeed.md).
+- [CanvasGroup](../docs/classes/class_canvasgroup.md) — Merges several 2D nodes into a single draw operation.
+- [CanvasItem](../docs/classes/class_canvasitem.md) — Abstract base class for everything in 2D space.
+- [CanvasItemMaterial](../docs/classes/class_canvasitemmaterial.md) — A material for [CanvasItem](class_canvasitem.md)s.
+- [CanvasLayer](../docs/classes/class_canvaslayer.md) — A node used for independent rendering of objects within a 2D scene.
+- [CanvasModulate](../docs/classes/class_canvasmodulate.md) — A node that applies a color tint to a canvas.
+- [CanvasTexture](../docs/classes/class_canvastexture.md) — Texture with optional normal and specular maps for use in 2D rendering.
+- [CapsuleMesh](../docs/classes/class_capsulemesh.md) — Class representing a capsule-shaped [PrimitiveMesh](class_primitivemesh.md).
+- [CapsuleShape2D](../docs/classes/class_capsuleshape2d.md) — A 2D capsule shape used for physics collision.
+- [CapsuleShape3D](../docs/classes/class_capsuleshape3d.md) — A 3D capsule shape used for physics collision.
+- [CCDIK3D](../docs/classes/class_ccdik3d.md) — Rotation based cyclic coordinate descent inverse kinematics solver.
+- [CenterContainer](../docs/classes/class_centercontainer.md) — A container that keeps child controls in its center.
+- [ChainIK3D](../docs/classes/class_chainik3d.md) — A [SkeletonModifier3D](class_skeletonmodifier3d.md) to apply inverse kinematics to bone chains containing an arbitrary number of bones.
+- [CharacterBody2D](../docs/classes/class_characterbody2d.md) — A 2D physics body specialized for characters moved by script.
+- [CharacterBody3D](../docs/classes/class_characterbody3d.md) — A 3D physics body specialized for characters moved by script.
+- [CharFXTransform](../docs/classes/class_charfxtransform.md) — Controls how an individual character will be displayed in a [RichTextEffect](class_richtexteffect.md).
+- [CheckBox](../docs/classes/class_checkbox.md) — A button that represents a binary choice.
+- [CheckButton](../docs/classes/class_checkbutton.md) — A button that represents a binary choice.
+- [CircleShape2D](../docs/classes/class_circleshape2d.md) — A 2D circle shape used for physics collision.
+- [ClassDB](../docs/classes/class_classdb.md) — A class information repository.
+- [CodeEdit](../docs/classes/class_codeedit.md) — A multiline text editor designed for editing code.
+- [CodeHighlighter](../docs/classes/class_codehighlighter.md) — A syntax highlighter intended for code.
+- [CollisionObject2D](../docs/classes/class_collisionobject2d.md) — Abstract base class for 2D physics objects.
+- [CollisionObject3D](../docs/classes/class_collisionobject3d.md) — Abstract base class for 3D physics objects.
+- [CollisionPolygon2D](../docs/classes/class_collisionpolygon2d.md) — A node that provides a polygon shape to a [CollisionObject2D](class_collisionobject2d.md) parent.
+- [CollisionPolygon3D](../docs/classes/class_collisionpolygon3d.md) — A node that provides a thickened polygon shape (a prism) to a [CollisionObject3D](class_collisionobject3d.md) parent.
+- [CollisionShape2D](../docs/classes/class_collisionshape2d.md) — A node that provides a [Shape2D](class_shape2d.md) to a [CollisionObject2D](class_collisionobject2d.md) parent.
+- [CollisionShape3D](../docs/classes/class_collisionshape3d.md) — A node that provides a [Shape3D](class_shape3d.md) to a [CollisionObject3D](class_collisionobject3d.md) parent.
+- [Color](../docs/classes/class_color.md) — A color represented in RGBA format.
+- [ColorPalette](../docs/classes/class_colorpalette.md) — A resource class for managing a palette of colors, which can be loaded and saved using [ColorPicker](class_colorpicker.md).
+- [ColorPicker](../docs/classes/class_colorpicker.md) — A widget that provides an interface for selecting or modifying a color.
+- [ColorPickerButton](../docs/classes/class_colorpickerbutton.md) — A button that brings up a [ColorPicker](class_colorpicker.md) when pressed.
+- [ColorRect](../docs/classes/class_colorrect.md) — A control that displays a solid color rectangle.
+- [Compositor](../docs/classes/class_compositor.md) — **Experimental:** More customization of the rendering pipeline will be added in the future.
+- [CompositorEffect](../docs/classes/class_compositoreffect.md) — **Experimental:** The implementation may change as more of the rendering internals are exposed over time.
+- [CompressedCubemap](../docs/classes/class_compressedcubemap.md) — An optionally compressed [Cubemap](class_cubemap.md).
+- [CompressedCubemapArray](../docs/classes/class_compressedcubemaparray.md) — An optionally compressed [CubemapArray](class_cubemaparray.md).
+- [CompressedTexture2D](../docs/classes/class_compressedtexture2d.md) — Texture with 2 dimensions, optionally compressed.
+- [CompressedTexture2DArray](../docs/classes/class_compressedtexture2darray.md) — Array of 2-dimensional textures, optionally compressed.
+- [CompressedTexture3D](../docs/classes/class_compressedtexture3d.md) — Texture with 3 dimensions, optionally compressed.
+- [CompressedTextureLayered](../docs/classes/class_compressedtexturelayered.md) — Base class for texture arrays that can optionally be compressed.
+- [ConcavePolygonShape2D](../docs/classes/class_concavepolygonshape2d.md) — A 2D polyline shape used for physics collision.
+- [ConcavePolygonShape3D](../docs/classes/class_concavepolygonshape3d.md) — A 3D trimesh shape used for physics collision.
+- [ConeTwistJoint3D](../docs/classes/class_conetwistjoint3d.md) — A physics joint that connects two 3D physics bodies in a way that simulates a ball-and-socket joint.
+- [ConfigFile](../docs/classes/class_configfile.md) — Helper class to handle INI-style files.
+- [ConfirmationDialog](../docs/classes/class_confirmationdialog.md) — A dialog used for confirmation of actions.
+- [Container](../docs/classes/class_container.md) — Base class for all GUI containers.
+- [Control](../docs/classes/class_control.md) — Base class for all GUI controls. Adapts its position and size based on its parent control.
+- [ConvertTransformModifier3D](../docs/classes/class_converttransformmodifier3d.md) — A [SkeletonModifier3D](class_skeletonmodifier3d.md) that apply transform to the bone which converted from reference.
+- [ConvexPolygonShape2D](../docs/classes/class_convexpolygonshape2d.md) — A 2D convex polygon shape used for physics collision.
+- [ConvexPolygonShape3D](../docs/classes/class_convexpolygonshape3d.md) — A 3D convex polyhedron shape used for physics collision.
+- [CopyTransformModifier3D](../docs/classes/class_copytransformmodifier3d.md) — A [SkeletonModifier3D](class_skeletonmodifier3d.md) that apply transform to the bone which copied from reference.
+- [CPUParticles2D](../docs/classes/class_cpuparticles2d.md) — A CPU-based 2D particle emitter.
+- [CPUParticles3D](../docs/classes/class_cpuparticles3d.md) — A CPU-based 3D particle emitter.
+- [Crypto](../docs/classes/class_crypto.md) — Provides access to advanced cryptographic functionalities.
+- [CryptoKey](../docs/classes/class_cryptokey.md) — A cryptographic key (RSA or elliptic-curve).
+- [CSGBox3D](../docs/classes/class_csgbox3d.md) — A CSG Box shape.
+- [CSGCombiner3D](../docs/classes/class_csgcombiner3d.md) — A CSG node that allows you to combine other CSG modifiers.
+- [CSGCylinder3D](../docs/classes/class_csgcylinder3d.md) — A CSG Cylinder shape.
+- [CSGMesh3D](../docs/classes/class_csgmesh3d.md) — A CSG Mesh shape that uses a mesh resource.
+- [CSGPolygon3D](../docs/classes/class_csgpolygon3d.md) — Extrudes a 2D polygon shape to create a 3D mesh.
+- [CSGPrimitive3D](../docs/classes/class_csgprimitive3d.md) — Base class for CSG primitives.
+- [CSGShape3D](../docs/classes/class_csgshape3d.md) — The CSG base class.
+- [CSGSphere3D](../docs/classes/class_csgsphere3d.md) — A CSG Sphere shape.
+- [CSGTorus3D](../docs/classes/class_csgtorus3d.md) — A CSG Torus shape.
+- [CSharpScript](../docs/classes/class_csharpscript.md) — A script implemented in the C# programming language, saved with the `.cs` extension (Mono-enabled builds only).
+- [Cubemap](../docs/classes/class_cubemap.md) — Six square textures representing the faces of a cube. Commonly used as a skybox.
+- [CubemapArray](../docs/classes/class_cubemaparray.md) — An array of [Cubemap](class_cubemap.md)s, stored together and with a single reference.
+- [Curve](../docs/classes/class_curve.md) — A mathematical curve.
+- [Curve2D](../docs/classes/class_curve2d.md) — Describes a Bézier curve in 2D space.
+- [Curve3D](../docs/classes/class_curve3d.md) — Describes a Bézier curve in 3D space.
+- [CurveTexture](../docs/classes/class_curvetexture.md) — A 1D texture where pixel brightness corresponds to points on a curve.
+- [CurveXYZTexture](../docs/classes/class_curvexyztexture.md) — A 1D texture where the red, green, and blue color channels correspond to points on 3 curves.
+- [CylinderMesh](../docs/classes/class_cylindermesh.md) — Class representing a cylindrical [PrimitiveMesh](class_primitivemesh.md).
+- [CylinderShape3D](../docs/classes/class_cylindershape3d.md) — A 3D cylinder shape used for physics collision.
+- [DampedSpringJoint2D](../docs/classes/class_dampedspringjoint2d.md) — A physics joint that connects two 2D physics bodies with a spring-like force.
+- [Decal](../docs/classes/class_decal.md) — Node that projects a texture onto a [MeshInstance3D](class_meshinstance3d.md).
+- [Description](../docs/classes/class_ip.md) — IP
+- [Description](../docs/classes/class_os.md) — OS
+- [Dictionary](../docs/classes/class_dictionary.md) — A built-in data structure that holds key-value pairs.
+- [DirAccess](../docs/classes/class_diraccess.md) — Provides methods for managing directories and their content.
+- [DirectionalLight2D](../docs/classes/class_directionallight2d.md) — Directional 2D light from a distance.
+- [DirectionalLight3D](../docs/classes/class_directionallight3d.md) — Directional light from a distance, as from the Sun.
+- [DisplayServer](../docs/classes/class_displayserver.md) — A server interface for low-level window management.
+- [DPITexture](../docs/classes/class_dpitexture.md) — **Experimental:** This class may be changed or removed in future versions.
+- [DrawableTexture2D](../docs/classes/class_drawabletexture2d.md) — A 2D texture that supports drawing to itself via Blit calls.
+- [DTLSServer](../docs/classes/class_dtlsserver.md) — Helper class to implement a DTLS server.
+- [EditorCommandPalette](../docs/classes/class_editorcommandpalette.md) — Godot editor's command palette.
+- [EditorContextMenuPlugin](../docs/classes/class_editorcontextmenuplugin.md) — Plugin for adding custom context menus in the editor.
+- [EditorDebuggerPlugin](../docs/classes/class_editordebuggerplugin.md) — A base class to implement debugger plugins.
+- [EditorDebuggerSession](../docs/classes/class_editordebuggersession.md) — A class to interact with the editor debugger.
+- [EditorDock](../docs/classes/class_editordock.md) — **Experimental:** This class may be changed or removed in future versions.
+- [EditorExportPlatform](../docs/classes/class_editorexportplatform.md) — Identifies a supported export platform, and internally provides the functionality of exporting to that platform.
+- [EditorExportPlatformAndroid](../docs/classes/class_editorexportplatformandroid.md) — Exporter for Android.
+- [EditorExportPlatformAppleEmbedded](../docs/classes/class_editorexportplatformappleembedded.md) — Base class for the Apple embedded platform exporters (iOS and visionOS).
+- [EditorExportPlatformExtension](../docs/classes/class_editorexportplatformextension.md) — Base class for custom [EditorExportPlatform](class_editorexportplatform.md) implementations (plugins).
+- [EditorExportPlatformIOS](../docs/classes/class_editorexportplatformios.md) — Exporter for iOS.
+- [EditorExportPlatformLinuxBSD](../docs/classes/class_editorexportplatformlinuxbsd.md) — Exporter for Linux/BSD.
+- [EditorExportPlatformMacOS](../docs/classes/class_editorexportplatformmacos.md) — Exporter for macOS.
+- [EditorExportPlatformPC](../docs/classes/class_editorexportplatformpc.md) — Base class for the desktop platform exporter (Windows and Linux/BSD).
+- [EditorExportPlatformVisionOS](../docs/classes/class_editorexportplatformvisionos.md) — Exporter for visionOS.
+- [EditorExportPlatformWeb](../docs/classes/class_editorexportplatformweb.md) — Exporter for the Web.
+- [EditorExportPlatformWindows](../docs/classes/class_editorexportplatformwindows.md) — Exporter for Windows.
+- [EditorExportPlugin](../docs/classes/class_editorexportplugin.md) — A script that is executed when exporting the project.
+- [EditorExportPreset](../docs/classes/class_editorexportpreset.md) — Export preset configuration.
+- [EditorFeatureProfile](../docs/classes/class_editorfeatureprofile.md) — An editor feature profile which can be used to disable specific features.
+- [EditorFileDialog](../docs/classes/class_editorfiledialog.md) — A modified version of [FileDialog](class_filedialog.md) used by the editor.
+- [EditorFileSystem](../docs/classes/class_editorfilesystem.md) — Resource filesystem, as the editor sees it.
+- [EditorFileSystemDirectory](../docs/classes/class_editorfilesystemdirectory.md) — A directory for the resource filesystem.
+- [EditorFileSystemImportFormatSupportQuery](../docs/classes/class_editorfilesystemimportformatsupportquery.md) — Used to query and configure import format support.
+- [EditorImportPlugin](../docs/classes/class_editorimportplugin.md) — Registers a custom resource importer in the editor. Use the class to parse any file and import it as a new resource type.
+- [EditorInspector](../docs/classes/class_editorinspector.md) — A control used to edit properties of an object.
+- [EditorInspectorPlugin](../docs/classes/class_editorinspectorplugin.md) — Plugin for adding custom property editors on the inspector.
+- [EditorInterface](../docs/classes/class_editorinterface.md) — Godot editor's interface.
+- [EditorNode3DGizmo](../docs/classes/class_editornode3dgizmo.md) — Gizmo for editing [Node3D](class_node3d.md) objects.
+- [EditorNode3DGizmoPlugin](../docs/classes/class_editornode3dgizmoplugin.md) — A class used by the editor to define Node3D gizmo types.
+- [EditorPaths](../docs/classes/class_editorpaths.md) — Editor-only singleton that returns paths to various OS-specific data folders and files.
+- [EditorPlugin](../docs/classes/class_editorplugin.md) — Used by the editor to extend its functionality.
+- [EditorProperty](../docs/classes/class_editorproperty.md) — Custom control for editing properties that can be added to the [EditorInspector](class_editorinspector.md).
+- [EditorResourceConversionPlugin](../docs/classes/class_editorresourceconversionplugin.md) — Plugin for adding custom converters from one resource format to another in the editor resource picker context menu; for example, converting a [StandardMaterial3
+- [EditorResourcePicker](../docs/classes/class_editorresourcepicker.md) — Godot editor's control for selecting [Resource](class_resource.md) type properties.
+- [EditorResourcePreview](../docs/classes/class_editorresourcepreview.md) — A node used to generate previews of resources or files.
+- [EditorResourcePreviewGenerator](../docs/classes/class_editorresourcepreviewgenerator.md) — Custom generator of previews.
+- [EditorResourceTooltipPlugin](../docs/classes/class_editorresourcetooltipplugin.md) — A plugin that advanced tooltip for its handled resource type.
+- [EditorSceneFormatImporter](../docs/classes/class_editorsceneformatimporter.md) — Imports scenes from third-parties' 3D files.
+- [EditorSceneFormatImporterBlend](../docs/classes/class_editorsceneformatimporterblend.md) — Importer for Blender's `.blend` scene file format.
+- [EditorSceneFormatImporterFBX2GLTF](../docs/classes/class_editorsceneformatimporterfbx2gltf.md) — Importer for the `.fbx` scene file format.
+- [EditorSceneFormatImporterGLTF](../docs/classes/class_editorsceneformatimportergltf.md) — contribute
+- [EditorSceneFormatImporterUFBX](../docs/classes/class_editorsceneformatimporterufbx.md) — **Experimental:** This class may be changed or removed in future versions.
+- [EditorScenePostImport](../docs/classes/class_editorscenepostimport.md) — Post-processes scenes after import.
+- [EditorScenePostImportPlugin](../docs/classes/class_editorscenepostimportplugin.md) — Plugin to control and modifying the process of importing a scene.
+- [EditorScript](../docs/classes/class_editorscript.md) — Base script that can be used to add extension functions to the editor.
+- [EditorScriptPicker](../docs/classes/class_editorscriptpicker.md) — Godot editor's control for selecting the `script` property of a [Node](class_node.md).
+- [EditorSelection](../docs/classes/class_editorselection.md) — Manages the SceneTree selection in the editor.
+- [EditorSettings](../docs/classes/class_editorsettings.md) — Object that holds the project-independent editor settings.
+- [EditorSpinSlider](../docs/classes/class_editorspinslider.md) — Godot editor's control for editing numeric values.
+- [EditorSyntaxHighlighter](../docs/classes/class_editorsyntaxhighlighter.md) — Base class for [SyntaxHighlighter](class_syntaxhighlighter.md) used by the [ScriptEditor](class_scripteditor.md).
+- [EditorToaster](../docs/classes/class_editortoaster.md) — Manages toast notifications within the editor.
+- [EditorTranslationParserPlugin](../docs/classes/class_editortranslationparserplugin.md) — Plugin for adding custom parsers to extract strings that are to be translated from custom files (.csv, .json etc.).
+- [EditorUndoRedoManager](../docs/classes/class_editorundoredomanager.md) — Manages undo history of scenes opened in the editor.
+- [EditorVCSInterface](../docs/classes/class_editorvcsinterface.md) — Version Control System (VCS) interface, which reads and writes to the local VCS in use.
+- [EncodedObjectAsID](../docs/classes/class_encodedobjectasid.md) — Holds a reference to an [Object](class_object.md)'s instance ID.
+- [ENetConnection](../docs/classes/class_enetconnection.md) — A wrapper class for an [ENetHost](http://enet.bespin.org/group__host.html).
+- [ENetMultiplayerPeer](../docs/classes/class_enetmultiplayerpeer.md) — A MultiplayerPeer implementation using the [ENet](http://enet.bespin.org/index.html) library.
+- [ENetPacketPeer](../docs/classes/class_enetpacketpeer.md) — A wrapper class for an [ENetPeer](http://enet.bespin.org/group__peer.html).
+- [Engine](../docs/classes/class_engine.md) — Provides access to engine properties.
+- [EngineDebugger](../docs/classes/class_enginedebugger.md) — Exposes the internal debugger.
+- [EngineProfiler](../docs/classes/class_engineprofiler.md) — Base class for creating custom profilers.
+- [Environment](../docs/classes/class_environment.md) — Resource for environment nodes (like [WorldEnvironment](class_worldenvironment.md)) that define multiple rendering options.
+- [Expression](../docs/classes/class_expression.md) — A class that stores an expression you can execute.
+- [ExternalTexture](../docs/classes/class_externaltexture.md) — Texture which displays the content of an external buffer.
+- [FABRIK3D](../docs/classes/class_fabrik3d.md) — Position based forward and backward reaching inverse kinematics solver.
+- [FastNoiseLite](../docs/classes/class_fastnoiselite.md) — Generates noise using the FastNoiseLite library.
+- [FBXDocument](../docs/classes/class_fbxdocument.md) — **Experimental:** This class may be changed or removed in future versions.
+- [FBXState](../docs/classes/class_fbxstate.md) — **Experimental:** This class may be changed or removed in future versions.
+- [FileAccess](../docs/classes/class_fileaccess.md) — Provides methods for file reading and writing operations.
+- [FileDialog](../docs/classes/class_filedialog.md) — A dialog for selecting files or directories in the filesystem.
+- [FileSystemDock](../docs/classes/class_filesystemdock.md) — Godot editor's dock for managing files in the project.
+- [float](../docs/classes/class_float.md) — A built-in type for floating-point numbers.
+- [FlowContainer](../docs/classes/class_flowcontainer.md) — A container that arranges its child controls horizontally or vertically and wraps them around at the borders.
+- [FogMaterial](../docs/classes/class_fogmaterial.md) — A material that controls how volumetric fog is rendered, to be assigned to a [FogVolume](class_fogvolume.md).
+- [FogVolume](../docs/classes/class_fogvolume.md) — A region that contributes to the default volumetric fog from the world environment.
+- [FoldableContainer](../docs/classes/class_foldablecontainer.md) — A container that can be expanded/collapsed.
+- [FoldableGroup](../docs/classes/class_foldablegroup.md) — A group of foldable containers that doesn't allow more than one container to be expanded at a time.
+- [Font](../docs/classes/class_font.md) — Abstract base class for fonts and font variations.
+- [FontFile](../docs/classes/class_fontfile.md) — Holds font source data and prerendered glyph cache, imported from a dynamic or a bitmap font.
+- [FontVariation](../docs/classes/class_fontvariation.md) — A variation of a font with additional settings.
+- [FramebufferCacheRD](../docs/classes/class_framebuffercacherd.md) — Framebuffer cache manager for Rendering Device based renderers.
+- [FuzzySearch](../docs/classes/class_fuzzysearch.md) — **Experimental:** The available options and handling of results may change in the future.
+- [FuzzySearchMatch](../docs/classes/class_fuzzysearchmatch.md) — **Experimental:** This class may be changed or removed in future versions.
+- [GDExtension](../docs/classes/class_gdextension.md) — A native library for GDExtension.
+- [GDExtensionManager](../docs/classes/class_gdextensionmanager.md) — Provides access to GDExtension functionality.
+- [GDScript](../docs/classes/class_gdscript.md) — A script implemented in the GDScript programming language.
+- [GDScriptLanguageProtocol](../docs/classes/class_gdscriptlanguageprotocol.md) — **Experimental:** This class may be changed or removed in future versions.
+- [GDScriptSyntaxHighlighter](../docs/classes/class_gdscriptsyntaxhighlighter.md) — A GDScript syntax highlighter that can be used with [TextEdit](class_textedit.md) and [CodeEdit](class_codeedit.md) nodes.
+- [GDScriptTextDocument](../docs/classes/class_gdscripttextdocument.md) — **Deprecated:** This class may be changed or removed in future versions.
+- [GDScriptWorkspace](../docs/classes/class_gdscriptworkspace.md) — **Experimental:** This class may be changed or removed in future versions.
+- [Generic6DOFJoint3D](../docs/classes/class_generic6dofjoint3d.md) — A physics joint that allows for complex movement and rotation between two 3D physics bodies.
+- [Geometry2D](../docs/classes/class_geometry2d.md) — Provides methods for some common 2D geometric operations.
+- [Geometry3D](../docs/classes/class_geometry3d.md) — Provides methods for some common 3D geometric operations.
+- [GeometryInstance3D](../docs/classes/class_geometryinstance3d.md) — Base node for geometry-based visual instances.
+- [GLTFAccessor](../docs/classes/class_gltfaccessor.md) — Represents a glTF accessor.
+- [GLTFAnimation](../docs/classes/class_gltfanimation.md) — contribute
+- [GLTFBufferView](../docs/classes/class_gltfbufferview.md) — Represents a glTF buffer view.
+- [GLTFCamera](../docs/classes/class_gltfcamera.md) — Represents a glTF camera.
+- [GLTFDocument](../docs/classes/class_gltfdocument.md) — Class for importing and exporting glTF files in and out of Godot.
+- [GLTFDocumentExtension](../docs/classes/class_gltfdocumentextension.md) — [GLTFDocument](class_gltfdocument.md) extension class.
+- [GLTFDocumentExtensionConvertImporterMesh](../docs/classes/class_gltfdocumentextensionconvertimportermesh.md) — contribute
+- [GLTFLight](../docs/classes/class_gltflight.md) — Represents a glTF light.
+- [GLTFMesh](../docs/classes/class_gltfmesh.md) — GLTFMesh represents a glTF mesh.
+- [GLTFNode](../docs/classes/class_gltfnode.md) — glTF node class.
+- [GLTFObjectModelProperty](../docs/classes/class_gltfobjectmodelproperty.md) — Describes how to access a property as defined in the glTF object model.
+- [GLTFPhysicsBody](../docs/classes/class_gltfphysicsbody.md) — Represents a glTF physics body.
+- [GLTFPhysicsShape](../docs/classes/class_gltfphysicsshape.md) — Represents a glTF physics shape.
+- [GLTFSkeleton](../docs/classes/class_gltfskeleton.md) — contribute
+- [GLTFSkin](../docs/classes/class_gltfskin.md) — contribute
+- [GLTFSpecGloss](../docs/classes/class_gltfspecgloss.md) — Archived glTF extension for specular/glossy materials.
+- [GLTFState](../docs/classes/class_gltfstate.md) — Represents all data of a glTF file.
+- [GLTFTexture](../docs/classes/class_gltftexture.md) — GLTFTexture represents a texture in a glTF file.
+- [GLTFTextureSampler](../docs/classes/class_gltftexturesampler.md) — Represents a glTF texture sampler
+- [GodotInstance](../docs/classes/class_godotinstance.md) — Provides access to an embedded Godot instance.
+- [GPUParticles2D](../docs/classes/class_gpuparticles2d.md) — A 2D particle emitter.
+- [GPUParticles3D](../docs/classes/class_gpuparticles3d.md) — A 3D particle emitter.
+- [GPUParticlesAttractor3D](../docs/classes/class_gpuparticlesattractor3d.md) — Abstract base class for 3D particle attractors.
+- [GPUParticlesAttractorBox3D](../docs/classes/class_gpuparticlesattractorbox3d.md) — A box-shaped attractor that influences particles from [GPUParticles3D](class_gpuparticles3d.md) nodes.
+- [GPUParticlesAttractorSphere3D](../docs/classes/class_gpuparticlesattractorsphere3d.md) — A spheroid-shaped attractor that influences particles from [GPUParticles3D](class_gpuparticles3d.md) nodes.
+- [GPUParticlesAttractorVectorField3D](../docs/classes/class_gpuparticlesattractorvectorfield3d.md) — A box-shaped attractor with varying directions and strengths defined in it that influences particles from [GPUParticles3D](class_gpuparticles3d.md) nodes.
+- [GPUParticlesCollision3D](../docs/classes/class_gpuparticlescollision3d.md) — Abstract base class for 3D particle collision shapes affecting [GPUParticles3D](class_gpuparticles3d.md) nodes.
+- [GPUParticlesCollisionBox3D](../docs/classes/class_gpuparticlescollisionbox3d.md) — A box-shaped 3D particle collision shape affecting [GPUParticles3D](class_gpuparticles3d.md) nodes.
+- [GPUParticlesCollisionHeightField3D](../docs/classes/class_gpuparticlescollisionheightfield3d.md) — A real-time heightmap-shaped 3D particle collision shape affecting [GPUParticles3D](class_gpuparticles3d.md) nodes.
+- [GPUParticlesCollisionSDF3D](../docs/classes/class_gpuparticlescollisionsdf3d.md) — A baked signed distance field 3D particle collision shape affecting [GPUParticles3D](class_gpuparticles3d.md) nodes.
+- [GPUParticlesCollisionSphere3D](../docs/classes/class_gpuparticlescollisionsphere3d.md) — A sphere-shaped 3D particle collision shape affecting [GPUParticles3D](class_gpuparticles3d.md) nodes.
+- [Gradient](../docs/classes/class_gradient.md) — A color transition.
+- [GradientTexture1D](../docs/classes/class_gradienttexture1d.md) — A 1D texture that uses colors obtained from a [Gradient](class_gradient.md).
+- [GradientTexture2D](../docs/classes/class_gradienttexture2d.md) — A 2D texture that creates a pattern with colors obtained from a [Gradient](class_gradient.md).
+- [GraphEdit](../docs/classes/class_graphedit.md) — An editor for graph-like structures, using [GraphNode](class_graphnode.md)s.
+- [GraphElement](../docs/classes/class_graphelement.md) — A container that represents a basic element that can be placed inside a [GraphEdit](class_graphedit.md) control.
+- [GraphFrame](../docs/classes/class_graphframe.md) — GraphFrame is a special [GraphElement](class_graphelement.md) that can be used to organize other [GraphElement](class_graphelement.md)s inside a [GraphEdit](cla
+- [GraphNode](../docs/classes/class_graphnode.md) — A container with connection ports, representing a node in a [GraphEdit](class_graphedit.md).
+- [GridContainer](../docs/classes/class_gridcontainer.md) — A container that arranges its child controls in a grid layout.
+- [GridMap](../docs/classes/class_gridmap.md) — Node for 3D tile-based maps.
+- [GridMapEditorPlugin](../docs/classes/class_gridmapeditorplugin.md) — Editor for [GridMap](class_gridmap.md) nodes.
+- [GrooveJoint2D](../docs/classes/class_groovejoint2d.md) — A physics joint that restricts the movement of two 2D physics bodies to a fixed axis.
+- [HashingContext](../docs/classes/class_hashingcontext.md) — Provides functionality for computing cryptographic hashes chunk by chunk.
+- [HBoxContainer](../docs/classes/class_hboxcontainer.md) — A container that arranges its child controls horizontally.
+- [HeightMapShape3D](../docs/classes/class_heightmapshape3d.md) — A 3D heightmap shape used for physics collision.
+- [HFlowContainer](../docs/classes/class_hflowcontainer.md) — A container that arranges its child controls horizontally and wraps them around at the borders.
+- [HingeJoint3D](../docs/classes/class_hingejoint3d.md) — A physics joint that restricts the rotation of a 3D physics body around an axis relative to another physics body.
+- [HMACContext](../docs/classes/class_hmaccontext.md) — Used to create an HMAC for a message using a key.
+- [HScrollBar](../docs/classes/class_hscrollbar.md) — A horizontal scrollbar that goes from left (min) to right (max).
+- [HSeparator](../docs/classes/class_hseparator.md) — A horizontal line used for separating other controls.
+- [HSlider](../docs/classes/class_hslider.md) — A horizontal slider that goes from left (min) to right (max).
+- [HSplitContainer](../docs/classes/class_hsplitcontainer.md) — A container that splits two child controls horizontally and provides a grabber for adjusting the split ratio.
+- [HTTPClient](../docs/classes/class_httpclient.md) — Low-level hyper-text transfer protocol client.
+- [HTTPRequest](../docs/classes/class_httprequest.md) — A node with the ability to send HTTP(S) requests.
+- [IKModifier3D](../docs/classes/class_ikmodifier3d.md) — A node for inverse kinematics which may modify more than one bone.
+- [Image](../docs/classes/class_image.md) — Image datatype.
+- [ImageFormatLoader](../docs/classes/class_imageformatloader.md) — Base class to add support for specific image formats.
+- [ImageFormatLoaderExtension](../docs/classes/class_imageformatloaderextension.md) — Base class for creating [ImageFormatLoader](class_imageformatloader.md) extensions (adding support for extra image formats).
+- [ImageTexture](../docs/classes/class_imagetexture.md) — A [Texture2D](class_texture2d.md) based on an [Image](class_image.md).
+- [ImageTexture3D](../docs/classes/class_imagetexture3d.md) — Texture with 3 dimensions.
+- [ImageTextureLayered](../docs/classes/class_imagetexturelayered.md) — Base class for texture types which contain the data of multiple [ImageTexture](class_imagetexture.md)s. Each image is of the same size and format.
+- [ImmediateMesh](../docs/classes/class_immediatemesh.md) — Mesh optimized for creating geometry manually.
+- [ImporterMesh](../docs/classes/class_importermesh.md) — A [Resource](class_resource.md) that contains vertex array-based geometry during the import process.
+- [ImporterMeshInstance3D](../docs/classes/class_importermeshinstance3d.md) — contribute
+- [Input](../docs/classes/class_input.md) — A singleton for handling inputs.
+- [InputEvent](../docs/classes/class_inputevent.md) — Abstract base class for input events.
+- [InputEventAction](../docs/classes/class_inputeventaction.md) — An input event type for actions.
+- [InputEventFromWindow](../docs/classes/class_inputeventfromwindow.md) — Abstract base class for [Viewport](class_viewport.md)-based input events.
+- [InputEventGesture](../docs/classes/class_inputeventgesture.md) — Abstract base class for touch gestures.
+- [InputEventJoypadButton](../docs/classes/class_inputeventjoypadbutton.md) — Represents a gamepad button being pressed or released.
+- [InputEventJoypadMotion](../docs/classes/class_inputeventjoypadmotion.md) — Represents axis motions (such as joystick or analog triggers) from a gamepad.
+- [InputEventKey](../docs/classes/class_inputeventkey.md) — Represents a key on a keyboard being pressed or released.
+- [InputEventMagnifyGesture](../docs/classes/class_inputeventmagnifygesture.md) — Represents a magnifying touch gesture.
+- [InputEventMIDI](../docs/classes/class_inputeventmidi.md) — Represents a MIDI message from a MIDI device, such as a musical keyboard.
+- [InputEventMouse](../docs/classes/class_inputeventmouse.md) — Base input event type for mouse events.
+- [InputEventMouseButton](../docs/classes/class_inputeventmousebutton.md) — Represents a mouse button being pressed or released.
+- [InputEventMouseMotion](../docs/classes/class_inputeventmousemotion.md) — Represents a mouse or a pen movement.
+- [InputEventPanGesture](../docs/classes/class_inputeventpangesture.md) — Represents a panning touch gesture.
+- [InputEventScreenDrag](../docs/classes/class_inputeventscreendrag.md) — Represents a screen drag event.
+- [InputEventScreenTouch](../docs/classes/class_inputeventscreentouch.md) — Represents a screen touch event.
+- [InputEventShortcut](../docs/classes/class_inputeventshortcut.md) — Represents a triggered keyboard [Shortcut](class_shortcut.md).
+- [InputEventWithModifiers](../docs/classes/class_inputeventwithmodifiers.md) — Abstract base class for input events affected by modifier keys like `Shift` and `Alt`.
+- [InputMap](../docs/classes/class_inputmap.md) — A singleton that manages all [InputEventAction](class_inputeventaction.md)s.
+- [InstancePlaceholder](../docs/classes/class_instanceplaceholder.md) — Placeholder for the root [Node](class_node.md) of a [PackedScene](class_packedscene.md).
+- [int](../docs/classes/class_int.md) — A built-in type for integers.
+- [IntervalTweener](../docs/classes/class_intervaltweener.md) — Creates an idle interval in a [Tween](class_tween.md) animation.
+- [ItemList](../docs/classes/class_itemlist.md) — A vertical list of selectable items with one or multiple columns.
+- [IterateIK3D](../docs/classes/class_iterateik3d.md) — A [SkeletonModifier3D](class_skeletonmodifier3d.md) to approach the goal by repeating small rotations.
+- [JacobianIK3D](../docs/classes/class_jacobianik3d.md) — Jacobian transpose based inverse kinematics solver.
+- [JavaClass](../docs/classes/class_javaclass.md) — Represents a class from the Java Native Interface.
+- [JavaClassWrapper](../docs/classes/class_javaclasswrapper.md) — Provides access to the Java Native Interface.
+- [JavaObject](../docs/classes/class_javaobject.md) — Represents an object from the Java Native Interface.
+- [JavaScriptBridge](../docs/classes/class_javascriptbridge.md) — Singleton that connects the engine with the browser's JavaScript context in Web export.
+- [JavaScriptObject](../docs/classes/class_javascriptobject.md) — A wrapper class for web native JavaScript objects.
+- [JNISingleton](../docs/classes/class_jnisingleton.md) — Singleton that connects the engine with Android plugins to interface with native Android code.
+- [Joint2D](../docs/classes/class_joint2d.md) — Abstract base class for all 2D physics joints.
+- [Joint3D](../docs/classes/class_joint3d.md) — Abstract base class for all 3D physics joints.
+- [JointLimitation3D](../docs/classes/class_jointlimitation3d.md) — A base class of the limitation that interacts with [ChainIK3D](class_chainik3d.md).
+- [JointLimitationCone3D](../docs/classes/class_jointlimitationcone3d.md) — A cone shape limitation that interacts with [ChainIK3D](class_chainik3d.md).
+- [JSON](../docs/classes/class_json.md) — Helper class for creating and parsing JSON data.
+- [JSONRPC](../docs/classes/class_jsonrpc.md) — A helper to handle dictionaries which look like JSONRPC documents.
+- [KinematicCollision2D](../docs/classes/class_kinematiccollision2d.md) — Holds collision data from the movement of a [PhysicsBody2D](class_physicsbody2d.md).
+- [KinematicCollision3D](../docs/classes/class_kinematiccollision3d.md) — Holds collision data from the movement of a [PhysicsBody3D](class_physicsbody3d.md).
+- [Label](../docs/classes/class_label.md) — A control for displaying plain text.
+- [Label3D](../docs/classes/class_label3d.md) — A node for displaying plain text in 3D space.
+- [LabelSettings](../docs/classes/class_labelsettings.md) — Provides common settings to customize the text in a [Label](class_label.md).
+- [Light2D](../docs/classes/class_light2d.md) — Casts light in a 2D environment.
+- [Light3D](../docs/classes/class_light3d.md) — Provides a base class for different kinds of light nodes.
+- [LightmapGI](../docs/classes/class_lightmapgi.md) — Computes and stores baked lightmaps for fast global illumination.
+- [LightmapGIData](../docs/classes/class_lightmapgidata.md) — Contains baked lightmap and dynamic object probe data for [LightmapGI](class_lightmapgi.md).
+- [Lightmapper](../docs/classes/class_lightmapper.md) — Abstract class extended by lightmappers, for use in [LightmapGI](class_lightmapgi.md).
+- [LightmapperRD](../docs/classes/class_lightmapperrd.md) — The built-in GPU-based lightmapper for use with [LightmapGI](class_lightmapgi.md).
+- [LightmapProbe](../docs/classes/class_lightmapprobe.md) — Represents a single manually placed probe for dynamic object lighting with [LightmapGI](class_lightmapgi.md).
+- [LightOccluder2D](../docs/classes/class_lightoccluder2d.md) — Occludes light cast by a Light2D, casting shadows.
+- [LimitAngularVelocityModifier3D](../docs/classes/class_limitangularvelocitymodifier3d.md) — Limit bone rotation angular velocity.
+- [Line2D](../docs/classes/class_line2d.md) — A 2D polyline that can optionally be textured.
+- [LineBase3D](../docs/classes/class_linebase3d.md) — A base class to draw a 3D line in space.
+- [LineEdit](../docs/classes/class_lineedit.md) — An input field for single-line text.
+- [LinkButton](../docs/classes/class_linkbutton.md) — A button that represents a link.
+- [Logger](../docs/classes/class_logger.md) — Custom logger to receive messages from the internal error/warning stream.
+- [LookAtModifier3D](../docs/classes/class_lookatmodifier3d.md) — The **LookAtModifier3D** rotates a bone to look at a target.
+- [MainLoop](../docs/classes/class_mainloop.md) — Abstract base class for the game's main loop.
+- [MarginContainer](../docs/classes/class_margincontainer.md) — A container that keeps a margin around its child controls.
+- [Marker2D](../docs/classes/class_marker2d.md) — Generic 2D position hint for editing.
+- [Marker3D](../docs/classes/class_marker3d.md) — Generic 3D position hint for editing.
+- [Marshalls](../docs/classes/class_marshalls.md) — Data transformation (marshaling) and encoding helpers.
+- [Material](../docs/classes/class_material.md) — Virtual base class for applying visual properties to an object, such as color and roughness.
+- [MenuBar](../docs/classes/class_menubar.md) — A horizontal menu bar that creates a menu for each [PopupMenu](class_popupmenu.md) child.
+- [MenuButton](../docs/classes/class_menubutton.md) — A button that brings up a [PopupMenu](class_popupmenu.md) when clicked.
+- [Mesh](../docs/classes/class_mesh.md) — A [Resource](class_resource.md) that contains vertex array-based geometry.
+- [MeshConvexDecompositionSettings](../docs/classes/class_meshconvexdecompositionsettings.md) — Parameters to be used with a [Mesh](class_mesh.md) convex decomposition operation.
+- [MeshDataTool](../docs/classes/class_meshdatatool.md) — Helper tool to access and edit [Mesh](class_mesh.md) data.
+- [MeshInstance2D](../docs/classes/class_meshinstance2d.md) — Node used for displaying a [Mesh](class_mesh.md) in 2D.
+- [MeshInstance3D](../docs/classes/class_meshinstance3d.md) — Node that instances meshes into a scenario.
+- [MeshLibrary](../docs/classes/class_meshlibrary.md) — Library of meshes.
+- [MeshTexture](../docs/classes/class_meshtexture.md) — Simple texture that uses a mesh to draw itself.
+- [MethodTweener](../docs/classes/class_methodtweener.md) — Interpolates an abstract value and supplies it to a method called over time.
+- [MissingNode](../docs/classes/class_missingnode.md) — An internal editor class intended for keeping the data of unrecognized nodes.
+- [MissingResource](../docs/classes/class_missingresource.md) — An internal editor class intended for keeping the data of unrecognized resources.
+- [MobileVRInterface](../docs/classes/class_mobilevrinterface.md) — Generic mobile VR implementation.
+- [ModifierBoneTarget3D](../docs/classes/class_modifierbonetarget3d.md) — А node that dynamically copies the 3D transform of a bone in its parent [Skeleton3D](class_skeleton3d.md).
+- [MovieWriter](../docs/classes/class_moviewriter.md) — Abstract class for non-real-time video recording encoders.
+- [MultiMesh](../docs/classes/class_multimesh.md) — Provides high-performance drawing of a mesh multiple times using GPU instancing.
+- [MultiMeshInstance2D](../docs/classes/class_multimeshinstance2d.md) — Node that instances a [MultiMesh](class_multimesh.md) in 2D.
+- [MultiMeshInstance3D](../docs/classes/class_multimeshinstance3d.md) — Node that instances a [MultiMesh](class_multimesh.md).
+- [MultiplayerAPI](../docs/classes/class_multiplayerapi.md) — High-level multiplayer API interface.
+- [MultiplayerAPIExtension](../docs/classes/class_multiplayerapiextension.md) — Base class used for extending the [MultiplayerAPI](class_multiplayerapi.md).
+- [MultiplayerPeer](../docs/classes/class_multiplayerpeer.md) — Abstract class for specialized [PacketPeer](class_packetpeer.md)s used by the [MultiplayerAPI](class_multiplayerapi.md).
+- [MultiplayerPeerExtension](../docs/classes/class_multiplayerpeerextension.md) — Class that can be inherited to implement custom multiplayer API networking layers via GDExtension.
+- [MultiplayerSpawner](../docs/classes/class_multiplayerspawner.md) — Automatically replicates spawnable nodes from the authority to other multiplayer peers.
+- [MultiplayerSynchronizer](../docs/classes/class_multiplayersynchronizer.md) — Synchronizes properties from the multiplayer authority to the remote peers.
+- [Mutex](../docs/classes/class_mutex.md) — A binary [Semaphore](class_semaphore.md) for synchronization of multiple [Thread](class_thread.md)s.
+- [NativeMenu](../docs/classes/class_nativemenu.md) — A server interface for OS native menus.
+- [NavigationAgent2D](../docs/classes/class_navigationagent2d.md) — **Experimental:** This class may be changed or removed in future versions.
+- [NavigationAgent3D](../docs/classes/class_navigationagent3d.md) — **Experimental:** This class may be changed or removed in future versions.
+- [NavigationLink2D](../docs/classes/class_navigationlink2d.md) — **Experimental:** This class may be changed or removed in future versions.
+- [NavigationLink3D](../docs/classes/class_navigationlink3d.md) — **Experimental:** This class may be changed or removed in future versions.
+- [NavigationMesh](../docs/classes/class_navigationmesh.md) — **Experimental:** This class may be changed or removed in future versions.
+- [NavigationMeshGenerator](../docs/classes/class_navigationmeshgenerator.md) — **Deprecated:** This class may be changed or removed in future versions.
+- [NavigationMeshSourceGeometryData2D](../docs/classes/class_navigationmeshsourcegeometrydata2d.md) — **Experimental:** This class may be changed or removed in future versions.
+- [NavigationMeshSourceGeometryData3D](../docs/classes/class_navigationmeshsourcegeometrydata3d.md) — **Experimental:** This class may be changed or removed in future versions.
+- [NavigationObstacle2D](../docs/classes/class_navigationobstacle2d.md) — **Experimental:** This class may be changed or removed in future versions.
+- [NavigationObstacle3D](../docs/classes/class_navigationobstacle3d.md) — **Experimental:** This class may be changed or removed in future versions.
+- [NavigationPathQueryParameters2D](../docs/classes/class_navigationpathqueryparameters2d.md) — **Experimental:** This class may be changed or removed in future versions.
+- [NavigationPathQueryParameters3D](../docs/classes/class_navigationpathqueryparameters3d.md) — **Experimental:** This class may be changed or removed in future versions.
+- [NavigationPathQueryResult2D](../docs/classes/class_navigationpathqueryresult2d.md) — **Experimental:** This class may be changed or removed in future versions.
+- [NavigationPathQueryResult3D](../docs/classes/class_navigationpathqueryresult3d.md) — **Experimental:** This class may be changed or removed in future versions.
+- [NavigationPolygon](../docs/classes/class_navigationpolygon.md) — **Experimental:** This class may be changed or removed in future versions.
+- [NavigationRegion2D](../docs/classes/class_navigationregion2d.md) — **Experimental:** This class may be changed or removed in future versions.
+- [NavigationRegion3D](../docs/classes/class_navigationregion3d.md) — **Experimental:** This class may be changed or removed in future versions.
+- [NavigationServer2D](../docs/classes/class_navigationserver2d.md) — **Experimental:** This class may be changed or removed in future versions.
+- [NavigationServer2DManager](../docs/classes/class_navigationserver2dmanager.md) — A singleton for managing [NavigationServer2D](class_navigationserver2d.md) implementations.
+- [NavigationServer3D](../docs/classes/class_navigationserver3d.md) — **Experimental:** This class may be changed or removed in future versions.
+- [NavigationServer3DManager](../docs/classes/class_navigationserver3dmanager.md) — A singleton for managing [NavigationServer3D](class_navigationserver3d.md) implementations.
+- [NinePatchRect](../docs/classes/class_ninepatchrect.md) — A control that displays a texture by keeping its corners intact, but tiling its edges and center.
+- [Node](../docs/classes/class_node.md) — Base class for all scene objects.
+- [Node2D](../docs/classes/class_node2d.md) — A 2D game object, inherited by all 2D-related nodes. Has a position, rotation, scale, and skew.
+- [Node3D](../docs/classes/class_node3d.md) — Base object in 3D space, inherited by all 3D nodes.
+- [Node3DGizmo](../docs/classes/class_node3dgizmo.md) — Abstract class to expose editor gizmos for [Node3D](class_node3d.md).
+- [NodePath](../docs/classes/class_nodepath.md) — A pre-parsed scene tree path.
+- [Noise](../docs/classes/class_noise.md) — Abstract base class for noise generators.
+- [NoiseTexture2D](../docs/classes/class_noisetexture2d.md) — A 2D texture filled with noise generated by a [Noise](class_noise.md) object.
+- [NoiseTexture3D](../docs/classes/class_noisetexture3d.md) — A 3D texture filled with noise generated by a [Noise](class_noise.md) object.
+- [Object](../docs/classes/class_object.md) — Base class for all other classes in the engine.
+- [Occluder3D](../docs/classes/class_occluder3d.md) — Occluder shape resource for use with occlusion culling in [OccluderInstance3D](class_occluderinstance3d.md).
+- [OccluderInstance3D](../docs/classes/class_occluderinstance3d.md) — Provides occlusion culling for 3D nodes, which improves performance in closed areas.
+- [OccluderPolygon2D](../docs/classes/class_occluderpolygon2d.md) — Defines a 2D polygon for LightOccluder2D.
+- [OfflineMultiplayerPeer](../docs/classes/class_offlinemultiplayerpeer.md) — A [MultiplayerPeer](class_multiplayerpeer.md) which is always connected and acts as a server.
+- [OggPacketSequence](../docs/classes/class_oggpacketsequence.md) — A sequence of Ogg packets.
+- [OggPacketSequencePlayback](../docs/classes/class_oggpacketsequenceplayback.md) — contribute
+- [OmniLight3D](../docs/classes/class_omnilight3d.md) — Omnidirectional light, such as a light bulb or a candle.
+- [OpenXRAction](../docs/classes/class_openxraction.md) — An OpenXR action.
+- [OpenXRActionBindingModifier](../docs/classes/class_openxractionbindingmodifier.md) — Binding modifier that applies on individual actions related to an interaction profile.
+- [OpenXRActionMap](../docs/classes/class_openxractionmap.md) — Collection of [OpenXRActionSet](class_openxractionset.md) and [OpenXRInteractionProfile](class_openxrinteractionprofile.md) resources for the OpenXR module.
+- [OpenXRActionSet](../docs/classes/class_openxractionset.md) — Collection of [OpenXRAction](class_openxraction.md) resources that make up an action set.
+- [OpenXRAnalogThresholdModifier](../docs/classes/class_openxranalogthresholdmodifier.md) — The analog threshold binding modifier can modify a float input to a boolean input with specified thresholds.
+- [OpenXRAnchorTracker](../docs/classes/class_openxranchortracker.md) — **Experimental:** This class may be changed or removed in future versions.
+- [OpenXRAndroidThreadSettingsExtension](../docs/classes/class_openxrandroidthreadsettingsextension.md) — Wraps the [XR_KHR_android_thread_settings](https://registry.khronos.org/OpenXR/specs/1.1/html/xrspec.html#XR_KHR_android_thread_settings) extension.
+- [OpenXRAPIExtension](../docs/classes/class_openxrapiextension.md) — Makes the OpenXR API available for GDExtension.
+- [OpenXRBindingModifier](../docs/classes/class_openxrbindingmodifier.md) — Binding modifier base class.
+- [OpenXRBindingModifierEditor](../docs/classes/class_openxrbindingmodifiereditor.md) — Binding modifier editor.
+- [OpenXRCompositionLayer](../docs/classes/class_openxrcompositionlayer.md) — **Experimental:** This class may be changed or removed in future versions.
+- [OpenXRCompositionLayerCylinder](../docs/classes/class_openxrcompositionlayercylinder.md) — **Experimental:** This class may be changed or removed in future versions.
+- [OpenXRCompositionLayerEquirect](../docs/classes/class_openxrcompositionlayerequirect.md) — **Experimental:** This class may be changed or removed in future versions.
+- [OpenXRCompositionLayerQuad](../docs/classes/class_openxrcompositionlayerquad.md) — **Experimental:** This class may be changed or removed in future versions.
+- [OpenXRDpadBindingModifier](../docs/classes/class_openxrdpadbindingmodifier.md) — The DPad binding modifier converts an axis input to a dpad output.
+- [OpenXRExtensionWrapper](../docs/classes/class_openxrextensionwrapper.md) — Allows implementing OpenXR extensions with GDExtension.
+- [OpenXRExtensionWrapperExtension](../docs/classes/class_openxrextensionwrapperextension.md) — **Deprecated:** Use [OpenXRExtensionWrapper](class_openxrextensionwrapper.md) instead.
+- [OpenXRFoveatedInsetViewport](../docs/classes/class_openxrfoveatedinsetviewport.md) — This viewport is used for rendering our foveated inset.
+- [OpenXRFrameSynthesisExtension](../docs/classes/class_openxrframesynthesisextension.md) — The OpenXR Frame synthesis extension allows for advanced reprojection at low(er) framerates.
+- [OpenXRFutureExtension](../docs/classes/class_openxrfutureextension.md) — The OpenXR Future extension allows for asynchronous APIs to be used.
+- [OpenXRFutureResult](../docs/classes/class_openxrfutureresult.md) — Result object tracking the asynchronous result of an OpenXR Future object.
+- [OpenXRHand](../docs/classes/class_openxrhand.md) — **Deprecated:** Use [XRHandModifier3D](class_xrhandmodifier3d.md) instead.
+- [OpenXRHapticBase](../docs/classes/class_openxrhapticbase.md) — OpenXR Haptic feedback base class.
+- [OpenXRHapticVibration](../docs/classes/class_openxrhapticvibration.md) — Vibration haptic feedback.
+- [OpenXRInteractionProfile](../docs/classes/class_openxrinteractionprofile.md) — Suggested bindings object for OpenXR.
+- [OpenXRInteractionProfileEditor](../docs/classes/class_openxrinteractionprofileeditor.md) — Default OpenXR interaction profile editor.
+- [OpenXRInteractionProfileEditorBase](../docs/classes/class_openxrinteractionprofileeditorbase.md) — Base class for editing interaction profiles.
+- [OpenXRInteractionProfileMetadata](../docs/classes/class_openxrinteractionprofilemetadata.md) — Meta class registering supported devices in OpenXR.
+- [OpenXRInterface](../docs/classes/class_openxrinterface.md) — Our OpenXR interface.
+- [OpenXRIPBinding](../docs/classes/class_openxripbinding.md) — Defines a binding between an [OpenXRAction](class_openxraction.md) and an XR input or output.
+- [OpenXRIPBindingModifier](../docs/classes/class_openxripbindingmodifier.md) — Binding modifier that applies directly on an interaction profile.
+- [OpenXRMarkerTracker](../docs/classes/class_openxrmarkertracker.md) — **Experimental:** This class may be changed or removed in future versions.
+- [OpenXRPlaneTracker](../docs/classes/class_openxrplanetracker.md) — **Experimental:** This class may be changed or removed in future versions.
+- [OpenXRRenderModel](../docs/classes/class_openxrrendermodel.md) — This node will display an OpenXR render model.
+- [OpenXRRenderModelExtension](../docs/classes/class_openxrrendermodelextension.md) — This class implements the OpenXR Render Model Extension.
+- [OpenXRRenderModelManager](../docs/classes/class_openxrrendermodelmanager.md) — Helper node that will automatically manage displaying render models.
+- [OpenXRSpatialAnchorCapability](../docs/classes/class_openxrspatialanchorcapability.md) — **Experimental:** This class may be changed or removed in future versions.
+- [OpenXRSpatialCapabilityConfigurationAnchor](../docs/classes/class_openxrspatialcapabilityconfigurationanchor.md) — **Experimental:** This class may be changed or removed in future versions.
+- [OpenXRSpatialCapabilityConfigurationAprilTag](../docs/classes/class_openxrspatialcapabilityconfigurationapriltag.md) — **Experimental:** This class may be changed or removed in future versions.
+- [OpenXRSpatialCapabilityConfigurationAruco](../docs/classes/class_openxrspatialcapabilityconfigurationaruco.md) — **Experimental:** This class may be changed or removed in future versions.
+- [OpenXRSpatialCapabilityConfigurationBaseHeader](../docs/classes/class_openxrspatialcapabilityconfigurationbaseheader.md) — **Experimental:** This class may be changed or removed in future versions.
+- [OpenXRSpatialCapabilityConfigurationMicroQrCode](../docs/classes/class_openxrspatialcapabilityconfigurationmicroqrcode.md) — **Experimental:** This class may be changed or removed in future versions.
+- [OpenXRSpatialCapabilityConfigurationPlaneTracking](../docs/classes/class_openxrspatialcapabilityconfigurationplanetracking.md) — **Experimental:** This class may be changed or removed in future versions.
+- [OpenXRSpatialCapabilityConfigurationQrCode](../docs/classes/class_openxrspatialcapabilityconfigurationqrcode.md) — **Experimental:** This class may be changed or removed in future versions.
+- [OpenXRSpatialComponentAnchorList](../docs/classes/class_openxrspatialcomponentanchorlist.md) — **Experimental:** This class may be changed or removed in future versions.
+- [OpenXRSpatialComponentBounded2DList](../docs/classes/class_openxrspatialcomponentbounded2dlist.md) — **Experimental:** This class may be changed or removed in future versions.
+- [OpenXRSpatialComponentBounded3DList](../docs/classes/class_openxrspatialcomponentbounded3dlist.md) — **Experimental:** This class may be changed or removed in future versions.
+- [OpenXRSpatialComponentData](../docs/classes/class_openxrspatialcomponentdata.md) — **Experimental:** This class may be changed or removed in future versions.
+- [OpenXRSpatialComponentMarkerList](../docs/classes/class_openxrspatialcomponentmarkerlist.md) — **Experimental:** This class may be changed or removed in future versions.
+- [OpenXRSpatialComponentMesh2DList](../docs/classes/class_openxrspatialcomponentmesh2dlist.md) — **Experimental:** This class may be changed or removed in future versions.
+- [OpenXRSpatialComponentMesh3DList](../docs/classes/class_openxrspatialcomponentmesh3dlist.md) — **Experimental:** This class may be changed or removed in future versions.
+- [OpenXRSpatialComponentParentList](../docs/classes/class_openxrspatialcomponentparentlist.md) — **Experimental:** This class may be changed or removed in future versions.
+- [OpenXRSpatialComponentPersistenceList](../docs/classes/class_openxrspatialcomponentpersistencelist.md) — **Experimental:** This class may be changed or removed in future versions.
+- [OpenXRSpatialComponentPlaneAlignmentList](../docs/classes/class_openxrspatialcomponentplanealignmentlist.md) — **Experimental:** This class may be changed or removed in future versions.
+- [OpenXRSpatialComponentPlaneSemanticLabelList](../docs/classes/class_openxrspatialcomponentplanesemanticlabellist.md) — **Experimental:** This class may be changed or removed in future versions.
+- [OpenXRSpatialComponentPolygon2DList](../docs/classes/class_openxrspatialcomponentpolygon2dlist.md) — **Experimental:** This class may be changed or removed in future versions.
+- [OpenXRSpatialContainerExtension](../docs/classes/class_openxrspatialcontainerextension.md) — OpenXR extension that handles spatial containers.
+- [OpenXRSpatialContainerSelfRenderingExtension](../docs/classes/class_openxrspatialcontainerselfrenderingextension.md) — OpenXR extension that defines "self rendering" for spatial containers.
+- [OpenXRSpatialContainerState](../docs/classes/class_openxrspatialcontainerstate.md) — An object representing the state of an OpenXR spatial container.
+- [OpenXRSpatialContextPersistenceConfig](../docs/classes/class_openxrspatialcontextpersistenceconfig.md) — **Experimental:** This class may be changed or removed in future versions.
+- [OpenXRSpatialEntityExtension](../docs/classes/class_openxrspatialentityextension.md) — **Experimental:** This class may be changed or removed in future versions.
+- [OpenXRSpatialEntityTracker](../docs/classes/class_openxrspatialentitytracker.md) — **Experimental:** This class may be changed or removed in future versions.
+- [OpenXRSpatialMarkerTrackingCapability](../docs/classes/class_openxrspatialmarkertrackingcapability.md) — **Experimental:** This class may be changed or removed in future versions.
+- [OpenXRSpatialPlaneTrackingCapability](../docs/classes/class_openxrspatialplanetrackingcapability.md) — **Experimental:** This class may be changed or removed in future versions.
+- [OpenXRSpatialQueryResultData](../docs/classes/class_openxrspatialqueryresultdata.md) — **Experimental:** This class may be changed or removed in future versions.
+- [OpenXRStructureBase](../docs/classes/class_openxrstructurebase.md) — Object for storing OpenXR structure data.
+- [OpenXRVisibilityMask](../docs/classes/class_openxrvisibilitymask.md) — Draws a stereo correct visibility mask.
+- [OptimizedTranslation](../docs/classes/class_optimizedtranslation.md) — An optimized translation.
+- [OptionButton](../docs/classes/class_optionbutton.md) — A button that brings up a dropdown with selectable options when pressed.
+- [ORMMaterial3D](../docs/classes/class_ormmaterial3d.md) — A PBR (Physically Based Rendering) material to be used on 3D objects. Uses an ORM texture.
+- [PackedByteArray](../docs/classes/class_packedbytearray.md) — A packed array of bytes.
+- [PackedColorArray](../docs/classes/class_packedcolorarray.md) — A packed array of [Color](class_color.md)s.
+- [PackedDataContainer](../docs/classes/class_packeddatacontainer.md) — **Deprecated:** Use [@GlobalScope.var_to_bytes()](class_@globalscope.md) or [FileAccess.store_var()](class_fileaccess.md) instead. To enable data compression, u
+- [PackedDataContainerRef](../docs/classes/class_packeddatacontainerref.md) — **Deprecated:** Use [@GlobalScope.var_to_bytes()](class_@globalscope.md) or [FileAccess.store_var()](class_fileaccess.md) instead. To enable data compression, u
+- [PackedFloat32Array](../docs/classes/class_packedfloat32array.md) — A packed array of 32-bit floating-point values.
+- [PackedFloat64Array](../docs/classes/class_packedfloat64array.md) — A packed array of 64-bit floating-point values.
+- [PackedInt32Array](../docs/classes/class_packedint32array.md) — A packed array of 32-bit integers.
+- [PackedInt64Array](../docs/classes/class_packedint64array.md) — A packed array of 64-bit integers.
+- [PackedScene](../docs/classes/class_packedscene.md) — An abstraction of a serialized scene.
+- [PackedStringArray](../docs/classes/class_packedstringarray.md) — A packed array of [String](class_string.md)s.
+- [PackedVector2Array](../docs/classes/class_packedvector2array.md) — A packed array of [Vector2](class_vector2.md)s.
+- [PackedVector3Array](../docs/classes/class_packedvector3array.md) — A packed array of [Vector3](class_vector3.md)s.
+- [PackedVector4Array](../docs/classes/class_packedvector4array.md) — A packed array of [Vector4](class_vector4.md)s.
+- [PacketPeer](../docs/classes/class_packetpeer.md) — Abstraction and base class for packet-based protocols.
+- [PacketPeerDTLS](../docs/classes/class_packetpeerdtls.md) — DTLS packet peer.
+- [PacketPeerExtension](../docs/classes/class_packetpeerextension.md) — contribute
+- [PacketPeerStream](../docs/classes/class_packetpeerstream.md) — Wrapper to use a PacketPeer over a StreamPeer.
+- [PacketPeerUDP](../docs/classes/class_packetpeerudp.md) — UDP packet peer.
+- [Panel](../docs/classes/class_panel.md) — A GUI control that displays a [StyleBox](class_stylebox.md).
+- [PanelContainer](../docs/classes/class_panelcontainer.md) — A container that keeps its child controls within the area of a [StyleBox](class_stylebox.md).
+- [PanoramaSkyMaterial](../docs/classes/class_panoramaskymaterial.md) — A material that provides a special texture to a [Sky](class_sky.md), usually an HDR panorama.
+- [Parallax2D](../docs/classes/class_parallax2d.md) — A node used to create a parallax scrolling background.
+- [ParallaxBackground](../docs/classes/class_parallaxbackground.md) — **Deprecated:** Use the [Parallax2D](class_parallax2d.md) node instead.
+- [ParallaxLayer](../docs/classes/class_parallaxlayer.md) — **Deprecated:** Use the [Parallax2D](class_parallax2d.md) node instead.
+- [ParticleProcessMaterial](../docs/classes/class_particleprocessmaterial.md) — Holds a particle configuration for [GPUParticles2D](class_gpuparticles2d.md) or [GPUParticles3D](class_gpuparticles3d.md) nodes.
+- [Path2D](../docs/classes/class_path2d.md) — Contains a [Curve2D](class_curve2d.md) path for [PathFollow2D](class_pathfollow2d.md) nodes to follow.
+- [Path3D](../docs/classes/class_path3d.md) — Contains a [Curve3D](class_curve3d.md) path for [PathFollow3D](class_pathfollow3d.md) nodes to follow.
+- [PathFollow2D](../docs/classes/class_pathfollow2d.md) — Point sampler for a [Path2D](class_path2d.md).
+- [PathFollow3D](../docs/classes/class_pathfollow3d.md) — Point sampler for a [Path3D](class_path3d.md).
+- [PCKPacker](../docs/classes/class_pckpacker.md) — Creates packages that can be loaded into a running project.
+- [Performance](../docs/classes/class_performance.md) — Exposes performance-related data.
+- [PhysicalBone2D](../docs/classes/class_physicalbone2d.md) — A [RigidBody2D](class_rigidbody2d.md)-derived node used to make [Bone2D](class_bone2d.md)s in a [Skeleton2D](class_skeleton2d.md) react to physics.
+- [PhysicalBone3D](../docs/classes/class_physicalbone3d.md) — A physics body used to make bones in a [Skeleton3D](class_skeleton3d.md) react to physics.
+- [PhysicalBoneSimulator3D](../docs/classes/class_physicalbonesimulator3d.md) — Node that can be the parent of [PhysicalBone3D](class_physicalbone3d.md) and can apply the simulation results to [Skeleton3D](class_skeleton3d.md).
+- [PhysicalSkyMaterial](../docs/classes/class_physicalskymaterial.md) — A material that defines a sky for a [Sky](class_sky.md) resource by a set of physical properties.
+- [PhysicsBody2D](../docs/classes/class_physicsbody2d.md) — Abstract base class for 2D game objects affected by physics.
+- [PhysicsBody3D](../docs/classes/class_physicsbody3d.md) — Abstract base class for 3D game objects affected by physics.
+- [PhysicsCastMotionResult2D](../docs/classes/class_physicscastmotionresult2d.md) — Stores the result of a shape motion cast query.
+- [PhysicsCastMotionResult3D](../docs/classes/class_physicscastmotionresult3d.md) — Stores the result of a shape motion cast query.
+- [PhysicsCollideShapeResult2D](../docs/classes/class_physicscollideshaperesult2d.md) — Stores the collision points of a shape collision query.
+- [PhysicsCollideShapeResult3D](../docs/classes/class_physicscollideshaperesult3d.md) — Stores the collision points of a shape collision query.
+- [PhysicsDirectBodyState2D](../docs/classes/class_physicsdirectbodystate2d.md) — Provides direct access to a physics body in the [PhysicsServer2D](class_physicsserver2d.md).
+- [PhysicsDirectBodyState2DExtension](../docs/classes/class_physicsdirectbodystate2dextension.md) — Provides virtual methods that can be overridden to create custom [PhysicsDirectBodyState2D](class_physicsdirectbodystate2d.md) implementations.
+- [PhysicsDirectBodyState3D](../docs/classes/class_physicsdirectbodystate3d.md) — Provides direct access to a physics body in the [PhysicsServer3D](class_physicsserver3d.md).
+- [PhysicsDirectBodyState3DExtension](../docs/classes/class_physicsdirectbodystate3dextension.md) — Provides virtual methods that can be overridden to create custom [PhysicsDirectBodyState3D](class_physicsdirectbodystate3d.md) implementations.
+- [PhysicsDirectSpaceState2D](../docs/classes/class_physicsdirectspacestate2d.md) — Provides direct access to a physics space in the [PhysicsServer2D](class_physicsserver2d.md).
+- [PhysicsDirectSpaceState2DExtension](../docs/classes/class_physicsdirectspacestate2dextension.md) — Provides virtual methods that can be overridden to create custom [PhysicsDirectSpaceState2D](class_physicsdirectspacestate2d.md) implementations.
+- [PhysicsDirectSpaceState3D](../docs/classes/class_physicsdirectspacestate3d.md) — Provides direct access to a physics space in the [PhysicsServer3D](class_physicsserver3d.md).
+- [PhysicsDirectSpaceState3DExtension](../docs/classes/class_physicsdirectspacestate3dextension.md) — Provides virtual methods that can be overridden to create custom [PhysicsDirectSpaceState3D](class_physicsdirectspacestate3d.md) implementations.
+- [PhysicsGetRestInfoResult2D](../docs/classes/class_physicsgetrestinforesult2d.md) — Stores the nearest collision information of a shape query.
+- [PhysicsGetRestInfoResult3D](../docs/classes/class_physicsgetrestinforesult3d.md) — Stores the nearest collision information of a shape query.
+- [PhysicsIntersectPointResult2D](../docs/classes/class_physicsintersectpointresult2d.md) — Stores the results of a point intersection query.
+- [PhysicsIntersectPointResult3D](../docs/classes/class_physicsintersectpointresult3d.md) — Stores the results of a point intersection query.
+- [PhysicsIntersectRayResult2D](../docs/classes/class_physicsintersectrayresult2d.md) — Stores the result of a ray intersection query.
+- [PhysicsIntersectRayResult3D](../docs/classes/class_physicsintersectrayresult3d.md) — Stores the result of a ray intersection query.
+- [PhysicsIntersectShapeResult2D](../docs/classes/class_physicsintersectshaperesult2d.md) — Stores the results of a shape intersection query.
+- [PhysicsIntersectShapeResult3D](../docs/classes/class_physicsintersectshaperesult3d.md) — Stores the results of a shape intersection query.
+- [PhysicsMaterial](../docs/classes/class_physicsmaterial.md) — Holds physics-related properties of a surface, namely its roughness and bounciness.
+- [PhysicsPointQueryParameters2D](../docs/classes/class_physicspointqueryparameters2d.md) — Provides parameters for [PhysicsDirectSpaceState2D.intersect_point()](class_physicsdirectspacestate2d.md).
+- [PhysicsPointQueryParameters3D](../docs/classes/class_physicspointqueryparameters3d.md) — Provides parameters for [PhysicsDirectSpaceState3D.intersect_point()](class_physicsdirectspacestate3d.md).
+- [PhysicsRayQueryParameters2D](../docs/classes/class_physicsrayqueryparameters2d.md) — Provides parameters for [PhysicsDirectSpaceState2D.intersect_ray()](class_physicsdirectspacestate2d.md).
+- [PhysicsRayQueryParameters3D](../docs/classes/class_physicsrayqueryparameters3d.md) — Provides parameters for [PhysicsDirectSpaceState3D.intersect_ray()](class_physicsdirectspacestate3d.md).
+- [PhysicsServer2D](../docs/classes/class_physicsserver2d.md) — A server interface for low-level 2D physics access.
+- [PhysicsServer2DExtension](../docs/classes/class_physicsserver2dextension.md) — Provides virtual methods that can be overridden to create custom [PhysicsServer2D](class_physicsserver2d.md) implementations.
+- [PhysicsServer2DManager](../docs/classes/class_physicsserver2dmanager.md) — A singleton for managing [PhysicsServer2D](class_physicsserver2d.md) implementations.
+- [PhysicsServer3D](../docs/classes/class_physicsserver3d.md) — A server interface for low-level 3D physics access.
+- [PhysicsServer3DExtension](../docs/classes/class_physicsserver3dextension.md) — Provides virtual methods that can be overridden to create custom [PhysicsServer3D](class_physicsserver3d.md) implementations.
+- [PhysicsServer3DManager](../docs/classes/class_physicsserver3dmanager.md) — A singleton for managing [PhysicsServer3D](class_physicsserver3d.md) implementations.
+- [PhysicsServer3DRenderingServerHandler](../docs/classes/class_physicsserver3drenderingserverhandler.md) — A class used to provide [PhysicsServer3DExtension._soft_body_update_rendering_server()](class_physicsserver3dextension.md) with a rendering handler for soft bod
+- [PhysicsShapeQueryParameters2D](../docs/classes/class_physicsshapequeryparameters2d.md) — Provides parameters for [PhysicsDirectSpaceState2D](class_physicsdirectspacestate2d.md)'s methods.
+- [PhysicsShapeQueryParameters3D](../docs/classes/class_physicsshapequeryparameters3d.md) — Provides parameters for [PhysicsDirectSpaceState3D](class_physicsdirectspacestate3d.md)'s methods.
+- [PhysicsTestMotionParameters2D](../docs/classes/class_physicstestmotionparameters2d.md) — Provides parameters for [PhysicsServer2D.body_test_motion()](class_physicsserver2d.md).
+- [PhysicsTestMotionParameters3D](../docs/classes/class_physicstestmotionparameters3d.md) — Provides parameters for [PhysicsServer3D.body_test_motion()](class_physicsserver3d.md).
+- [PhysicsTestMotionResult2D](../docs/classes/class_physicstestmotionresult2d.md) — Describes the motion and collision result from [PhysicsServer2D.body_test_motion()](class_physicsserver2d.md).
+- [PhysicsTestMotionResult3D](../docs/classes/class_physicstestmotionresult3d.md) — Describes the motion and collision result from [PhysicsServer3D.body_test_motion()](class_physicsserver3d.md).
+- [PinJoint2D](../docs/classes/class_pinjoint2d.md) — A physics joint that attaches two 2D physics bodies at a single point, allowing them to freely rotate.
+- [PinJoint3D](../docs/classes/class_pinjoint3d.md) — A physics joint that attaches two 3D physics bodies at a single point, allowing them to freely rotate.
+- [PlaceholderCubemap](../docs/classes/class_placeholdercubemap.md) — A [Cubemap](class_cubemap.md) without image data.
+- [PlaceholderCubemapArray](../docs/classes/class_placeholdercubemaparray.md) — A [CubemapArray](class_cubemaparray.md) without image data.
+- [PlaceholderMaterial](../docs/classes/class_placeholdermaterial.md) — Placeholder class for a material.
+- [PlaceholderMesh](../docs/classes/class_placeholdermesh.md) — Placeholder class for a mesh.
+- [PlaceholderTexture2D](../docs/classes/class_placeholdertexture2d.md) — Placeholder class for a 2-dimensional texture.
+- [PlaceholderTexture2DArray](../docs/classes/class_placeholdertexture2darray.md) — Placeholder class for a 2-dimensional texture array.
+- [PlaceholderTexture3D](../docs/classes/class_placeholdertexture3d.md) — Placeholder class for a 3-dimensional texture.
+- [PlaceholderTextureLayered](../docs/classes/class_placeholdertexturelayered.md) — Placeholder class for a 2-dimensional texture array.
+- [Plane](../docs/classes/class_plane.md) — A plane in Hessian normal form.
+- [PlaneMesh](../docs/classes/class_planemesh.md) — Class representing a planar [PrimitiveMesh](class_primitivemesh.md).
+- [PointLight2D](../docs/classes/class_pointlight2d.md) — Positional 2D light source.
+- [PointMesh](../docs/classes/class_pointmesh.md) — Mesh with a single point primitive.
+- [Polygon2D](../docs/classes/class_polygon2d.md) — A 2D polygon.
+- [PolygonOccluder3D](../docs/classes/class_polygonoccluder3d.md) — Flat 2D polygon shape for use with occlusion culling in [OccluderInstance3D](class_occluderinstance3d.md).
+- [PolygonPathFinder](../docs/classes/class_polygonpathfinder.md) — contribute
+- [Popup](../docs/classes/class_popup.md) — Base class for contextual windows and panels with fixed position.
+- [PopupMenu](../docs/classes/class_popupmenu.md) — A modal window used to display a list of options.
+- [PopupPanel](../docs/classes/class_popuppanel.md) — A popup with a panel background.
+- [PortableCompressedTexture2D](../docs/classes/class_portablecompressedtexture2d.md) — Provides a compressed texture for disk and/or VRAM in a way that is portable.
+- [PrimitiveMesh](../docs/classes/class_primitivemesh.md) — Base class for all primitive meshes. Handles applying a [Material](class_material.md) to a primitive mesh.
+- [PrismMesh](../docs/classes/class_prismmesh.md) — Class representing a prism-shaped [PrimitiveMesh](class_primitivemesh.md).
+- [ProceduralSkyMaterial](../docs/classes/class_proceduralskymaterial.md) — A material that defines a simple sky for a [Sky](class_sky.md) resource.
+- [ProgressBar](../docs/classes/class_progressbar.md) — A control used for visual representation of a percentage.
+- [Projection](../docs/classes/class_projection.md) — A 4×4 matrix for 3D projective transformations.
+- [ProjectSettings](../docs/classes/class_projectsettings.md) — Stores globally-accessible variables.
+- [PropertyTweener](../docs/classes/class_propertytweener.md) — Interpolates an [Object](class_object.md)'s property over time.
+- [QuadMesh](../docs/classes/class_quadmesh.md) — Class representing a square mesh facing the camera.
+- [QuadOccluder3D](../docs/classes/class_quadoccluder3d.md) — Flat plane shape for use with occlusion culling in [OccluderInstance3D](class_occluderinstance3d.md).
+- [Quaternion](../docs/classes/class_quaternion.md) — A unit quaternion used for representing 3D rotations.
+- [RandomNumberGenerator](../docs/classes/class_randomnumbergenerator.md) — Provides methods for generating pseudo-random numbers.
+- [Range](../docs/classes/class_range.md) — Abstract base class for controls that represent a number within a range.
+- [RayCast2D](../docs/classes/class_raycast2d.md) — A ray in 2D space, used to find the first collision object it intersects.
+- [RayCast3D](../docs/classes/class_raycast3d.md) — A ray in 3D space, used to find the first collision object it intersects.
+- [RDAccelerationStructureGeometry](../docs/classes/class_rdaccelerationstructuregeometry.md) — **Experimental:** This class may be changed or removed in future versions.
+- [RDAccelerationStructureInstance](../docs/classes/class_rdaccelerationstructureinstance.md) — **Experimental:** This class may be changed or removed in future versions.
+- [RDAttachmentFormat](../docs/classes/class_rdattachmentformat.md) — Attachment format (used by [RenderingDevice](class_renderingdevice.md)).
+- [RDFramebufferPass](../docs/classes/class_rdframebufferpass.md) — Framebuffer pass attachment description (used by [RenderingDevice](class_renderingdevice.md)).
+- [RDHitGroup](../docs/classes/class_rdhitgroup.md) — **Experimental:** This class may be changed or removed in future versions.
+- [RDPipelineColorBlendState](../docs/classes/class_rdpipelinecolorblendstate.md) — Pipeline color blend state (used by [RenderingDevice](class_renderingdevice.md)).
+- [RDPipelineColorBlendStateAttachment](../docs/classes/class_rdpipelinecolorblendstateattachment.md) — Pipeline color blend state attachment (used by [RenderingDevice](class_renderingdevice.md)).
+- [RDPipelineDepthStencilState](../docs/classes/class_rdpipelinedepthstencilstate.md) — Pipeline depth/stencil state (used by [RenderingDevice](class_renderingdevice.md)).
+- [RDPipelineMultisampleState](../docs/classes/class_rdpipelinemultisamplestate.md) — Pipeline multisample state (used by [RenderingDevice](class_renderingdevice.md)).
+- [RDPipelineRasterizationState](../docs/classes/class_rdpipelinerasterizationstate.md) — Pipeline rasterization state (used by [RenderingDevice](class_renderingdevice.md)).
+- [RDPipelineShader](../docs/classes/class_rdpipelineshader.md) — **Experimental:** This class may be changed or removed in future versions.
+- [RDPipelineSpecializationConstant](../docs/classes/class_rdpipelinespecializationconstant.md) — Pipeline specialization constant (used by [RenderingDevice](class_renderingdevice.md)).
+- [RDSamplerState](../docs/classes/class_rdsamplerstate.md) — Sampler state (used by [RenderingDevice](class_renderingdevice.md)).
+- [RDShaderFile](../docs/classes/class_rdshaderfile.md) — Compiled shader file in SPIR-V form (used by [RenderingDevice](class_renderingdevice.md)). Not to be confused with Godot's own [Shader](class_shader.md).
+- [RDShaderSource](../docs/classes/class_rdshadersource.md) — Shader source code (used by [RenderingDevice](class_renderingdevice.md)).
+- [RDShaderSPIRV](../docs/classes/class_rdshaderspirv.md) — SPIR-V intermediate representation as part of an [RDShaderFile](class_rdshaderfile.md) (used by [RenderingDevice](class_renderingdevice.md)).
+- [RDTextureFormat](../docs/classes/class_rdtextureformat.md) — Texture format (used by [RenderingDevice](class_renderingdevice.md)).
+- [RDTextureView](../docs/classes/class_rdtextureview.md) — Texture view (used by [RenderingDevice](class_renderingdevice.md)).
+- [RDUniform](../docs/classes/class_rduniform.md) — Shader uniform (used by [RenderingDevice](class_renderingdevice.md)).
+- [RDVertexAttribute](../docs/classes/class_rdvertexattribute.md) — Vertex attribute (used by [RenderingDevice](class_renderingdevice.md)).
+- [Rect2](../docs/classes/class_rect2.md) — A 2D axis-aligned bounding box using floating-point coordinates.
+- [Rect2i](../docs/classes/class_rect2i.md) — A 2D axis-aligned bounding box using integer coordinates.
+- [RectangleShape2D](../docs/classes/class_rectangleshape2d.md) — A 2D rectangle shape used for physics collision.
+- [RefCounted](../docs/classes/class_refcounted.md) — Base class for reference-counted objects.
+- [ReferenceRect](../docs/classes/class_referencerect.md) — A rectangular box for designing UIs.
+- [ReflectionProbe](../docs/classes/class_reflectionprobe.md) — Captures its surroundings to create fast, accurate reflections from a given point.
+- [RegEx](../docs/classes/class_regex.md) — Class for searching text for patterns using regular expressions.
+- [RegExMatch](../docs/classes/class_regexmatch.md) — Contains the results of a [RegEx](class_regex.md) search.
+- [RemoteTransform2D](../docs/classes/class_remotetransform2d.md) — RemoteTransform2D pushes its own [Transform2D](class_transform2d.md) to another [Node2D](class_node2d.md) derived node in the scene.
+- [RemoteTransform3D](../docs/classes/class_remotetransform3d.md) — RemoteTransform3D pushes its own [Transform3D](class_transform3d.md) to another [Node3D](class_node3d.md) derived Node in the scene.
+- [RenderData](../docs/classes/class_renderdata.md) — Abstract render data object, holds frame data related to rendering a single frame of a viewport.
+- [RenderDataExtension](../docs/classes/class_renderdataextension.md) — This class allows for a RenderData implementation to be made in GDExtension.
+- [RenderDataRD](../docs/classes/class_renderdatard.md) — Render data implementation for the RenderingDevice based renderers.
+- [RenderingDevice](../docs/classes/class_renderingdevice.md) — Abstraction for working with modern low-level graphics APIs.
+- [RenderingServer](../docs/classes/class_renderingserver.md) — Server for anything visible.
+- [RenderSceneBuffers](../docs/classes/class_renderscenebuffers.md) — Abstract scene buffers object, created for each viewport for which 3D rendering is done.
+- [RenderSceneBuffersConfiguration](../docs/classes/class_renderscenebuffersconfiguration.md) — Configuration object used to setup a [RenderSceneBuffers](class_renderscenebuffers.md) object.
+- [RenderSceneBuffersExtension](../docs/classes/class_renderscenebuffersextension.md) — This class allows for a RenderSceneBuffer implementation to be made in GDExtension.
+- [RenderSceneBuffersRD](../docs/classes/class_renderscenebuffersrd.md) — Render scene buffer implementation for the RenderingDevice based renderers.
+- [RenderSceneData](../docs/classes/class_renderscenedata.md) — Abstract render data object, holds scene data related to rendering a single frame of a viewport.
+- [RenderSceneDataExtension](../docs/classes/class_renderscenedataextension.md) — This class allows for a RenderSceneData implementation to be made in GDExtension.
+- [RenderSceneDataRD](../docs/classes/class_renderscenedatard.md) — Render scene data implementation for the RenderingDevice based renderers.
+- [Resource](../docs/classes/class_resource.md) — Base class for serializable objects.
+- [ResourceFormatLoader](../docs/classes/class_resourceformatloader.md) — Loads a specific resource type from a file.
+- [ResourceFormatSaver](../docs/classes/class_resourceformatsaver.md) — Saves a specific resource type to a file.
+- [ResourceImporter](../docs/classes/class_resourceimporter.md) — Base class for resource importers.
+- [ResourceImporterBitMap](../docs/classes/class_resourceimporterbitmap.md) — Imports a [BitMap](class_bitmap.md) resource (2D array of boolean values).
+- [ResourceImporterBMFont](../docs/classes/class_resourceimporterbmfont.md) — Imports a bitmap font in the BMFont (`.fnt`) format.
+- [ResourceImporterCSVTranslation](../docs/classes/class_resourceimportercsvtranslation.md) — Imports comma-separated values as [Translation](class_translation.md)s.
+- [ResourceImporterDynamicFont](../docs/classes/class_resourceimporterdynamicfont.md) — Imports a TTF, TTC, OTF, OTC, WOFF or WOFF2 font file for font rendering that adapts to any size.
+- [ResourceImporterImage](../docs/classes/class_resourceimporterimage.md) — Imports an image for use in scripting, with no rendering capabilities.
+- [ResourceImporterImageFont](../docs/classes/class_resourceimporterimagefont.md) — Imports a bitmap font where all glyphs have the same width and height.
+- [ResourceImporterLayeredTexture](../docs/classes/class_resourceimporterlayeredtexture.md) — Imports a 3-dimensional texture ([Texture3D](class_texture3d.md)), a [Texture2DArray](class_texture2darray.md), a [Cubemap](class_cubemap.md) or a [CubemapArray
+- [ResourceImporterMP3](../docs/classes/class_resourceimportermp3.md) — Imports an MP3 audio file for playback.
+- [ResourceImporterOBJ](../docs/classes/class_resourceimporterobj.md) — Imports an OBJ 3D model as an independent [Mesh](class_mesh.md) or scene.
+- [ResourceImporterOggVorbis](../docs/classes/class_resourceimporteroggvorbis.md) — Imports an Ogg Vorbis audio file for playback.
+- [ResourceImporterScene](../docs/classes/class_resourceimporterscene.md) — Imports a glTF, FBX, COLLADA, or Blender 3D scene.
+- [ResourceImporterShaderFile](../docs/classes/class_resourceimportershaderfile.md) — Imports native GLSL shaders (not Godot shaders) as an [RDShaderFile](class_rdshaderfile.md).
+- [ResourceImporterStreamedTexture](../docs/classes/class_resourceimporterstreamedtexture.md) — **Experimental:** This class may be changed or removed in future versions.
+- [ResourceImporterSVG](../docs/classes/class_resourceimportersvg.md) — Imports an SVG file as an automatically scalable texture for use in UI elements and 2D rendering.
+- [ResourceImporterTexture](../docs/classes/class_resourceimportertexture.md) — Imports an image for use in 2D or 3D rendering.
+- [ResourceImporterTextureAtlas](../docs/classes/class_resourceimportertextureatlas.md) — Imports a collection of textures from a PNG image into an optimized [AtlasTexture](class_atlastexture.md) for 2D rendering.
+- [ResourceImporterWAV](../docs/classes/class_resourceimporterwav.md) — Imports a WAV audio file for playback.
+- [ResourceLoader](../docs/classes/class_resourceloader.md) — A singleton for loading resource files.
+- [ResourcePreloader](../docs/classes/class_resourcepreloader.md) — A node used to preload sub-resources inside a scene.
+- [ResourceSaver](../docs/classes/class_resourcesaver.md) — A singleton for saving [Resource](class_resource.md)s to the filesystem.
+- [ResourceUID](../docs/classes/class_resourceuid.md) — A singleton that manages the unique identifiers of all resources within a project.
+- [RetargetModifier3D](../docs/classes/class_retargetmodifier3d.md) — A modifier to transfer parent skeleton poses (or global poses) to child skeletons in model space with different rests.
+- [RibbonTrailMesh](../docs/classes/class_ribbontrailmesh.md) — Represents a straight ribbon-shaped [PrimitiveMesh](class_primitivemesh.md) with variable width.
+- [RichTextEffect](../docs/classes/class_richtexteffect.md) — A custom effect for a [RichTextLabel](class_richtextlabel.md).
+- [RichTextLabel](../docs/classes/class_richtextlabel.md) — A control for displaying text that can contain different font styles, images, and basic formatting.
+- [RID](../docs/classes/class_rid.md) — A handle for a [Resource](class_resource.md)'s unique identifier.
+- [RigidBody2D](../docs/classes/class_rigidbody2d.md) — A 2D physics body that is moved by a physics simulation.
+- [RigidBody3D](../docs/classes/class_rigidbody3d.md) — A 3D physics body that is moved by a physics simulation.
+- [RootMotionView](../docs/classes/class_rootmotionview.md) — Editor-only helper for setting up root motion in [AnimationMixer](class_animationmixer.md).
+- [SceneMultiplayer](../docs/classes/class_scenemultiplayer.md) — High-level multiplayer API implementation.
+- [ScenePaint2DEditor](../docs/classes/class_scenepaint2deditor.md) — Class for interacting with the 2D editor's Scene Paint Mode.
+- [SceneReplicationConfig](../docs/classes/class_scenereplicationconfig.md) — Configuration for properties to synchronize with a [MultiplayerSynchronizer](class_multiplayersynchronizer.md).
+- [SceneState](../docs/classes/class_scenestate.md) — Provides access to a scene file's information.
+- [SceneTree](../docs/classes/class_scenetree.md) — Manages the game loop via a hierarchy of nodes.
+- [SceneTreeTimer](../docs/classes/class_scenetreetimer.md) — One-shot timer.
+- [Script](../docs/classes/class_script.md) — A class stored as a resource.
+- [ScriptBacktrace](../docs/classes/class_scriptbacktrace.md) — A captured backtrace of a specific script language.
+- [ScriptCreateDialog](../docs/classes/class_scriptcreatedialog.md) — Godot editor's popup dialog for creating new [Script](class_script.md) files.
+- [ScriptEditor](../docs/classes/class_scripteditor.md) — Godot editor's script editor.
+- [ScriptEditorBase](../docs/classes/class_scripteditorbase.md) — Base editor for editing scripts in the [ScriptEditor](class_scripteditor.md).
+- [ScriptExtension](../docs/classes/class_scriptextension.md) — contribute
+- [ScriptLanguage](../docs/classes/class_scriptlanguage.md) — contribute
+- [ScriptLanguageExtension](../docs/classes/class_scriptlanguageextension.md) — contribute
+- [ScrollBar](../docs/classes/class_scrollbar.md) — Abstract base class for scrollbars.
+- [ScrollContainer](../docs/classes/class_scrollcontainer.md) — A container used to provide scrollbars to a child control when needed.
+- [SegmentShape2D](../docs/classes/class_segmentshape2d.md) — A 2D line segment shape used for physics collision.
+- [Semaphore](../docs/classes/class_semaphore.md) — A synchronization mechanism used to control access to a shared resource by [Thread](class_thread.md)s.
+- [SeparationRayShape2D](../docs/classes/class_separationrayshape2d.md) — A 2D ray shape used for physics collision that tries to separate itself from any collider.
+- [SeparationRayShape3D](../docs/classes/class_separationrayshape3d.md) — A 3D ray shape used for physics collision that tries to separate itself from any collider.
+- [Separator](../docs/classes/class_separator.md) — Abstract base class for separators.
+- [Shader](../docs/classes/class_shader.md) — A shader implemented in the Godot shading language.
+- [ShaderGlobalsOverride](../docs/classes/class_shaderglobalsoverride.md) — A node used to override global shader parameters' values in a scene.
+- [ShaderInclude](../docs/classes/class_shaderinclude.md) — A snippet of shader code to be included in a [Shader](class_shader.md) with `#include`.
+- [ShaderIncludeDB](../docs/classes/class_shaderincludedb.md) — Internal database of built in shader include files.
+- [ShaderMaterial](../docs/classes/class_shadermaterial.md) — A material defined by a custom [Shader](class_shader.md) program and the values of its shader parameters.
+- [Shape2D](../docs/classes/class_shape2d.md) — Abstract base class for 2D shapes used for physics collision.
+- [Shape3D](../docs/classes/class_shape3d.md) — Abstract base class for 3D shapes used for physics collision.
+- [ShapeCast2D](../docs/classes/class_shapecast2d.md) — A 2D shape that sweeps a region of space to detect [CollisionObject2D](class_collisionobject2d.md)s.
+- [ShapeCast3D](../docs/classes/class_shapecast3d.md) — A 3D shape that sweeps a region of space to detect [CollisionObject3D](class_collisionobject3d.md)s.
+- [Shortcut](../docs/classes/class_shortcut.md) — A shortcut for binding input.
+- [Signal](../docs/classes/class_signal.md) — A built-in type representing a signal of an [Object](class_object.md).
+- [Skeleton2D](../docs/classes/class_skeleton2d.md) — The parent of a hierarchy of [Bone2D](class_bone2d.md)s, used to create a 2D skeletal animation.
+- [Skeleton3D](../docs/classes/class_skeleton3d.md) — A node containing a bone hierarchy, used to create a 3D skeletal animation.
+- [SkeletonIK3D](../docs/classes/class_skeletonik3d.md) — **Deprecated:** This class may be changed or removed in future versions.
+- [SkeletonModification2D](../docs/classes/class_skeletonmodification2d.md) — **Experimental:** This class may be changed or removed in future versions.
+- [SkeletonModification2DCCDIK](../docs/classes/class_skeletonmodification2dccdik.md) — **Experimental:** This class may be changed or removed in future versions.
+- [SkeletonModification2DFABRIK](../docs/classes/class_skeletonmodification2dfabrik.md) — **Experimental:** This class may be changed or removed in future versions.
+- [SkeletonModification2DJiggle](../docs/classes/class_skeletonmodification2djiggle.md) — **Experimental:** This class may be changed or removed in future versions.
+- [SkeletonModification2DLookAt](../docs/classes/class_skeletonmodification2dlookat.md) — **Experimental:** This class may be changed or removed in future versions.
+- [SkeletonModification2DPhysicalBones](../docs/classes/class_skeletonmodification2dphysicalbones.md) — **Experimental:** Physical bones may be changed in the future to perform the position update of [Bone2D](class_bone2d.md) on their own, without needing this res
+- [SkeletonModification2DStackHolder](../docs/classes/class_skeletonmodification2dstackholder.md) — **Experimental:** This class may be changed or removed in future versions.
+- [SkeletonModification2DTwoBoneIK](../docs/classes/class_skeletonmodification2dtwoboneik.md) — **Experimental:** This class may be changed or removed in future versions.
+- [SkeletonModificationStack2D](../docs/classes/class_skeletonmodificationstack2d.md) — **Experimental:** This class may be changed or removed in future versions.
+- [SkeletonModifier3D](../docs/classes/class_skeletonmodifier3d.md) — A node that may modify a Skeleton3D's bones.
+- [SkeletonProfile](../docs/classes/class_skeletonprofile.md) — Base class for a profile of a virtual skeleton used as a target for retargeting.
+- [SkeletonProfileHumanoid](../docs/classes/class_skeletonprofilehumanoid.md) — A humanoid [SkeletonProfile](class_skeletonprofile.md) preset.
+- [Skin](../docs/classes/class_skin.md) — A list of inverse bind poses and corresponding bones.
+- [SkinReference](../docs/classes/class_skinreference.md) — A reference-counted holder object for a skeleton RID used in the [RenderingServer](class_renderingserver.md).
+- [Sky](../docs/classes/class_sky.md) — Defines a 3D environment's background by using a [Material](class_material.md).
+- [Slider](../docs/classes/class_slider.md) — Abstract base class for sliders.
+- [SliderJoint3D](../docs/classes/class_sliderjoint3d.md) — A physics joint that restricts the movement of a 3D physics body along an axis relative to another physics body.
+- [SocketServer](../docs/classes/class_socketserver.md) — An abstract class for servers based on sockets.
+- [SoftBody3D](../docs/classes/class_softbody3d.md) — A deformable 3D physics mesh.
+- [SphereMesh](../docs/classes/class_spheremesh.md) — Class representing a spherical [PrimitiveMesh](class_primitivemesh.md).
+- [SphereOccluder3D](../docs/classes/class_sphereoccluder3d.md) — Spherical shape for use with occlusion culling in [OccluderInstance3D](class_occluderinstance3d.md).
+- [SphereShape3D](../docs/classes/class_sphereshape3d.md) — A 3D sphere shape used for physics collision.
+- [SpinBox](../docs/classes/class_spinbox.md) — An input field for numbers.
+- [SplineIK3D](../docs/classes/class_splineik3d.md) — A [SkeletonModifier3D](class_skeletonmodifier3d.md) for aligning bones along a [Path3D](class_path3d.md).
+- [SplitContainer](../docs/classes/class_splitcontainer.md) — A container that arranges child controls horizontally or vertically and provides grabbers for adjusting the split ratios between them.
+- [SpotLight3D](../docs/classes/class_spotlight3d.md) — A spotlight, such as a reflector spotlight or a lantern.
+- [SpringArm3D](../docs/classes/class_springarm3d.md) — A 3D raycast that dynamically moves its children near the collision point.
+- [SpringBoneCollision3D](../docs/classes/class_springbonecollision3d.md) — A base class of the collision that interacts with [SpringBoneSimulator3D](class_springbonesimulator3d.md).
+- [SpringBoneCollisionCapsule3D](../docs/classes/class_springbonecollisioncapsule3d.md) — A capsule shape collision that interacts with [SpringBoneSimulator3D](class_springbonesimulator3d.md).
+- [SpringBoneCollisionPlane3D](../docs/classes/class_springbonecollisionplane3d.md) — An infinite plane collision that interacts with [SpringBoneSimulator3D](class_springbonesimulator3d.md).
+- [SpringBoneCollisionSphere3D](../docs/classes/class_springbonecollisionsphere3d.md) — A sphere shape collision that interacts with [SpringBoneSimulator3D](class_springbonesimulator3d.md).
+- [SpringBoneSimulator3D](../docs/classes/class_springbonesimulator3d.md) — A [SkeletonModifier3D](class_skeletonmodifier3d.md) to apply inertial wavering to bone chains.
+- [Sprite2D](../docs/classes/class_sprite2d.md) — General-purpose sprite node.
+- [Sprite3D](../docs/classes/class_sprite3d.md) — 2D sprite node in a 3D world.
+- [SpriteBase3D](../docs/classes/class_spritebase3d.md) — 2D sprite node in 3D environment.
+- [SpriteFrames](../docs/classes/class_spriteframes.md) — Sprite frame library for AnimatedSprite2D and AnimatedSprite3D.
+- [StandardMaterial3D](../docs/classes/class_standardmaterial3d.md) — A PBR (Physically Based Rendering) material to be used on 3D objects.
+- [StaticBody2D](../docs/classes/class_staticbody2d.md) — A 2D physics body that can't be moved by external forces. When moved manually, it doesn't affect other bodies in its path.
+- [StaticBody3D](../docs/classes/class_staticbody3d.md) — A 3D physics body that can't be moved by external forces. When moved manually, it doesn't affect other bodies in its path.
+- [StatusIndicator](../docs/classes/class_statusindicator.md) — Application status indicator (also known as notification area icon, or tray icon).
+- [StreamedTexture2D](../docs/classes/class_streamedtexture2d.md) — **Experimental:** This class may be changed or removed in future versions.
+- [StreamPeer](../docs/classes/class_streampeer.md) — Abstract base class for interacting with streams.
+- [StreamPeerBuffer](../docs/classes/class_streampeerbuffer.md) — A stream peer used to handle binary data streams.
+- [StreamPeerExtension](../docs/classes/class_streampeerextension.md) — contribute
+- [StreamPeerGZIP](../docs/classes/class_streampeergzip.md) — **Experimental:** This class may be changed or removed in future versions.
+- [StreamPeerSocket](../docs/classes/class_streampeersocket.md) — Abstract base class for interacting with socket streams.
+- [StreamPeerTCP](../docs/classes/class_streampeertcp.md) — A stream peer that handles TCP connections.
+- [StreamPeerTLS](../docs/classes/class_streampeertls.md) — A stream peer that handles TLS connections.
+- [StreamPeerUDS](../docs/classes/class_streampeeruds.md) — A stream peer that handles UNIX Domain Socket (UDS) connections.
+- [String](../docs/classes/class_string.md) — A built-in type for strings.
+- [StringName](../docs/classes/class_stringname.md) — A built-in type for unique strings.
+- [StyleBox](../docs/classes/class_stylebox.md) — Abstract base class for defining stylized boxes for UI elements.
+- [StyleBoxEmpty](../docs/classes/class_styleboxempty.md) — An empty [StyleBox](class_stylebox.md) (does not display anything).
+- [StyleBoxFlat](../docs/classes/class_styleboxflat.md) — A customizable [StyleBox](class_stylebox.md) that doesn't use a texture.
+- [StyleBoxLine](../docs/classes/class_styleboxline.md) — A [StyleBox](class_stylebox.md) that displays a single line of a given color and thickness.
+- [StyleBoxTexture](../docs/classes/class_styleboxtexture.md) — A texture-based nine-patch [StyleBox](class_stylebox.md).
+- [SubtweenTweener](../docs/classes/class_subtweentweener.md) — Runs a [Tween](class_tween.md) nested within another [Tween](class_tween.md).
+- [SubViewport](../docs/classes/class_subviewport.md) — An interface to a game world that doesn't create a window or draw to the screen directly.
+- [SubViewportContainer](../docs/classes/class_subviewportcontainer.md) — A container used for displaying the contents of a [SubViewport](class_subviewport.md).
+- [SurfaceTool](../docs/classes/class_surfacetool.md) — Helper tool to create geometry.
+- [SyntaxHighlighter](../docs/classes/class_syntaxhighlighter.md) — Base class for syntax highlighters. Provides syntax highlighting data to a [TextEdit](class_textedit.md).
+- [SystemFont](../docs/classes/class_systemfont.md) — A font loaded from a system font. Falls back to a default theme font if not implemented on the host OS.
+- [TabBar](../docs/classes/class_tabbar.md) — A control that provides a horizontal bar with tabs.
+- [TabContainer](../docs/classes/class_tabcontainer.md) — A container that creates a tab for each child control, displaying only the active tab's control.
+- [TCPServer](../docs/classes/class_tcpserver.md) — A TCP server.
+- [TextEdit](../docs/classes/class_textedit.md) — A multiline text editor.
+- [TextLine](../docs/classes/class_textline.md) — Holds a line of text.
+- [TextMesh](../docs/classes/class_textmesh.md) — Generate a [PrimitiveMesh](class_primitivemesh.md) from the text.
+- [TextParagraph](../docs/classes/class_textparagraph.md) — Holds a paragraph of text.
+- [TextServer](../docs/classes/class_textserver.md) — A server interface for font management and text rendering.
+- [TextServerAdvanced](../docs/classes/class_textserveradvanced.md) — An advanced text server with support for BiDi, complex text layout, and contextual OpenType features. Used in Godot by default.
+- [TextServerDummy](../docs/classes/class_textserverdummy.md) — A dummy text server that can't render text or manage fonts.
+- [TextServerExtension](../docs/classes/class_textserverextension.md) — Base class for custom [TextServer](class_textserver.md) implementations (plugins).
+- [TextServerFallback](../docs/classes/class_textserverfallback.md) — A fallback implementation of Godot's text server, without support for BiDi and complex text layout.
+- [TextServerManager](../docs/classes/class_textservermanager.md) — A singleton for managing [TextServer](class_textserver.md) implementations.
+- [Texture](../docs/classes/class_texture.md) — Base class for all texture types.
+- [Texture2D](../docs/classes/class_texture2d.md) — Texture for 2D and 3D.
+- [Texture2DArray](../docs/classes/class_texture2darray.md) — A single texture resource which consists of multiple, separate images. Each image has the same dimensions and number of mipmap levels.
+- [Texture2DArrayRD](../docs/classes/class_texture2darrayrd.md) — Texture Array for 2D that is bound to a texture created on the [RenderingDevice](class_renderingdevice.md).
+- [Texture2DRD](../docs/classes/class_texture2drd.md) — Texture for 2D that is bound to a texture created on the [RenderingDevice](class_renderingdevice.md).
+- [Texture3D](../docs/classes/class_texture3d.md) — Base class for 3-dimensional textures.
+- [Texture3DRD](../docs/classes/class_texture3drd.md) — Texture for 3D that is bound to a texture created on the [RenderingDevice](class_renderingdevice.md).
+- [TextureButton](../docs/classes/class_texturebutton.md) — Texture-based button. Supports Pressed, Hover, Disabled and Focused states.
+- [TextureCubemapArrayRD](../docs/classes/class_texturecubemaparrayrd.md) — Texture Array for Cubemaps that is bound to a texture created on the [RenderingDevice](class_renderingdevice.md).
+- [TextureCubemapRD](../docs/classes/class_texturecubemaprd.md) — Texture for Cubemap that is bound to a texture created on the [RenderingDevice](class_renderingdevice.md).
+- [TextureLayered](../docs/classes/class_texturelayered.md) — Base class for texture types which contain the data of multiple [Image](class_image.md)s. Each image is of the same size and format.
+- [TextureLayeredRD](../docs/classes/class_texturelayeredrd.md) — Abstract base class for layered texture RD types.
+- [TextureProgressBar](../docs/classes/class_textureprogressbar.md) — Texture-based progress bar. Useful for loading screens and life or stamina bars.
+- [TextureRect](../docs/classes/class_texturerect.md) — A control that displays a texture.
+- [TextureStreaming](../docs/classes/class_texturestreaming.md) — **Experimental:** This class may be changed or removed in future versions.
+- [Theme](../docs/classes/class_theme.md) — A resource used for styling/skinning [Control](class_control.md)s and [Window](class_window.md)s.
+- [ThemeDB](../docs/classes/class_themedb.md) — A singleton that provides access to static information about [Theme](class_theme.md) resources used by the engine and by your project.
+- [Thread](../docs/classes/class_thread.md) — A unit of execution in a process.
+- [TileData](../docs/classes/class_tiledata.md) — Settings for a single tile in a [TileSet](class_tileset.md).
+- [TileMap](../docs/classes/class_tilemap.md) — **Deprecated:** Use multiple [TileMapLayer](class_tilemaplayer.md) nodes instead. To convert a TileMap to a set of TileMapLayer nodes, open the TileMap bottom p
+- [TileMapLayer](../docs/classes/class_tilemaplayer.md) — Node for 2D tile-based maps.
+- [TileMapPattern](../docs/classes/class_tilemappattern.md) — Holds a pattern to be copied from or pasted into [TileMap](class_tilemap.md)s.
+- [TileSet](../docs/classes/class_tileset.md) — Tile library for tilemaps.
+- [TileSetAtlasSource](../docs/classes/class_tilesetatlassource.md) — Exposes a 2D atlas texture as a set of tiles for a [TileSet](class_tileset.md) resource.
+- [TileSetScenesCollectionSource](../docs/classes/class_tilesetscenescollectionsource.md) — Exposes a set of scenes as tiles for a [TileSet](class_tileset.md) resource.
+- [TileSetSource](../docs/classes/class_tilesetsource.md) — Exposes a set of tiles for a [TileSet](class_tileset.md) resource.
+- [Time](../docs/classes/class_time.md) — A singleton for working with time data.
+- [Timer](../docs/classes/class_timer.md) — A countdown timer.
+- [TLSOptions](../docs/classes/class_tlsoptions.md) — TLS configuration for clients and servers.
+- [TorusMesh](../docs/classes/class_torusmesh.md) — Class representing a torus [PrimitiveMesh](class_primitivemesh.md).
+- [TouchScreenButton](../docs/classes/class_touchscreenbutton.md) — Button for touch screen devices for gameplay use.
+- [Trail3D](../docs/classes/class_trail3d.md) — A node to draw lines behind moving objects.
+- [Transform2D](../docs/classes/class_transform2d.md) — A 2×3 matrix representing a 2D transformation.
+- [Transform3D](../docs/classes/class_transform3d.md) — A 3×4 matrix representing a 3D transformation.
+- [Translation](../docs/classes/class_translation.md) — A language translation that maps a collection of strings to their individual translations.
+- [TranslationDomain](../docs/classes/class_translationdomain.md) — A self-contained collection of [Translation](class_translation.md) resources.
+- [TranslationServer](../docs/classes/class_translationserver.md) — The server responsible for language translations.
+- [Tree](../docs/classes/class_tree.md) — A control used to show a set of internal [TreeItem](class_treeitem.md)s in a hierarchical structure.
+- [TreeItem](../docs/classes/class_treeitem.md) — An internal control for a single item inside [Tree](class_tree.md).
+- [TriangleMesh](../docs/classes/class_trianglemesh.md) — Triangle geometry for efficient, physicsless intersection queries.
+- [TubeTrailMesh](../docs/classes/class_tubetrailmesh.md) — Represents a straight tube-shaped [PrimitiveMesh](class_primitivemesh.md) with variable width.
+- [Tween](../docs/classes/class_tween.md) — Lightweight object used for general-purpose animation via script, using [Tweener](class_tweener.md)s.
+- [Tweener](../docs/classes/class_tweener.md) — Abstract class for all Tweeners used by [Tween](class_tween.md).
+- [TwoBoneIK3D](../docs/classes/class_twoboneik3d.md) — Rotation based intersection of two circles inverse kinematics solver.
+- [UDPServer](../docs/classes/class_udpserver.md) — Helper class to implement a UDP server.
+- [UDSServer](../docs/classes/class_udsserver.md) — A Unix Domain Socket (UDS) server.
+- [UndoRedo](../docs/classes/class_undoredo.md) — Provides a high-level interface for implementing undo and redo operations.
+- [UniformSetCacheRD](../docs/classes/class_uniformsetcacherd.md) — Uniform set cache manager for Rendering Device based renderers.
+- [UPNP](../docs/classes/class_upnp.md) — Universal Plug and Play (UPnP) functions for network device discovery, querying and port forwarding.
+- [UPNPDevice](../docs/classes/class_upnpdevice.md) — Universal Plug and Play (UPnP) device.
+- [Variant](../docs/classes/class_variant.md) — The most important data type in Godot.
+- [VBoxContainer](../docs/classes/class_vboxcontainer.md) — A container that arranges its child controls vertically.
+- [Vector2](../docs/classes/class_vector2.md) — A 2D vector using floating-point coordinates.
+- [Vector2i](../docs/classes/class_vector2i.md) — A 2D vector using integer coordinates.
+- [Vector3](../docs/classes/class_vector3.md) — A 3D vector using floating-point coordinates.
+- [Vector3i](../docs/classes/class_vector3i.md) — A 3D vector using integer coordinates.
+- [Vector4](../docs/classes/class_vector4.md) — A 4D vector using floating-point coordinates.
+- [Vector4i](../docs/classes/class_vector4i.md) — A 4D vector using integer coordinates.
+- [VehicleBody3D](../docs/classes/class_vehiclebody3d.md) — A 3D physics body that simulates the behavior of a car.
+- [VehicleWheel3D](../docs/classes/class_vehiclewheel3d.md) — A 3D physics body for a [VehicleBody3D](class_vehiclebody3d.md) that simulates the behavior of a wheel.
+- [VFlowContainer](../docs/classes/class_vflowcontainer.md) — A container that arranges its child controls vertically and wraps them around at the borders.
+- [VideoStream](../docs/classes/class_videostream.md) — Base resource for video streams.
+- [VideoStreamPlayback](../docs/classes/class_videostreamplayback.md) — Internal class used by [VideoStream](class_videostream.md) to manage playback state when played from a [VideoStreamPlayer](class_videostreamplayer.md).
+- [VideoStreamPlayer](../docs/classes/class_videostreamplayer.md) — A control used for video playback.
+- [VideoStreamTheora](../docs/classes/class_videostreamtheora.md) — [VideoStream](class_videostream.md) resource for Ogg Theora videos.
+- [Viewport](../docs/classes/class_viewport.md) — Abstract base class for viewports. Encapsulates drawing and interaction with a game world.
+- [ViewportTexture](../docs/classes/class_viewporttexture.md) — Provides the content of a [Viewport](class_viewport.md) as a dynamic texture.
+- [VirtualJoystick](../docs/classes/class_virtualjoystick.md) — A virtual joystick control for touchscreen devices.
+- [VisibleOnScreenEnabler2D](../docs/classes/class_visibleonscreenenabler2d.md) — A rectangular region of 2D space that, when visible on screen, enables a target node.
+- [VisibleOnScreenEnabler3D](../docs/classes/class_visibleonscreenenabler3d.md) — A box-shaped region of 3D space that, when visible on screen, enables a target node.
+- [VisibleOnScreenNotifier2D](../docs/classes/class_visibleonscreennotifier2d.md) — A rectangular region of 2D space that detects whether it is visible on screen.
+- [VisibleOnScreenNotifier3D](../docs/classes/class_visibleonscreennotifier3d.md) — A box-shaped region of 3D space that detects whether it is visible on screen.
+- [VisionOSXRInterface](../docs/classes/class_visionosxrinterface.md) — visionOS XR implementation for rendering in immersive mode, hand tracking, and controller tracking.
+- [VisualInstance3D](../docs/classes/class_visualinstance3d.md) — Parent of all visual 3D nodes.
+- [VisualShader](../docs/classes/class_visualshader.md) — A custom shader program with a visual editor.
+- [VisualShaderGroup](../docs/classes/class_visualshadergroup.md) — A reusable group of [VisualShaderNode](class_visualshadernode.md)s similar to a function in programming.
+- [VisualShaderNode](../docs/classes/class_visualshadernode.md) — Base class for [VisualShader](class_visualshader.md) nodes. Not related to scene nodes.
+- [VisualShaderNodeBillboard](../docs/classes/class_visualshadernodebillboard.md) — A node that controls how the object faces the camera to be used within the visual shader graph.
+- [VisualShaderNodeBooleanConstant](../docs/classes/class_visualshadernodebooleanconstant.md) — A boolean constant to be used within the visual shader graph.
+- [VisualShaderNodeBooleanParameter](../docs/classes/class_visualshadernodebooleanparameter.md) — A boolean parameter to be used within the visual shader graph.
+- [VisualShaderNodeClamp](../docs/classes/class_visualshadernodeclamp.md) — Clamps a value within the visual shader graph.
+- [VisualShaderNodeColorConstant](../docs/classes/class_visualshadernodecolorconstant.md) — A [Color](class_color.md) constant to be used within the visual shader graph.
+- [VisualShaderNodeColorFunc](../docs/classes/class_visualshadernodecolorfunc.md) — A [Color](class_color.md) function to be used within the visual shader graph.
+- [VisualShaderNodeColorOp](../docs/classes/class_visualshadernodecolorop.md) — A [Color](class_color.md) operator to be used within the visual shader graph.
+- [VisualShaderNodeColorParameter](../docs/classes/class_visualshadernodecolorparameter.md) — A [Color](class_color.md) parameter to be used within the visual shader graph.
+- [VisualShaderNodeComment](../docs/classes/class_visualshadernodecomment.md) — **Deprecated:** This class has no function anymore and only exists for compatibility.
+- [VisualShaderNodeCompare](../docs/classes/class_visualshadernodecompare.md) — A comparison function for common types within the visual shader graph.
+- [VisualShaderNodeConstant](../docs/classes/class_visualshadernodeconstant.md) — A base type for the constants within the visual shader graph.
+- [VisualShaderNodeCubemap](../docs/classes/class_visualshadernodecubemap.md) — A [Cubemap](class_cubemap.md) sampling node to be used within the visual shader graph.
+- [VisualShaderNodeCubemapParameter](../docs/classes/class_visualshadernodecubemapparameter.md) — A [Cubemap](class_cubemap.md) parameter node to be used within the visual shader graph.
+- [VisualShaderNodeCurveTexture](../docs/classes/class_visualshadernodecurvetexture.md) — Performs a [CurveTexture](class_curvetexture.md) lookup within the visual shader graph.
+- [VisualShaderNodeCurveXYZTexture](../docs/classes/class_visualshadernodecurvexyztexture.md) — Performs a [CurveXYZTexture](class_curvexyztexture.md) lookup within the visual shader graph.
+- [VisualShaderNodeCustom](../docs/classes/class_visualshadernodecustom.md) — Virtual class to define custom [VisualShaderNode](class_visualshadernode.md)s for use in the Visual Shader Editor.
+- [VisualShaderNodeDerivativeFunc](../docs/classes/class_visualshadernodederivativefunc.md) — Calculates a derivative within the visual shader graph.
+- [VisualShaderNodeDeterminant](../docs/classes/class_visualshadernodedeterminant.md) — Calculates the determinant of a [Transform3D](class_transform3d.md) within the visual shader graph.
+- [VisualShaderNodeDistanceFade](../docs/classes/class_visualshadernodedistancefade.md) — A visual shader node representing distance fade effect.
+- [VisualShaderNodeDotProduct](../docs/classes/class_visualshadernodedotproduct.md) — Calculates a dot product of two vectors within the visual shader graph.
+- [VisualShaderNodeExpression](../docs/classes/class_visualshadernodeexpression.md) — A custom visual shader graph expression written in Godot Shading Language.
+- [VisualShaderNodeFaceForward](../docs/classes/class_visualshadernodefaceforward.md) — Returns the vector that points in the same direction as a reference vector within the visual shader graph.
+- [VisualShaderNodeFloatConstant](../docs/classes/class_visualshadernodefloatconstant.md) — A scalar floating-point constant to be used within the visual shader graph.
+- [VisualShaderNodeFloatFunc](../docs/classes/class_visualshadernodefloatfunc.md) — A scalar floating-point function to be used within the visual shader graph.
+- [VisualShaderNodeFloatOp](../docs/classes/class_visualshadernodefloatop.md) — A floating-point scalar operator to be used within the visual shader graph.
+- [VisualShaderNodeFloatParameter](../docs/classes/class_visualshadernodefloatparameter.md) — A scalar float parameter to be used within the visual shader graph.
+- [VisualShaderNodeFrame](../docs/classes/class_visualshadernodeframe.md) — A frame other visual shader nodes can be attached to for better organization.
+- [VisualShaderNodeFresnel](../docs/classes/class_visualshadernodefresnel.md) — A Fresnel effect to be used within the visual shader graph.
+- [VisualShaderNodeGlobalExpression](../docs/classes/class_visualshadernodeglobalexpression.md) — A custom global visual shader graph expression written in Godot Shading Language.
+- [VisualShaderNodeGroup](../docs/classes/class_visualshadernodegroup.md) — A visual shader node that instances a [VisualShaderGroup](class_visualshadergroup.md).
+- [VisualShaderNodeGroupBase](../docs/classes/class_visualshadernodegroupbase.md) — Base class for a family of nodes with variable number of input and output ports within the visual shader graph.
+- [VisualShaderNodeGroupInput](../docs/classes/class_visualshadernodegroupinput.md) — Represents the input ports of a [VisualShaderGroup](class_visualshadergroup.md) within its graph.
+- [VisualShaderNodeGroupOutput](../docs/classes/class_visualshadernodegroupoutput.md) — Represents the output ports of a [VisualShaderGroup](class_visualshadergroup.md) within its graph.
+- [VisualShaderNodeIf](../docs/classes/class_visualshadernodeif.md) — Outputs a 3D vector based on the result of a floating-point comparison within the visual shader graph.
+- [VisualShaderNodeInput](../docs/classes/class_visualshadernodeinput.md) — Represents the input shader parameter within the visual shader graph.
+- [VisualShaderNodeIntConstant](../docs/classes/class_visualshadernodeintconstant.md) — A scalar integer constant to be used within the visual shader graph.
+- [VisualShaderNodeIntFunc](../docs/classes/class_visualshadernodeintfunc.md) — A scalar integer function to be used within the visual shader graph.
+- [VisualShaderNodeIntOp](../docs/classes/class_visualshadernodeintop.md) — An integer scalar operator to be used within the visual shader graph.
+- [VisualShaderNodeIntParameter](../docs/classes/class_visualshadernodeintparameter.md) — A visual shader node for shader parameter (uniform) of type [int](class_int.md).
+- [VisualShaderNodeIs](../docs/classes/class_visualshadernodeis.md) — A boolean comparison operator to be used within the visual shader graph.
+- [VisualShaderNodeLinearSceneDepth](../docs/classes/class_visualshadernodelinearscenedepth.md) — A visual shader node that returns the depth value of the DEPTH_TEXTURE node in a linear space.
+- [VisualShaderNodeMix](../docs/classes/class_visualshadernodemix.md) — Linearly interpolates between two values within the visual shader graph.
+- [VisualShaderNodeMultiplyAdd](../docs/classes/class_visualshadernodemultiplyadd.md) — Performs a fused multiply-add operation within the visual shader graph.
+- [VisualShaderNodeOuterProduct](../docs/classes/class_visualshadernodeouterproduct.md) — Calculates an outer product of two vectors within the visual shader graph.
+- [VisualShaderNodeOutput](../docs/classes/class_visualshadernodeoutput.md) — Represents the output shader parameters within the visual shader graph.
+- [VisualShaderNodeParameter](../docs/classes/class_visualshadernodeparameter.md) — A base type for the parameters within the visual shader graph.
+- [VisualShaderNodeParameterRef](../docs/classes/class_visualshadernodeparameterref.md) — A reference to an existing [VisualShaderNodeParameter](class_visualshadernodeparameter.md).
+- [VisualShaderNodeParticleAccelerator](../docs/classes/class_visualshadernodeparticleaccelerator.md) — A visual shader node that accelerates particles.
+- [VisualShaderNodeParticleBoxEmitter](../docs/classes/class_visualshadernodeparticleboxemitter.md) — A visual shader node that makes particles emitted in a box shape.
+- [VisualShaderNodeParticleConeVelocity](../docs/classes/class_visualshadernodeparticleconevelocity.md) — A visual shader node that makes particles move in a cone shape.
+- [VisualShaderNodeParticleEmit](../docs/classes/class_visualshadernodeparticleemit.md) — A visual shader node that forces to emit a particle from a sub-emitter.
+- [VisualShaderNodeParticleEmitter](../docs/classes/class_visualshadernodeparticleemitter.md) — A base class for particle emitters.
+- [VisualShaderNodeParticleMeshEmitter](../docs/classes/class_visualshadernodeparticlemeshemitter.md) — A visual shader node that makes particles emitted in a shape defined by a [Mesh](class_mesh.md).
+- [VisualShaderNodeParticleMultiplyByAxisAngle](../docs/classes/class_visualshadernodeparticlemultiplybyaxisangle.md) — A visual shader helper node for multiplying position and rotation of particles.
+- [VisualShaderNodeParticleOutput](../docs/classes/class_visualshadernodeparticleoutput.md) — Visual shader node that defines output values for particle emitting.
+- [VisualShaderNodeParticleRandomness](../docs/classes/class_visualshadernodeparticlerandomness.md) — Visual shader node for randomizing particle values.
+- [VisualShaderNodeParticleRingEmitter](../docs/classes/class_visualshadernodeparticleringemitter.md) — A visual shader node that makes particles emitted in a ring shape.
+- [VisualShaderNodeParticleSphereEmitter](../docs/classes/class_visualshadernodeparticlesphereemitter.md) — A visual shader node that makes particles emitted in a sphere shape.
+- [VisualShaderNodeProximityFade](../docs/classes/class_visualshadernodeproximityfade.md) — A visual shader node representing proximity fade effect.
+- [VisualShaderNodeRandomRange](../docs/classes/class_visualshadernoderandomrange.md) — A visual shader node that generates a pseudo-random scalar.
+- [VisualShaderNodeRemap](../docs/classes/class_visualshadernoderemap.md) — A visual shader node for remap function.
+- [VisualShaderNodeReroute](../docs/classes/class_visualshadernodereroute.md) — A node that allows rerouting a connection within the visual shader graph.
+- [VisualShaderNodeResizableBase](../docs/classes/class_visualshadernoderesizablebase.md) — Base class for resizable nodes in a visual shader graph.
+- [VisualShaderNodeRotationByAxis](../docs/classes/class_visualshadernoderotationbyaxis.md) — A visual shader node that modifies the rotation of the object using a rotation matrix.
+- [VisualShaderNodeSample3D](../docs/classes/class_visualshadernodesample3d.md) — A base node for nodes which samples 3D textures in the visual shader graph.
+- [VisualShaderNodeScreenNormalWorldSpace](../docs/classes/class_visualshadernodescreennormalworldspace.md) — A visual shader node that unpacks the screen normal texture in World Space.
+- [VisualShaderNodeScreenUVToSDF](../docs/classes/class_visualshadernodescreenuvtosdf.md) — A function to convert screen UV to an SDF (signed-distance field), to be used within the visual shader graph.
+- [VisualShaderNodeSDFRaymarch](../docs/classes/class_visualshadernodesdfraymarch.md) — SDF raymarching algorithm to be used within the visual shader graph.
+- [VisualShaderNodeSDFToScreenUV](../docs/classes/class_visualshadernodesdftoscreenuv.md) — A function to convert an SDF (signed-distance field) to screen UV, to be used within the visual shader graph.
+- [VisualShaderNodeSmoothStep](../docs/classes/class_visualshadernodesmoothstep.md) — Calculates a SmoothStep function within the visual shader graph.
+- [VisualShaderNodeStep](../docs/classes/class_visualshadernodestep.md) — Calculates a Step function within the visual shader graph.
+- [VisualShaderNodeSwitch](../docs/classes/class_visualshadernodeswitch.md) — A selector function for use within the visual shader graph.
+- [VisualShaderNodeTexture](../docs/classes/class_visualshadernodetexture.md) — Performs a 2D texture lookup within the visual shader graph.
+- [VisualShaderNodeTexture2DArray](../docs/classes/class_visualshadernodetexture2darray.md) — A 2D texture uniform array to be used within the visual shader graph.
+- [VisualShaderNodeTexture2DArrayParameter](../docs/classes/class_visualshadernodetexture2darrayparameter.md) — A visual shader node for shader parameter (uniform) of type [Texture2DArray](class_texture2darray.md).
+- [VisualShaderNodeTexture2DParameter](../docs/classes/class_visualshadernodetexture2dparameter.md) — Provides a 2D texture parameter within the visual shader graph.
+- [VisualShaderNodeTexture3D](../docs/classes/class_visualshadernodetexture3d.md) — Performs a 3D texture lookup within the visual shader graph.
+- [VisualShaderNodeTexture3DParameter](../docs/classes/class_visualshadernodetexture3dparameter.md) — Provides a 3D texture parameter within the visual shader graph.
+- [VisualShaderNodeTextureParameter](../docs/classes/class_visualshadernodetextureparameter.md) — Performs a uniform texture lookup within the visual shader graph.
+- [VisualShaderNodeTextureParameterTriplanar](../docs/classes/class_visualshadernodetextureparametertriplanar.md) — Performs a uniform texture lookup with triplanar within the visual shader graph.
+- [VisualShaderNodeTextureSDF](../docs/classes/class_visualshadernodetexturesdf.md) — Performs an SDF (signed-distance field) texture lookup within the visual shader graph.
+- [VisualShaderNodeTextureSDFNormal](../docs/classes/class_visualshadernodetexturesdfnormal.md) — Performs an SDF (signed-distance field) normal texture lookup within the visual shader graph.
+- [VisualShaderNodeTransformCompose](../docs/classes/class_visualshadernodetransformcompose.md) — Composes a [Transform3D](class_transform3d.md) from four [Vector3](class_vector3.md)s within the visual shader graph.
+- [VisualShaderNodeTransformConstant](../docs/classes/class_visualshadernodetransformconstant.md) — A [Transform3D](class_transform3d.md) constant for use within the visual shader graph.
+- [VisualShaderNodeTransformDecompose](../docs/classes/class_visualshadernodetransformdecompose.md) — Decomposes a [Transform3D](class_transform3d.md) into four [Vector3](class_vector3.md)s within the visual shader graph.
+- [VisualShaderNodeTransformFunc](../docs/classes/class_visualshadernodetransformfunc.md) — Computes a [Transform3D](class_transform3d.md) function within the visual shader graph.
+- [VisualShaderNodeTransformOp](../docs/classes/class_visualshadernodetransformop.md) — A [Transform3D](class_transform3d.md) operator to be used within the visual shader graph.
+- [VisualShaderNodeTransformParameter](../docs/classes/class_visualshadernodetransformparameter.md) — A [Transform3D](class_transform3d.md) parameter for use within the visual shader graph.
+- [VisualShaderNodeTransformVecMult](../docs/classes/class_visualshadernodetransformvecmult.md) — Multiplies a [Transform3D](class_transform3d.md) and a [Vector3](class_vector3.md) within the visual shader graph.
+- [VisualShaderNodeUIntConstant](../docs/classes/class_visualshadernodeuintconstant.md) — An unsigned scalar integer constant to be used within the visual shader graph.
+- [VisualShaderNodeUIntFunc](../docs/classes/class_visualshadernodeuintfunc.md) — An unsigned scalar integer function to be used within the visual shader graph.
+- [VisualShaderNodeUIntOp](../docs/classes/class_visualshadernodeuintop.md) — An unsigned integer scalar operator to be used within the visual shader graph.
+- [VisualShaderNodeUIntParameter](../docs/classes/class_visualshadernodeuintparameter.md) — A visual shader node for shader parameter (uniform) of type unsigned [int](class_int.md).
+- [VisualShaderNodeUVFunc](../docs/classes/class_visualshadernodeuvfunc.md) — Contains functions to modify texture coordinates (`uv`) to be used within the visual shader graph.
+- [VisualShaderNodeUVPolarCoord](../docs/classes/class_visualshadernodeuvpolarcoord.md) — A visual shader node that modifies the texture UV using polar coordinates.
+- [VisualShaderNodeVarying](../docs/classes/class_visualshadernodevarying.md) — A visual shader node that represents a "varying" shader value.
+- [VisualShaderNodeVaryingGetter](../docs/classes/class_visualshadernodevaryinggetter.md) — A visual shader node that gets a value of a varying.
+- [VisualShaderNodeVaryingSetter](../docs/classes/class_visualshadernodevaryingsetter.md) — A visual shader node that sets a value of a varying.
+- [VisualShaderNodeVec2Constant](../docs/classes/class_visualshadernodevec2constant.md) — A [Vector2](class_vector2.md) constant to be used within the visual shader graph.
+- [VisualShaderNodeVec2Parameter](../docs/classes/class_visualshadernodevec2parameter.md) — A [Vector2](class_vector2.md) parameter to be used within the visual shader graph.
+- [VisualShaderNodeVec3Constant](../docs/classes/class_visualshadernodevec3constant.md) — A [Vector3](class_vector3.md) constant to be used within the visual shader graph.
+- [VisualShaderNodeVec3Parameter](../docs/classes/class_visualshadernodevec3parameter.md) — A [Vector3](class_vector3.md) parameter to be used within the visual shader graph.
+- [VisualShaderNodeVec4Constant](../docs/classes/class_visualshadernodevec4constant.md) — A 4D vector constant to be used within the visual shader graph.
+- [VisualShaderNodeVec4Parameter](../docs/classes/class_visualshadernodevec4parameter.md) — A 4D vector parameter to be used within the visual shader graph.
+- [VisualShaderNodeVectorBase](../docs/classes/class_visualshadernodevectorbase.md) — A base type for the nodes that perform vector operations within the visual shader graph.
+- [VisualShaderNodeVectorCompose](../docs/classes/class_visualshadernodevectorcompose.md) — Composes a [Vector2](class_vector2.md), [Vector3](class_vector3.md) or 4D vector (represented as a [Quaternion](class_quaternion.md)) from scalars within the vi
+- [VisualShaderNodeVectorDecompose](../docs/classes/class_visualshadernodevectordecompose.md) — Decomposes a [Vector2](class_vector2.md), [Vector3](class_vector3.md) or 4D vector (represented as a [Quaternion](class_quaternion.md)) into scalars within the 
+- [VisualShaderNodeVectorDistance](../docs/classes/class_visualshadernodevectordistance.md) — Returns the distance between two points. To be used within the visual shader graph.
+- [VisualShaderNodeVectorFunc](../docs/classes/class_visualshadernodevectorfunc.md) — A vector function to be used within the visual shader graph.
+- [VisualShaderNodeVectorLen](../docs/classes/class_visualshadernodevectorlen.md) — Returns the length of a [Vector3](class_vector3.md) within the visual shader graph.
+- [VisualShaderNodeVectorOp](../docs/classes/class_visualshadernodevectorop.md) — A vector operator to be used within the visual shader graph.
+- [VisualShaderNodeVectorRefract](../docs/classes/class_visualshadernodevectorrefract.md) — Returns the vector that points in the direction of refraction. For use within the visual shader graph.
+- [VisualShaderNodeWorldPositionFromDepth](../docs/classes/class_visualshadernodeworldpositionfromdepth.md) — A visual shader node that calculates the position of the pixel in world space using the depth texture.
+- [VoxelGI](../docs/classes/class_voxelgi.md) — Real-time global illumination (GI) probe.
+- [VoxelGIData](../docs/classes/class_voxelgidata.md) — Contains baked voxel global illumination data for use in a [VoxelGI](class_voxelgi.md) node.
+- [VScrollBar](../docs/classes/class_vscrollbar.md) — A vertical scrollbar that goes from top (min) to bottom (max).
+- [VSeparator](../docs/classes/class_vseparator.md) — A vertical line used for separating other controls.
+- [VSlider](../docs/classes/class_vslider.md) — A vertical slider that goes from bottom (min) to top (max).
+- [VSplitContainer](../docs/classes/class_vsplitcontainer.md) — A container that splits two child controls vertically and provides a grabber for adjusting the split ratio.
+- [WeakRef](../docs/classes/class_weakref.md) — Holds an [Object](class_object.md). If the object is [RefCounted](class_refcounted.md), it doesn't update the reference count.
+- [WebRTCDataChannel](../docs/classes/class_webrtcdatachannel.md) — contribute
+- [WebRTCDataChannelExtension](../docs/classes/class_webrtcdatachannelextension.md) — contribute
+- [WebRTCMultiplayerPeer](../docs/classes/class_webrtcmultiplayerpeer.md) — A simple interface to create a peer-to-peer mesh network composed of [WebRTCPeerConnection](class_webrtcpeerconnection.md) that is compatible with the [Multipla
+- [WebRTCPeerConnection](../docs/classes/class_webrtcpeerconnection.md) — Interface to a WebRTC peer connection.
+- [WebRTCPeerConnectionExtension](../docs/classes/class_webrtcpeerconnectionextension.md) — contribute
+- [WebSocketMultiplayerPeer](../docs/classes/class_websocketmultiplayerpeer.md) — Base class for WebSocket server and client.
+- [WebSocketPeer](../docs/classes/class_websocketpeer.md) — A WebSocket connection.
+- [WebXRInterface](../docs/classes/class_webxrinterface.md) — XR interface using WebXR.
+- [Window](../docs/classes/class_window.md) — Base class for all windows, dialogs, and popups.
+- [WorkerThreadPool](../docs/classes/class_workerthreadpool.md) — A singleton that allocates some [Thread](class_thread.md)s on startup, used to offload tasks to these threads.
+- [World2D](../docs/classes/class_world2d.md) — A resource that holds all components of a 2D world, such as a canvas and a physics space.
+- [World3D](../docs/classes/class_world3d.md) — A resource that holds all components of a 3D world, such as a visual scenario and a physics space.
+- [WorldBoundaryShape2D](../docs/classes/class_worldboundaryshape2d.md) — A 2D world boundary (half-plane) shape used for physics collision.
+- [WorldBoundaryShape3D](../docs/classes/class_worldboundaryshape3d.md) — A 3D world boundary (half-space) shape used for physics collision.
+- [WorldEnvironment](../docs/classes/class_worldenvironment.md) — Default environment properties for the entire scene (post-processing effects, lighting and background settings).
+- [X509Certificate](../docs/classes/class_x509certificate.md) — An X509 certificate (e.g. for TLS).
+- [XMLParser](../docs/classes/class_xmlparser.md) — Provides a low-level interface for creating parsers for XML files.
+- [XRAnchor3D](../docs/classes/class_xranchor3d.md) — An anchor point in AR space.
+- [XRBodyModifier3D](../docs/classes/class_xrbodymodifier3d.md) — **Experimental:** This class may be changed or removed in future versions.
+- [XRBodyTracker](../docs/classes/class_xrbodytracker.md) — **Experimental:** This class may be changed or removed in future versions.
+- [XRCamera3D](../docs/classes/class_xrcamera3d.md) — A camera node which automatically positions itself based on XR tracking data.
+- [XRController3D](../docs/classes/class_xrcontroller3d.md) — A 3D node representing a spatially-tracked controller.
+- [XRControllerTracker](../docs/classes/class_xrcontrollertracker.md) — A tracked controller.
+- [XRFaceModifier3D](../docs/classes/class_xrfacemodifier3d.md) — **Experimental:** This class may be changed or removed in future versions.
+- [XRFaceTracker](../docs/classes/class_xrfacetracker.md) — **Experimental:** This class may be changed or removed in future versions.
+- [XRHandModifier3D](../docs/classes/class_xrhandmodifier3d.md) — A node for driving hand meshes from [XRHandTracker](class_xrhandtracker.md) data.
+- [XRHandTracker](../docs/classes/class_xrhandtracker.md) — A tracked hand in XR.
+- [XRInterface](../docs/classes/class_xrinterface.md) — Base class for an XR interface implementation.
+- [XRInterfaceExtension](../docs/classes/class_xrinterfaceextension.md) — Base class for XR interface extensions (plugins).
+- [XRNode3D](../docs/classes/class_xrnode3d.md) — A 3D node that has its position automatically updated by the [XRServer](class_xrserver.md).
+- [XROrigin3D](../docs/classes/class_xrorigin3d.md) — The origin point in AR/VR.
+- [XRPose](../docs/classes/class_xrpose.md) — This object contains all data related to a pose on a tracked object.
+- [XRPositionalTracker](../docs/classes/class_xrpositionaltracker.md) — A tracked object.
+- [XRServer](../docs/classes/class_xrserver.md) — Server for AR and VR features.
+- [XRTracker](../docs/classes/class_xrtracker.md) — A tracked object.
+- [XRVRS](../docs/classes/class_xrvrs.md) — Helper class for XR interfaces that generates VRS images.
+- [ZIPPacker](../docs/classes/class_zippacker.md) — Allows the creation of ZIP files.
+- [ZIPReader](../docs/classes/class_zipreader.md) — Allows reading the content of a ZIP file.

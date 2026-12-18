@@ -3,7 +3,7 @@
 // Deterministic extraction of a pinned commit of Roblox/creator-docs into a vault tree.
 // Node >= 20 built-ins only. Reads public data over HTTPS; sends nothing from this machine.
 //
-//   node tools/sync.cjs --scope pilot [--out docs] [--cache .cache] [--no-write] [--dump parsed.json]
+//   node tools/sync.cjs --source roblox|godot --scope pilot [--out docs] [--cache .cache] [--no-write] [--dump parsed.json]
 //
 // Integrity: every downloaded blob is checked against the git blob SHA-1 of the pinned tree.
 
@@ -13,7 +13,9 @@ const crypto = require('node:crypto');
 const { parseYaml } = require('./lib/yaml-subset.cjs');
 const { renderApi } = require('./lib/api-to-md.cjs');
 
-const ROOT = path.resolve(__dirname, '..');
+const REPO = path.resolve(__dirname, '..');
+const sourceName = (() => { const k = process.argv.indexOf('--source'); return k < 0 ? 'roblox' : process.argv[k + 1]; })();
+const ROOT = path.join(REPO, 'sources', sourceName);
 const cfg = JSON.parse(fs.readFileSync(path.join(ROOT, 'vault.config.json'), 'utf8'));
 const args = process.argv.slice(2);
 const opt = (name, def) => { const k = args.indexOf('--' + name); return k < 0 ? def : (args[k + 1] && !args[k + 1].startsWith('--') ? args[k + 1] : true); };
@@ -22,7 +24,8 @@ const scopeName = opt('scope', 'pilot');
 const scope = cfg.scopes[scopeName];
 if (!scope) { console.error('Unknown scope: ' + scopeName); process.exit(2); }
 const outDir = path.resolve(ROOT, opt('out', 'docs'));
-const cacheDir = path.resolve(ROOT, opt('cache', '.cache'));
+if (cfg.adapter) { const run = require('./adapters/' + cfg.adapter + '.cjs'); run({ ROOT, REPO, cfg, scopeName, opt }).catch(e => { console.error(e.message); process.exit(1); }); return; }
+const cacheDir = path.resolve(REPO, opt('cache', '.cache'));
 const noWrite = opt('no-write', false) === true || scope.validateOnly === true;
 const dumpFile = opt('dump', null);
 const { repo, commit, contentRoot, pageBase, blobBase } = cfg.upstream;
@@ -32,7 +35,7 @@ const sha256 = b => crypto.createHash('sha256').update(b).digest('hex');
 const gitBlobSha = b => sha1(Buffer.concat([Buffer.from(`blob ${b.length}\0`), b]));
 
 async function getJson(url) {
-  const r = await fetch(url, { headers: { 'User-Agent': 'roblox-docs-vault-sync', Accept: 'application/vnd.github+json' } });
+  const r = await fetch(url, { headers: { 'User-Agent': 'gamedev-vault-sync', Accept: 'application/vnd.github+json' } });
   if (!r.ok) throw new Error(`${url}: HTTP ${r.status}`);
   return r.json();
 }
@@ -47,7 +50,7 @@ async function getBlob(entry) {
   let lastErr;
   for (let attempt = 0; attempt < 4; attempt++) {
     try {
-      const r = await fetch(url, { headers: { 'User-Agent': 'roblox-docs-vault-sync' } });
+      const r = await fetch(url, { headers: { 'User-Agent': 'gamedev-vault-sync' } });
       if (!r.ok) throw new Error(`HTTP ${r.status}`);
       const b = Buffer.from(await r.arrayBuffer());
       if (gitBlobSha(b) !== entry.sha) throw new Error('blob SHA mismatch (possible LFS pointer or tampering)');
