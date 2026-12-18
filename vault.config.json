@@ -1,0 +1,74 @@
+{
+  "upstream": {
+    "repo": "Roblox/creator-docs",
+    "commit": "e41b664146e83b096baa73e93625817208c64295",
+    "contentRoot": "content/en-us/",
+    "pageBase": "https://create.roblox.com/docs/en-us/",
+    "blobBase": "https://github.com/Roblox/creator-docs/blob/"
+  },
+  "retrieved": "2026-12-18",
+  "license": "CC-BY-4.0 (prose); MIT (code samples)",
+  "roles": [
+    "miyazaki",
+    "indiano"
+  ],
+  "scopes": {
+    "pilot": {
+      "prefixes": [
+        "scripting/",
+        "luau/",
+        "videos/"
+      ],
+      "files": [
+        "reference/engine/classes/DataStoreService.yaml",
+        "reference/engine/classes/DataStore.yaml",
+        "reference/engine/classes/Players.yaml",
+        "reference/engine/classes/Player.yaml",
+        "reference/engine/classes/Workspace.yaml",
+        "reference/engine/classes/Instance.yaml",
+        "reference/engine/classes/RemoteEvent.yaml",
+        "reference/engine/classes/RemoteFunction.yaml",
+        "reference/engine/classes/BindableEvent.yaml",
+        "reference/engine/classes/Humanoid.yaml",
+        "reference/engine/classes/BasePart.yaml",
+        "reference/engine/classes/ReplicatedStorage.yaml",
+        "reference/engine/classes/ServerScriptService.yaml",
+        "reference/engine/classes/RunService.yaml",
+        "reference/engine/classes/UserInputService.yaml",
+        "reference/engine/classes/TweenService.yaml",
+        "reference/engine/classes/CollectionService.yaml",
+        "reference/engine/classes/HttpService.yaml",
+        "reference/engine/classes/MessagingService.yaml",
+        "reference/engine/classes/ProximityPrompt.yaml",
+        "reference/engine/classes/ModuleScript.yaml",
+        "reference/engine/classes/ContextActionService.yaml",
+        "reference/engine/classes/MarketplaceService.yaml",
+        "reference/engine/classes/TeleportService.yaml",
+        "reference/engine/classes/PathfindingService.yaml",
+        "reference/engine/enums/KeyCode.yaml",
+        "reference/engine/enums/Material.yaml",
+        "reference/engine/datatypes/Vector3.yaml",
+        "reference/engine/datatypes/CFrame.yaml",
+        "reference/engine/libraries/task.yaml"
+      ]
+    },
+    "validate-yaml": {
+      "prefixes": [
+        "reference/engine/"
+      ],
+      "validateOnly": true
+    },
+    "A": {
+      "prefixes": [
+        "reference/engine/",
+        "luau/",
+        "scripting/",
+        "cloud-services/",
+        "performance-optimization/",
+        "get-started/",
+        "videos/"
+      ],
+      "files": []
+    }
+  }
+}

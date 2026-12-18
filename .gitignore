@@ -1,0 +1,5 @@
+.cache/
+.test-project/
+node_modules/
+*.log
+.atena/

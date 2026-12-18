@@ -1,0 +1,662 @@
+---
+title: "Map: engine classes (A–Z)"
+tags:
+  - roblox
+  - roblox/map
+vault_kind: map
+vault_status: "generated index; not Roblox content"
+---
+
+# Map: engine classes (A–Z)
+
+649 pages. Generated from the mirrored API pages; each line is the page title and the first sentence of its summary.
+
+- [Accessory](../docs/reference/engine/classes/Accessory.md) — An item that a Character can wear.
+- [AccessoryDescription](../docs/reference/engine/classes/AccessoryDescription.md) — Describes the appearance of an `Class.Accessory` for the `Class.HumanoidDescription`.
+- [Accoutrement](../docs/reference/engine/classes/Accoutrement.md) — An object that can attach to a player's character.
+- [Actor](../docs/reference/engine/classes/Actor.md) — An `Class.Actor` is a container for code that can be safely split into its own thread.
+- [AdGui](../docs/reference/engine/classes/AdGui.md) — A surface-based GUI that displays immersive ads on a face of a `Class.Part` in the 3D world.
+- [AdPortal](../docs/reference/engine/classes/AdPortal.md) — A portal that teleports players to a sponsored experience as part of immersive ads.
+- [AdService](../docs/reference/engine/classes/AdService.md) — The service responsible for in-experience advertising.
+- [AdvancedDragger](../docs/reference/engine/classes/AdvancedDragger.md) — An unfinished advanced variant of the `Class.Dragger` class.
+- [AirController](../docs/reference/engine/classes/AirController.md) — A physics character controller that governs movement while a character is airborne.
+- [AlignOrientation](../docs/reference/engine/classes/AlignOrientation.md) — Constraint which applies torque to align two attachments, or to align one attachment with a goal orientation.
+- [AlignPosition](../docs/reference/engine/classes/AlignPosition.md) — Constraint which applies force to move two attachments together, or to move one attachment to a goal position.
+- [AnalyticsService](../docs/reference/engine/classes/AnalyticsService.md) — Collection of methods that allows you to track how users interact with your experiences.
+- [AngularVelocity](../docs/reference/engine/classes/AngularVelocity.md) — Applies torque on an assembly to maintain a constant angular velocity.
+- [Animation](../docs/reference/engine/classes/Animation.md) — References an animation asset which can be loaded by an `Class.AnimationController`.
+- [AnimationClip](../docs/reference/engine/classes/AnimationClip.md) — Represents all types of animation data that the Roblox animation system can consume.
+- [AnimationClipProvider](../docs/reference/engine/classes/AnimationClipProvider.md) — Provides functions to load and preview `Class.AnimationClip|AnimationClips`.
+- [AnimationConstraint](../docs/reference/engine/classes/AnimationConstraint.md) — Aligns two `Class.BasePart|BaseParts` with an animate-able kinematic or force-based joint that supports physical simulation (ragdoll, arm strength).
+- [AnimationController](../docs/reference/engine/classes/AnimationController.md) — Allows animations to be loaded and applied to a character or model in place of a `Class.Humanoid`.
+- [AnimationNodeDefinition](../docs/reference/engine/classes/AnimationNodeDefinition.md) — A single node within an animation graph that outputs an animation pose, connected to other nodes through named input pins.
+- [AnimationPlayer](../docs/reference/engine/classes/AnimationPlayer.md) — Plays back `Class.Content` such as an `Enum.AssetType.AnimatedImage|AnimatedImage`.
+- [AnimationRigData](../docs/reference/engine/classes/AnimationRigData.md) — Used to store information regarding the model an animation was authored for.
+- [AnimationTrack](../docs/reference/engine/classes/AnimationTrack.md) — Controls the playback of an animation on an `Class.Animator`.
+- [AnimationValueNodeDefinition](../docs/reference/engine/classes/AnimationValueNodeDefinition.md) — A node within an animation graph that outputs one or more values instead of an animation pose.
+- [AnimationValueOutputDefinition](../docs/reference/engine/classes/AnimationValueOutputDefinition.md) — A single output endpoint produced by an `Class.AnimationValueNodeDefinition`.
+- [Animator](../docs/reference/engine/classes/Animator.md) — Responsible for the playback and replication of `Class.Animation|Animations`.
+- [ArcHandles](../docs/reference/engine/classes/ArcHandles.md) — The `Class.ArcHandles` object places 3D arc handles around any 3D object that its `Class.PartAdornment.Adornee|Adornee` is set to.
+- [AssetDeliveryProxy](../docs/reference/engine/classes/AssetDeliveryProxy.md) — Runs a local HTTP server that serves assets to real devices.
+- [AssetPatchSettings](../docs/reference/engine/classes/AssetPatchSettings.md) — Configures a single patch asset built by `Class.IncrementalPatchBuilder` and served through `Class.AssetDeliveryProxy`.
+- [AssetService](../docs/reference/engine/classes/AssetService.md) — A non-replicated service that handles asset-related queries to the Roblox web API.
+- [Atmosphere](../docs/reference/engine/classes/Atmosphere.md) — The `Class.Atmosphere` object pushes Roblox closer toward realistic environments where sunlight scatters in different ways depending on density and other air particle properties.
+- [AtmosphereSensor](../docs/reference/engine/classes/AtmosphereSensor.md) — A `Class.SensorBase` that outputs data about the `Class.AtmosphereSensor.AirDensity|AirDensity` and `Class.AtmosphereSensor.RelativeWindVelocity|RelativeWindVelocity` at the sensor's position.
+- [Attachment](../docs/reference/engine/classes/Attachment.md) — Defines a point and orientation relative to an ancestor `Class.PVInstance`, `Class.Bone`, or another `Class.Attachment`.
+- [AudioAnalyzer](../docs/reference/engine/classes/AudioAnalyzer.md) — Takes measurements from audio streams that are connected to it via one or more `Class.Wire|Wires`.
+- [AudioChannelMixer](../docs/reference/engine/classes/AudioChannelMixer.md) — Combines multiple audio streams into a single, multichannel audio stream.
+- [AudioChannelSplitter](../docs/reference/engine/classes/AudioChannelSplitter.md) — Splits an audio stream into component channels so that each can be processed independently.
+- [AudioChorus](../docs/reference/engine/classes/AudioChorus.md) — Makes an audio stream sound more voluminous.
+- [AudioCompressor](../docs/reference/engine/classes/AudioCompressor.md) — Adjusts the dynamic range of input streams.
+- [AudioDeviceInput](../docs/reference/engine/classes/AudioDeviceInput.md) — Produces audio streams from physical devices, such as microphones.
+- [AudioDeviceOutput](../docs/reference/engine/classes/AudioDeviceOutput.md) — Accepts audio streams to be rendered out to physical hardware devices such as speakers or headphones.
+- [AudioDistortion](../docs/reference/engine/classes/AudioDistortion.md) — Distorts audio streams, making them sound fuzzier, grittier, and louder.
+- [AudioEcho](../docs/reference/engine/classes/AudioEcho.md) — Overlays delayed copies of audio streams.
+- [AudioEmitter](../docs/reference/engine/classes/AudioEmitter.md) — Emits audio streams into the world.
+- [AudioEqualizer](../docs/reference/engine/classes/AudioEqualizer.md) — Adjusts the frequency content of audio streams.
+- [AudioFader](../docs/reference/engine/classes/AudioFader.md) — Adjusts the volume of audio streams.
+- [AudioFilter](../docs/reference/engine/classes/AudioFilter.md) — Adjusts the frequency content of audio streams.
+- [AudioFlanger](../docs/reference/engine/classes/AudioFlanger.md) — Imparts a whooshing or sweeping sound on audio streams.
+- [AudioGate](../docs/reference/engine/classes/AudioGate.md) — Mutes audio streams that fall below a certain volume threshold.
+- [AudioLimiter](../docs/reference/engine/classes/AudioLimiter.md) — Limits how loud audio streams are allowed to be.
+- [AudioListener](../docs/reference/engine/classes/AudioListener.md) — Records an audio stream from its surrounding `Class.AudioEmitter|AudioEmitters` in the 3D world.
+- [AudioPages](../docs/reference/engine/classes/AudioPages.md) — A special version of the `Class.Pages` class returned by `Class.AssetService:SearchAudioAsync()`.
+- [AudioPitchShifter](../docs/reference/engine/classes/AudioPitchShifter.md) — Adjusts the perceived pitch of audio streams.
+- [AudioPlayer](../docs/reference/engine/classes/AudioPlayer.md) — Used to play audio assets.
+- [AudioRecorder](../docs/reference/engine/classes/AudioRecorder.md) — Records audio streams in-experience.
+- [AudioReverb](../docs/reference/engine/classes/AudioReverb.md) — Reverberates audio streams.
+- [AudioSearchParams](../docs/reference/engine/classes/AudioSearchParams.md) — Instance to be passed to `Class.AssetService:SearchAudioAsync()` to search for audio assets.
+- [AudioSpeechToText](../docs/reference/engine/classes/AudioSpeechToText.md) — Converts spoken audio into text.
+- [AudioStreamReader](../docs/reference/engine/classes/AudioStreamReader.md) — Reads audio samples from a connected audio stream into Luau buffers for custom analysis.
+- [AudioStreamWriter](../docs/reference/engine/classes/AudioStreamWriter.md) — Writes audio samples from Luau buffers into an audio stream for custom synthesis.
+- [AudioTextToSpeech](../docs/reference/engine/classes/AudioTextToSpeech.md) — Plays text as speech audio.
+- [AudioTremolo](../docs/reference/engine/classes/AudioTremolo.md) — Creates a trembling effect on a sound by varying the volume of the sound up and down.
+- [AvatarAccessoryRules](../docs/reference/engine/classes/AvatarAccessoryRules.md) — Avatar rules that turn off accessory effects and limit the size of rigid accessories.
+- [AvatarAnimationRules](../docs/reference/engine/classes/AvatarAnimationRules.md) — Avatar rules that choose which animation pack characters use.
+- [AvatarBodyRules](../docs/reference/engine/classes/AvatarBodyRules.md) — Avatar rules that limit a character's height and body scales.
+- [AvatarClothingRules](../docs/reference/engine/classes/AvatarClothingRules.md) — Avatar rules that limit how far layered clothing can extend from the body.
+- [AvatarCollisionRules](../docs/reference/engine/classes/AvatarCollisionRules.md) — Avatar rules that control how a character collides with the world and detects touches.
+- [AvatarCreationService](../docs/reference/engine/classes/AvatarCreationService.md) — A service to support developer avatar creators.
+- [AvatarEditorService](../docs/reference/engine/classes/AvatarEditorService.md) — A service to support developer Avatar Editors.
+- [AvatarRules](../docs/reference/engine/classes/AvatarRules.md) — A container of avatar rules objects that can be applied to a character in place of the experience's Avatar Settings.
+- [Backpack](../docs/reference/engine/classes/Backpack.md) — A container object that holds a player's inventory.
+- [BackpackItem](../docs/reference/engine/classes/BackpackItem.md) — BackpackItem is an abstract class for backpack items such as HopperBins and Tools.
+- [BadgeService](../docs/reference/engine/classes/BadgeService.md) — Provides information on badges and awards them.
+- [BallSocketConstraint](../docs/reference/engine/classes/BallSocketConstraint.md) — Forces its two attachments into the same position and allows them to freely rotate about all three axes, with optional limits to restrict both tilt and twist.
+- [BanHistoryPages](../docs/reference/engine/classes/BanHistoryPages.md) — Returned by `Class.Players:GetBanHistoryAsync` to view the entire ban and unban history of any UserId.
+- [BaseCoreGuiConfiguration](../docs/reference/engine/classes/BaseCoreGuiConfiguration.md) — Base class for the configuration objects that control individual built-in `Class.CoreGui` elements.
+- [BasePart](../docs/reference/engine/classes/BasePart.md) — The abstract base class for in-world objects that physically interact.
+- [BasePlayerGui](../docs/reference/engine/classes/BasePlayerGui.md) — `BasePlayerGui` is an abstract class which the GUI drawing storage classes inherit from.
+- [BaseRemoteEvent](../docs/reference/engine/classes/BaseRemoteEvent.md) — Abstract base class inherited by `Class.RemoteEvent` and `Class.UnreliableRemoteEvent` for asynchronous, one-way communication across the client-server boundary.
+- [BaseScript](../docs/reference/engine/classes/BaseScript.md) — The base class for all script objects which run automatically.
+- [BaseWrap](../docs/reference/engine/classes/BaseWrap.md) — Abstract base class for `Class.WrapTarget` and `Class.WrapLayer` that stores cage mesh data for layered clothing deformation.
+- [Beam](../docs/reference/engine/classes/Beam.md) — Connects two `Class.Attachment|Attachments` by drawing a texture between them.
+- [BevelMesh](../docs/reference/engine/classes/BevelMesh.md) — An abstract class that `Class.BlockMesh` and `Class.CylinderMesh` inherit from.
+- [BillboardGui](../docs/reference/engine/classes/BillboardGui.md) — A container for `Class.GuiObject|GuiObjects` that renders in 3D space facing the camera.
+- [BinaryStringValue](../docs/reference/engine/classes/BinaryStringValue.md) — An internal type of `Class.StringValue` object, that stores a `BinaryString` value.
+- [BindableEvent](../docs/reference/engine/classes/BindableEvent.md) — An object which enables custom events through asynchronous one-way communication between scripts on the same side of the client-server boundary.
+- [BindableFunction](../docs/reference/engine/classes/BindableFunction.md) — An object which allows for synchronous two-way communication between scripts on the same side of the client-server boundary.
+- [BlockMesh](../docs/reference/engine/classes/BlockMesh.md) — The BlockMesh object applies a 'brick' mesh to the `Class.BasePart` it is parented to.
+- [BloomEffect](../docs/reference/engine/classes/BloomEffect.md) — Simulates the camera viewing a very bright light.
+- [BlurEffect](../docs/reference/engine/classes/BlurEffect.md) — Applies a blur to the entire game world.
+- [BodyAngularVelocity](../docs/reference/engine/classes/BodyAngularVelocity.md) — Applies a torque to maintain a constant angular velocity.
+- [BodyColors](../docs/reference/engine/classes/BodyColors.md) — For a Humanoid character, the BodyColors will specify the colors for the different body parts.
+- [BodyForce](../docs/reference/engine/classes/BodyForce.md) — Applies a constant force to an object.
+- [BodyGyro](../docs/reference/engine/classes/BodyGyro.md) — Applies a torque to maintain a constant orientation.
+- [BodyMover](../docs/reference/engine/classes/BodyMover.md) — Base class for objects that continually exert forces to assemblies.
+- [BodyPartDescription](../docs/reference/engine/classes/BodyPartDescription.md) — Describes the appearance of an avatar body part for the `Class.HumanoidDescription`.
+- [BodyPosition](../docs/reference/engine/classes/BodyPosition.md) — Applies a force to maintain a constant position.
+- [BodyThrust](../docs/reference/engine/classes/BodyThrust.md) — Applies a constant force to an object at a specific point.
+- [BodyVelocity](../docs/reference/engine/classes/BodyVelocity.md) — Applies a force to maintain a constant velocity.
+- [Bone](../docs/reference/engine/classes/Bone.md) — Bones are non-rendered objects that drive the movement of one or more parts for the purposes of animation, or creating clothing and characters.
+- [BoolValue](../docs/reference/engine/classes/BoolValue.md) — A container object for a single boolean value.
+- [BoxHandleAdornment](../docs/reference/engine/classes/BoxHandleAdornment.md) — A box-shaped handle that can be adorned to a `Class.BasePart`.
+- [BrickColorValue](../docs/reference/engine/classes/BrickColorValue.md) — A container object for a single BrickColor value.
+- [BrowserService](../docs/reference/engine/classes/BrowserService.md) — Bridges the Roblox client to its native web browser or WebView.
+- [BubbleChatConfiguration](../docs/reference/engine/classes/BubbleChatConfiguration.md) — Allows for customization of text chat bubbles through `Class.TextChatService`.
+- [BubbleChatMessageProperties](../docs/reference/engine/classes/BubbleChatMessageProperties.md) — Overrides `Class.BubbleChatConfiguration` properties for an individual bubble chat message.
+- [BuoyancySensor](../docs/reference/engine/classes/BuoyancySensor.md) — A `Class.SensorBase` that outputs data about how its `Class.BasePart` is interacting with `Class.Terrain` water.
+- [CacheableContentProvider](../docs/reference/engine/classes/CacheableContentProvider.md) — A variant of the `Class.ContentProvider` that caches assets that have already been received.
+- [Camera](../docs/reference/engine/classes/Camera.md) — A class which defines a view of the 3D world.
+- [CanvasGroup](../docs/reference/engine/classes/CanvasGroup.md) — Blends descendants as a flattened group with an optional color/transparency modification.
+- [Capture](../docs/reference/engine/classes/Capture.md) — A class which defines a piece of content, such as a screenshot or video, taken in-experience.
+- [CaptureService](../docs/reference/engine/classes/CaptureService.md) — A service which provides control over screenshot and video capture features.
+- [CapturesPages](../docs/reference/engine/classes/CapturesPages.md) — A special version of the `Class.Pages` class returned by `Class.CaptureService.ReadCapturesFromGalleryAsync`.
+- [CapturesViewConfiguration](../docs/reference/engine/classes/CapturesViewConfiguration.md) — Controls the built-in captures view, the `Class.CoreGui` element that lets players browse and manage screenshots and video captures they take within an experience.
+- [CatalogPages](../docs/reference/engine/classes/CatalogPages.md) — A special version of `Class.Pages` that stores the results of an Avatar Editor catalog search.
+- [CFrameValue](../docs/reference/engine/classes/CFrameValue.md) — A container object for a single CFrame value.
+- [ChangeHistoryService](../docs/reference/engine/classes/ChangeHistoryService.md) — **Must** be used by plugins to communicate to Studio how to undo and redo the changes which they make to the experience.
+- [ChannelTabsConfiguration](../docs/reference/engine/classes/ChannelTabsConfiguration.md) — Configures properties of the optional channel tabs in the default chat window.
+- [CharacterAppearance](../docs/reference/engine/classes/CharacterAppearance.md) — The base class for objects that change the character's appearance, such as the `Class.BodyColors`, `Class.CharacterMesh`, `Class.ShirtGraphic`, `Class.Pants` and `Class.Shirt` objects.
+- [CharacterMesh](../docs/reference/engine/classes/CharacterMesh.md) — Modifies the appearance of an R6 body part.
+- [Chat](../docs/reference/engine/classes/Chat.md) — Houses the Luau code responsible for running the legacy chat system.
+- [ChatInputBarConfiguration](../docs/reference/engine/classes/ChatInputBarConfiguration.md) — Configures properties of the default chat input bar.
+- [ChatWindowConfiguration](../docs/reference/engine/classes/ChatWindowConfiguration.md) — Configures properties of the default chat window.
+- [ChatWindowMessageProperties](../docs/reference/engine/classes/ChatWindowMessageProperties.md) — Customizes the appearance of an individual text chat message displayed in the chat window.
+- [ChorusSoundEffect](../docs/reference/engine/classes/ChorusSoundEffect.md) — Makes audio more voluminous by simulating multiple voices playing the same part.
+- [ClickDetector](../docs/reference/engine/classes/ClickDetector.md) — An object that provides user input on in-experience `Class.BasePart|BaseParts` and `Class.Model|Models`.
+- [ClientReplicator](../docs/reference/engine/classes/ClientReplicator.md) — The client-side `Class.NetworkReplicator` that manages replication of data model changes between the server and itself.
+- [ClimbController](../docs/reference/engine/classes/ClimbController.md) — A physics character controller that moves its `Class.ControllerManager.RootPart` along a climbable surface, such as a ladder.
+- [Clothing](../docs/reference/engine/classes/Clothing.md) — Clothing is the base class for the `Class.Shirt` and `Class.Pants` clothing objects.
+- [Clouds](../docs/reference/engine/classes/Clouds.md) — Renders realistic clouds that drift slowly across the sky.
+- [ClusterPacketCache](../docs/reference/engine/classes/ClusterPacketCache.md) — An internal service meant to cache cluster packets.
+- [CollectionService](../docs/reference/engine/classes/CollectionService.md) — A service which manages instance collections using assigned tags.
+- [Color3Value](../docs/reference/engine/classes/Color3Value.md) — A container object for a single Color3 value.
+- [ColorCorrectionEffect](../docs/reference/engine/classes/ColorCorrectionEffect.md) — Adjusts color-related properties of the rendered world like saturation, tint, brightness, and contrast.
+- [ColorGradingEffect](../docs/reference/engine/classes/ColorGradingEffect.md) — Modifies how color values calculated by the renderer should be converted to the screen's color range.
+- [CommerceService](../docs/reference/engine/classes/CommerceService.md) — Supports real-world purchases that you can bundle with digital benefits.
+- [CompositeValueCurve](../docs/reference/engine/classes/CompositeValueCurve.md) — An animation curve that groups child `Class.FloatCurve|FloatCurves` which each animate a different component of a non-unary value.
+- [CompressorSoundEffect](../docs/reference/engine/classes/CompressorSoundEffect.md) — Adjusts the dynamic range of audio.
+- [ConeHandleAdornment](../docs/reference/engine/classes/ConeHandleAdornment.md) — A cone-shaped handle that can be adorned to a `Class.BasePart`.
+- [ConfigService](../docs/reference/engine/classes/ConfigService.md) — A game service that gives access to in-experience configuration with updates in real time.
+- [ConfigSnapshot](../docs/reference/engine/classes/ConfigSnapshot.md) — A snapshot of configuration values at a given version.
+- [Configuration](../docs/reference/engine/classes/Configuration.md) — A container object designed to hold value objects.
+- [ConfigureServerService](../docs/reference/engine/classes/ConfigureServerService.md) — Configures a server's `Class.DataModel` for a place session during game-server startup.
+- [Constraint](../docs/reference/engine/classes/Constraint.md) — The base class for constraint-based objects.
+- [ContentProvider](../docs/reference/engine/classes/ContentProvider.md) — Service that is used to load content, or assets, into a game.
+- [ContextActionService](../docs/reference/engine/classes/ContextActionService.md) — A service used to bind user input to contextual actions.
+- [Controller](../docs/reference/engine/classes/Controller.md) — The base class for controller objects, such as the `Class.HumanoidController` object.
+- [ControllerBase](../docs/reference/engine/classes/ControllerBase.md) — Abstract base class for the controllers that a `Class.ControllerManager` uses to move its character.
+- [ControllerManager](../docs/reference/engine/classes/ControllerManager.md) — Manages simulated motion control for its assigned `Class.ControllerManager.RootPart` .
+- [ControllerPartSensor](../docs/reference/engine/classes/ControllerPartSensor.md) — A `Class.SensorBase` that outputs data about another `Class.BasePart` based on `Class.Humanoid` floor and ladder detection logic.
+- [ControllerSensor](../docs/reference/engine/classes/ControllerSensor.md) — An abstract base class for `Class.SensorBase` types that supply sensory data to a character controller.
+- [ControllerService](../docs/reference/engine/classes/ControllerService.md) — Container class for the `Class.HumanoidController` among other classes.
+- [CookiesService](../docs/reference/engine/classes/CookiesService.md) — A backend service used by Roblox to control HTTP cookies.
+- [CoreGui](../docs/reference/engine/classes/CoreGui.md) — The CoreGui is a service used to store Guis created in-game by Roblox for the core user interface found in every game (such as the game menu, the playerlist, the backpack, etc.).
+- [CoreGuiConfiguration](../docs/reference/engine/classes/CoreGuiConfiguration.md) — Service that groups the configuration objects controlling Roblox's built-in `Class.CoreGui` elements.
+- [CornerWedgePart](../docs/reference/engine/classes/CornerWedgePart.md) — A type of `Class.BasePart` that has a corner wedge shape.
+- [CreatorStoreService](../docs/reference/engine/classes/CreatorStoreService.md) — Provides methods for querying Creator Store product information and purchasing assets.
+- [CurveAnimation](../docs/reference/engine/classes/CurveAnimation.md) — Stores animation data in the form of curves for each individual channel to animate.
+- [CustomEvent](../docs/reference/engine/classes/CustomEvent.md)
+- [CustomEventReceiver](../docs/reference/engine/classes/CustomEventReceiver.md)
+- [CustomLog](../docs/reference/engine/classes/CustomLog.md) — Internal-only instance that writes text to a file in the engine's logs directory.
+- [CylinderHandleAdornment](../docs/reference/engine/classes/CylinderHandleAdornment.md) — A cylinder-shaped handle that can be adorned to a `Class.BasePart`.
+- [CylinderMesh](../docs/reference/engine/classes/CylinderMesh.md) — The CylinderMesh object applies a 'cylinder' mesh to the `Class.BasePart` it is parented to.
+- [CylindricalConstraint](../docs/reference/engine/classes/CylindricalConstraint.md) — Constrains two attachments on two parts to have a relative linear and rotational motion.
+- [DataModel](../docs/reference/engine/classes/DataModel.md) — The root of Roblox's parent-child hierarchy.
+- [DataModelMesh](../docs/reference/engine/classes/DataModelMesh.md) — The DataModelMesh is an abstract class from which mesh classes descend.
+- [DataStore](../docs/reference/engine/classes/DataStore.md) — A `Class.GlobalDataStore` that also supports versioning, key metadata, and enumerating keys.
+- [DataStoreGetOptions](../docs/reference/engine/classes/DataStoreGetOptions.md) — Specifies additional parameters for a `Class.GlobalDataStore:GetAsync()` call.
+- [DataStoreIncrementOptions](../docs/reference/engine/classes/DataStoreIncrementOptions.md) — Specifies additional parameters for a `Class.GlobalDataStore:IncrementAsync()` call.
+- [DataStoreInfo](../docs/reference/engine/classes/DataStoreInfo.md) — Object describing data store information.
+- [DataStoreKey](../docs/reference/engine/classes/DataStoreKey.md) — Object representing a key on a `Class.DataStoreKeyPages` object.
+- [DataStoreKeyInfo](../docs/reference/engine/classes/DataStoreKeyInfo.md) — An object specifying information about a particular version of the key.
+- [DataStoreKeyPages](../docs/reference/engine/classes/DataStoreKeyPages.md) — A special type of `Class.Pages` object whose pages contain `Class.DataStoreKey` instances.
+- [DataStoreListingPages](../docs/reference/engine/classes/DataStoreListingPages.md) — A special type of `Class.Pages` object whose pages contain `Class.DataStoreInfo` instances.
+- [DataStoreObjectVersionInfo](../docs/reference/engine/classes/DataStoreObjectVersionInfo.md) — An instance describing version information for a key.
+- [DataStoreOptions](../docs/reference/engine/classes/DataStoreOptions.md) — Object used to provide additional parameters to `Class.DataStoreService:GetDataStore()`.
+- [DataStorePages](../docs/reference/engine/classes/DataStorePages.md) — A `Class.Pages` object that allows iteration through `Class.OrderedDataStore` key/value pairs.
+- [DataStoreService](../docs/reference/engine/classes/DataStoreService.md) — A game service that gives access to persistent data storage across places in a game.
+- [DataStoreSetOptions](../docs/reference/engine/classes/DataStoreSetOptions.md) — Specifies additional parameters for a `Class.GlobalDataStore:SetAsync()` call.
+- [DataStoreVersionPages](../docs/reference/engine/classes/DataStoreVersionPages.md) — A special type of `Class.Pages` object whose pages contain `Class.DataStoreObjectVersionInfo` instances.
+- [Debris](../docs/reference/engine/classes/Debris.md) — Allows scheduling the guaranteed destruction of an object without yielding.
+- [DebugSettings](../docs/reference/engine/classes/DebugSettings.md) — Collection of various developer-facing diagnostics information.
+- [Decal](../docs/reference/engine/classes/Decal.md) — Applies an image texture to a face of a parent `Class.BasePart`.
+- [DepthOfFieldEffect](../docs/reference/engine/classes/DepthOfFieldEffect.md) — Simulates a camera lens by blurring parts of a scene not in focus.
+- [Dialog](../docs/reference/engine/classes/Dialog.md) — Creates NPC billboard-style dialog bubbles.
+- [DialogChoice](../docs/reference/engine/classes/DialogChoice.md) — Used to craft the further choices available to players who have started a dialog conversation with an NPC.
+- [DigitsRigDescription](../docs/reference/engine/classes/DigitsRigDescription.md) — Maps the 15 phalanx joints of one hand (5 fingers, 3 joints each) and exposes forward- and inverse-kinematics helpers for controlling finger poses at runtime.
+- [DistortionSoundEffect](../docs/reference/engine/classes/DistortionSoundEffect.md) — Distorts audio, making it sound fuzzier and overdriven.
+- [DockWidgetPluginGui](../docs/reference/engine/classes/DockWidgetPluginGui.md) — A `Class.PluginGui` that displays its contents in a dockable, resizable Roblox Studio window.
+- [DoubleConstrainedValue](../docs/reference/engine/classes/DoubleConstrainedValue.md) — An instance which is used to create a number value which can never be less than the MinValue or more than the MaxValue.
+- [DraftsService](../docs/reference/engine/classes/DraftsService.md) — A Studio service that manages script drafts in a Team Create session with collaborative editing enabled.
+- [DragDetector](../docs/reference/engine/classes/DragDetector.md) — Instance which facilitates and encourages interaction with 3D objects in an experience.
+- [Dragger](../docs/reference/engine/classes/Dragger.md) — A helper object used to create tools that can drag parts.
+- [DraggerService](../docs/reference/engine/classes/DraggerService.md) — A service that centralizes the global dragger settings that Studio's dragging tools read so they move, snap, and highlight objects consistently.
+- [DynamicRotate](../docs/reference/engine/classes/DynamicRotate.md) — The base class for classic motor joints.
+- [EchoSoundEffect](../docs/reference/engine/classes/EchoSoundEffect.md) — Adds delayed repetitions of a sound with diminishing volume.
+- [EditableImage](../docs/reference/engine/classes/EditableImage.md) — Object which allows for the runtime creation and manipulation of images.
+- [EditableMesh](../docs/reference/engine/classes/EditableMesh.md) — Object which allows for the runtime creation and manipulation of meshes.
+- [EncodingService](../docs/reference/engine/classes/EncodingService.md) — Service providing common encoding, hashing, and compression methods.
+- [EqualizerSoundEffect](../docs/reference/engine/classes/EqualizerSoundEffect.md) — Controls the volume of incoming audio across three frequency ranges.
+- [EulerRotationCurve](../docs/reference/engine/classes/EulerRotationCurve.md) — Represents a 3D rotation curve through a group of three `Class.FloatCurve|FloatCurves`.
+- [ExperienceInviteOptions](../docs/reference/engine/classes/ExperienceInviteOptions.md) — Used to customize a player invite prompt.
+- [ExperienceNotificationService](../docs/reference/engine/classes/ExperienceNotificationService.md) — Service containing methods to validate users and prompt them to enable experience notifications.
+- [Explosion](../docs/reference/engine/classes/Explosion.md) — Applies force to `Class.BasePart|BaseParts` within the explosion's `Class.Explosion.BlastRadius`.
+- [FaceControls](../docs/reference/engine/classes/FaceControls.md) — The `Class.FaceControls` object defines a set of properties for controlling the facial expressions of a Dynamic Head.
+- [FaceInstance](../docs/reference/engine/classes/FaceInstance.md) — An abstract class from which the `Class.Decal` and `Class.Texture` classes inherit.
+- [Feature](../docs/reference/engine/classes/Feature.md) — The base class for the legacy motor system.
+- [File](../docs/reference/engine/classes/File.md) — An asset loaded from a file on disk.
+- [FileMesh](../docs/reference/engine/classes/FileMesh.md) — The FileMesh object applies a mesh to a `Class.BasePart` when parented to it.
+- [Fire](../docs/reference/engine/classes/Fire.md) — A preconfigured particle emitter with the visual aesthetic of fire.
+- [Flag](../docs/reference/engine/classes/Flag.md) — The Flag object helps you make 'capture the flag' style games.
+- [FlagStand](../docs/reference/engine/classes/FlagStand.md) — The FlagStand object helps you make 'capture the flag' style games.
+- [FlagStandService](../docs/reference/engine/classes/FlagStandService.md) — An internal service responsible for handling the now deprecated `Class.FlagStand` and `Class.Flag` objects.
+- [FlangeSoundEffect](../docs/reference/engine/classes/FlangeSoundEffect.md) — Creates a sweeping or swooshing effect on a sound.
+- [FloatCurve](../docs/reference/engine/classes/FloatCurve.md) — A sorted list of time-value pairs that define a curve.
+- [FloorWire](../docs/reference/engine/classes/FloorWire.md) — A FloorWire attempts to make a wire from two of its properties: `Class.FloorWire.From` and `Class.FloorWire.From`, which both need to be set to a `Class.BasePart`.
+- [FluidForceSensor](../docs/reference/engine/classes/FluidForceSensor.md) — A `Class.SensorBase` that outputs `Class.FluidForceSensor.Force|Force`, `Class.FluidForceSensor.Torque|Torque` and `Class.FluidForceSensor.CenterOfPressure|CenterOfPressure`.
+- [Folder](../docs/reference/engine/classes/Folder.md) — A simple container used to hold and organize Roblox instances.
+- [ForceField](../docs/reference/engine/classes/ForceField.md) — Protects a `Class.Humanoid` from taking damage dealt through the `Class.Humanoid:TakeDamage()` method and protects `Class.BasePart|BaseParts` from having their 
+- [FormFactorPart](../docs/reference/engine/classes/FormFactorPart.md) — The FormFactorPart class is an abstract class.
+- [Frame](../docs/reference/engine/classes/Frame.md) — A `Class.GuiObject` that renders as a plain rectangle, generally used as a container.
+- [FriendPages](../docs/reference/engine/classes/FriendPages.md) — A special version of `Class.Pages` that contains information about a player's friends.
+- [FriendService](../docs/reference/engine/classes/FriendService.md) — An internal service which is used to send, cancel, accept and decline friend requests in-game.
+- [FunctionalTest](../docs/reference/engine/classes/FunctionalTest.md) — Deprecated container for automated test scripts; use `Class.TestService` instead.
+- [GamepadService](../docs/reference/engine/classes/GamepadService.md) — The GamepadService is internally responsible for handling inputs from various controllers, such as Xbox One or PlayStation DualShock controllers.
+- [GamePassService](../docs/reference/engine/classes/GamePassService.md) — A service associated with the legacy game pass system.
+- [GameSettings](../docs/reference/engine/classes/GameSettings.md) — A container for miscellaneous in-game options.
+- [GeneratedFolder](../docs/reference/engine/classes/GeneratedFolder.md) — A container that stores `Class.ProceduralModel` generation results.
+- [GenerationService](../docs/reference/engine/classes/GenerationService.md) — Service that allows developers to generate 3D objects from text prompts.
+- [GenericSettings](../docs/reference/engine/classes/GenericSettings.md) — The abstract class for settings database classes.
+- [Geometry](../docs/reference/engine/classes/Geometry.md) — An internal Roblox service which cannot be used by developers.
+- [GeometryService](../docs/reference/engine/classes/GeometryService.md) — Service containing geometric operations.
+- [GetTextBoundsParams](../docs/reference/engine/classes/GetTextBoundsParams.md) — Use with `Class.TextService:GetTextBoundsAsync()` to measure the size of text.
+- [GlobalDataStore](../docs/reference/engine/classes/GlobalDataStore.md) — An object that exposes methods to access a single data store.
+- [GlobalSettings](../docs/reference/engine/classes/GlobalSettings.md) — Collection of menu settings for Roblox Studio.
+- [Glue](../docs/reference/engine/classes/Glue.md) — Glue is a type of joint that can break when enough force is applied.
+- [GroundController](../docs/reference/engine/classes/GroundController.md) — The `Class.ControllerBase` that moves a `Class.ControllerManager` character while it is walking or standing on the ground.
+- [GroupService](../docs/reference/engine/classes/GroupService.md) — GroupService is a service that allows developers to fetch information about a Roblox group from within a game.
+- [GuiBase](../docs/reference/engine/classes/GuiBase.md) — GuiBase is an abstract class which most graphical user interface objects inherit from.
+- [GuiBase2d](../docs/reference/engine/classes/GuiBase2d.md) — An abstract class inherited by 2D `Class.GuiObject|GuiObjects`.
+- [GuiBase3d](../docs/reference/engine/classes/GuiBase3d.md) — An abstract class for 3D GUI elements that are rendered in the world.
+- [GuiButton](../docs/reference/engine/classes/GuiButton.md) — An abstract class for interactive 2D user interface elements.
+- [GuidRegistryService](../docs/reference/engine/classes/GuidRegistryService.md) — An internal service, whose functionality is not accessible to developers.
+- [GuiLabel](../docs/reference/engine/classes/GuiLabel.md) — An abstract class for non-interactive 2D user interface elements.
+- [GuiMain](../docs/reference/engine/classes/GuiMain.md) — The original name of the `Class.ScreenGui`.
+- [GuiObject](../docs/reference/engine/classes/GuiObject.md) — An abstract class for all 2D user interface objects.
+- [GuiService](../docs/reference/engine/classes/GuiService.md) — Offers numerous properties and methods for working with `Class.GuiObject|GuiObjects`, player preferences, and other UI‑related tasks.
+- [HandleAdornment](../docs/reference/engine/classes/HandleAdornment.md) — An abstract class inherited by 3D handle adornments.
+- [Handles](../docs/reference/engine/classes/Handles.md) — Places 3D handles around any object that its `Class.Handles.Adornee|Adornee` is set to.
+- [HandlesBase](../docs/reference/engine/classes/HandlesBase.md) — An abstract class for Handle objects, such as `Class.ArcHandles` and `Class.Handles`.
+- [HapticEffect](../docs/reference/engine/classes/HapticEffect.md) — An object that provides waveform-based haptic feedback (vibrations and rumbles) on supported controllers and mobile devices.
+- [HapticService](../docs/reference/engine/classes/HapticService.md) — Provides haptic feedback to controllers and devices.
+- [Hat](../docs/reference/engine/classes/Hat.md) — A deprecated accessory container superseded by `Class.Accessory`.
+- [HeapProfilerService](../docs/reference/engine/classes/HeapProfilerService.md) — Generates and retrieves Luau heap memory profiles from the client and server Luau virtual machines for memory debugging.
+- [HeightmapImporterService](../docs/reference/engine/classes/HeightmapImporterService.md) — A Studio-only service that backs the Terrain Editor's heightmap import tool, converting heightmap and colormap images into voxel `Class.Terrain`.
+- [HiddenSurfaceRemovalAsset](../docs/reference/engine/classes/HiddenSurfaceRemovalAsset.md) — Stores the precomputed hidden surface removal (HSR) data for a layered-clothing wrap, marking the mesh faces that are hidden by higher clothing layers so the engine can cull them.
+- [Highlight](../docs/reference/engine/classes/Highlight.md) — A visual effect which you can use to call attention to a specific object within an experience.
+- [HingeConstraint](../docs/reference/engine/classes/HingeConstraint.md) — Constrains its attachments to rotate about a single axis.
+- [Hint](../docs/reference/engine/classes/Hint.md) — A Hint is an object that creates a small black bar at the very top of the screen with text.
+- [Hole](../docs/reference/engine/classes/Hole.md)
+- [Hopper](../docs/reference/engine/classes/Hopper.md) — Hopper is the original name of the StarterPack service.
+- [HopperBin](../docs/reference/engine/classes/HopperBin.md)
+- [HSRDataContentProvider](../docs/reference/engine/classes/HSRDataContentProvider.md) — An internal service that fetches, parses, and caches hidden surface removal (HSR) data for layered clothing; cannot be used by developers.
+- [HttpService](../docs/reference/engine/classes/HttpService.md) — Allows sending HTTP requests and provides various web-related and JSON methods.
+- [Humanoid](../docs/reference/engine/classes/Humanoid.md) — A special object that gives models the functionality of a character.
+- [HumanoidController](../docs/reference/engine/classes/HumanoidController.md) — A `Class.Controller` held within `Class.ControllerService` that translates player input into movement for the user's character `Class.Humanoid`.
+- [HumanoidDescription](../docs/reference/engine/classes/HumanoidDescription.md) — Describes the appearance of a Humanoid character including body parts, accessories, colors, scales, animations, and emotes.
+- [HumanoidRigDescription](../docs/reference/engine/classes/HumanoidRigDescription.md) — Stores the joint mapping, T-pose, and per-joint properties for a 22-joint bipedal character rig.
+- [IKControl](../docs/reference/engine/classes/IKControl.md) — Specifies a control to generate a procedural animation pose using Inverse Kinematics.
+- [ILegacyStudioBridge](../docs/reference/engine/classes/ILegacyStudioBridge.md) — Internal Studio-only base interface for a Studio bridge service.
+- [ImageButton](../docs/reference/engine/classes/ImageButton.md) — A 2D user interface element that displays an interactive image.
+- [ImageHandleAdornment](../docs/reference/engine/classes/ImageHandleAdornment.md) — An image handle that can be adorned to a `Class.BasePart`.
+- [ImageLabel](../docs/reference/engine/classes/ImageLabel.md) — A 2D user interface element that displays a single non-interactive image.
+- [IncrementalPatchBuilder](../docs/reference/engine/classes/IncrementalPatchBuilder.md) — Builds signed incremental patches for hot-reloading a running client from script changes detected by a separate file watcher.
+- [InputAction](../docs/reference/engine/classes/InputAction.md) — Defines a gameplay action mechanic.
+- [InputActionLabel](../docs/reference/engine/classes/InputActionLabel.md) — A `Class.GuiObject` that automatically displays the keybinding for an action as text or an image.
+- [InputBinding](../docs/reference/engine/classes/InputBinding.md) — Defines which hardware binding should trigger the parent `Class.InputAction`.
+- [InputContext](../docs/reference/engine/classes/InputContext.md) — Collection of actions which holds related actions and defines how they interact with other contexts/actions.
+- [InputObject](../docs/reference/engine/classes/InputObject.md) — An object created when an input begins that describes a particular user input.
+- [InsertService](../docs/reference/engine/classes/InsertService.md) — Used to insert assets from the Roblox website.
+- [Instance](../docs/reference/engine/classes/Instance.md) — `Instance` is the base class for all classes in the Roblox class hierarchy which can be part of the `Class.DataModel` tree.
+- [InstanceAdornment](../docs/reference/engine/classes/InstanceAdornment.md) — A base class for all objects that adorn `Class.Instance` classes.
+- [InstanceFileSyncService](../docs/reference/engine/classes/InstanceFileSyncService.md) — A service for interacting with file sync from a plugin.
+- [IntConstrainedValue](../docs/reference/engine/classes/IntConstrainedValue.md) — An IntConstrainedValue is used to store a value which can never be less than MinValue and can never be more than MaxValue.
+- [IntegrityService](../docs/reference/engine/classes/IntegrityService.md) — A service that lets you decide how your experience responds to the device trust level of each player.
+- [IntersectOperation](../docs/reference/engine/classes/IntersectOperation.md) — Result of parts that have been intersected into a single solid model.
+- [IntValue](../docs/reference/engine/classes/IntValue.md) — A container object for a single integer.
+- [InventoryPages](../docs/reference/engine/classes/InventoryPages.md) — A special version of `Class.Pages` that contains information about a specific category of a user's inventory.
+- [JointInstance](../docs/reference/engine/classes/JointInstance.md) — The base class for joints.
+- [JointsService](../docs/reference/engine/classes/JointsService.md) — A service that stores joints created by surface connections.
+- [KeyboardService](../docs/reference/engine/classes/KeyboardService.md) — Service that maintains keyboard state, `Class.TextBox` focus, and clipboard access; scripts read keyboard input through `Class.UserInputService` instead.
+- [Keyframe](../docs/reference/engine/classes/Keyframe.md) — A Keyframe holds the `Class.Pose|Poses` applied to joints in a `Class.Model` at a given point of time in an animation.
+- [KeyframeMarker](../docs/reference/engine/classes/KeyframeMarker.md) — An instance meant to represent an event that will eventually be fired when a `Class.Keyframe` is hit.
+- [KeyframeSequence](../docs/reference/engine/classes/KeyframeSequence.md) — This object stores all of the `Class.Keyframe|Keyframes` and other data for the animation.
+- [KeyframeSequenceProvider](../docs/reference/engine/classes/KeyframeSequenceProvider.md) — Provides functions to load and preview `Class.KeyframeSequence`.
+- [LayerCollector](../docs/reference/engine/classes/LayerCollector.md) — The base class of 2D UI containers which render `Class.GuiObject|GuiObjects` in layers.
+- [Light](../docs/reference/engine/classes/Light.md) — Light is a root class for dynamic lighting related objects.
+- [Lighting](../docs/reference/engine/classes/Lighting.md) — The `Lighting` service controls global lighting in an experience.
+- [LinearVelocity](../docs/reference/engine/classes/LinearVelocity.md) — Applies force on an assembly to maintain a constant linear velocity.
+- [LineForce](../docs/reference/engine/classes/LineForce.md) — Applies a force along the theoretical line connecting its two `Class.Attachment|Attachments`.
+- [LineHandleAdornment](../docs/reference/engine/classes/LineHandleAdornment.md) — A line-shaped handle that can be adorned to a `Class.BasePart`.
+- [LocalizationService](../docs/reference/engine/classes/LocalizationService.md) — Handles automated translation.
+- [LocalizationTable](../docs/reference/engine/classes/LocalizationTable.md) — A LocalizationTable is a database of translations.
+- [LocalScript](../docs/reference/engine/classes/LocalScript.md) — An object that contains and runs Luau code on the client (player's device) instead of the server.
+- [Logger](../docs/reference/engine/classes/Logger.md) — A named logger that emits structured log entries scoped to a hierarchical path.
+- [LoginService](../docs/reference/engine/classes/LoginService.md) — An internal service whose functionality is not available to developers.
+- [LogService](../docs/reference/engine/classes/LogService.md) — A service that allows you to read outputted text.
+- [LuaSettings](../docs/reference/engine/classes/LuaSettings.md) — Settings related to how the engine handles Luau, its dialect of Lua.
+- [LuaSourceContainer](../docs/reference/engine/classes/LuaSourceContainer.md) — The base class for all objects which contain Luau code.
+- [LuaWebService](../docs/reference/engine/classes/LuaWebService.md) — An internal service, which is responsible for retrieving HTTP data from websites.
+- [MakeupDescription](../docs/reference/engine/classes/MakeupDescription.md) — Describes the appearance of a makeup item for the `Class.HumanoidDescription`.
+- [ManualGlue](../docs/reference/engine/classes/ManualGlue.md) — ManualGlue is a joint created in a similar manner to the `Class.ManualWeld` class.
+- [ManualSurfaceJointInstance](../docs/reference/engine/classes/ManualSurfaceJointInstance.md) — ManualSurfaceJointInstance is the base class for `Class.ManualGlue` and `Class.ManualWeld`.
+- [ManualWeld](../docs/reference/engine/classes/ManualWeld.md) — Holds two parts together and functions identically to `Class.Weld`.
+- [MarkerCurve](../docs/reference/engine/classes/MarkerCurve.md) — Represents a list of strings markers in chronological order.
+- [MarketplaceService](../docs/reference/engine/classes/MarketplaceService.md) — The service responsible for in-experience transactions.
+- [MatchmakingService](../docs/reference/engine/classes/MatchmakingService.md) — The service responsible for managing custom matchmaking data.
+- [MaterialService](../docs/reference/engine/classes/MaterialService.md) — The game service responsible for managing materials.
+- [MaterialVariant](../docs/reference/engine/classes/MaterialVariant.md) — Represent a variant of a Material.
+- [MemoryStoreHashMap](../docs/reference/engine/classes/MemoryStoreHashMap.md) — Provides access to a hash map within `Class.MemoryStoreService`.
+- [MemoryStoreHashMapPages](../docs/reference/engine/classes/MemoryStoreHashMapPages.md) — A special type of `Class.Pages` object whose pages contain key-value pairs from a `Class.MemoryStoreHashMap`.
+- [MemoryStoreQueue](../docs/reference/engine/classes/MemoryStoreQueue.md) — Provides access to a queue within MemoryStore.
+- [MemoryStoreService](../docs/reference/engine/classes/MemoryStoreService.md) — Exposes methods to access specific primitives within MemoryStore.
+- [MemoryStoreSortedMap](../docs/reference/engine/classes/MemoryStoreSortedMap.md) — Provides access to a sorted map within `Class.MemoryStoreService`.
+- [MemStorageConnection](../docs/reference/engine/classes/MemStorageConnection.md) — Represents a live binding created by `Bind()` on `Class.MemStorageService` that runs a callback whenever a memory-storage key changes.
+- [MeshContentProvider](../docs/reference/engine/classes/MeshContentProvider.md) — An internal Roblox service that is responsible for fetching, parsing and caching meshes.
+- [MeshPart](../docs/reference/engine/classes/MeshPart.md) — A form of `Class.BasePart` that includes a physically simulated custom mesh.
+- [Message](../docs/reference/engine/classes/Message.md) — Fills the entire screen with a semi-transparent grey background, with centered text in the middle of the screen.
+- [MessagingService](../docs/reference/engine/classes/MessagingService.md) — Allows servers of the same experience to communicate with each other.
+- [MLService](../docs/reference/engine/classes/MLService.md) — A service that runs in-engine machine learning inference by loading model bundles and creating inference sessions.
+- [MLSession](../docs/reference/engine/classes/MLSession.md) — A machine-learning inference session that wraps a single loaded model and runs it through `Class.MLSession:ForwardAsync()`.
+- [Model](../docs/reference/engine/classes/Model.md) — Models are container objects, meaning they group objects together.
+- [ModerationService](../docs/reference/engine/classes/ModerationService.md) — Server-side service for submitting player captures to content moderation review and receiving the results asynchronously.
+- [ModuleScript](../docs/reference/engine/classes/ModuleScript.md) — A script type that runs once when `Global.LuaGlobals.require()` is called with it.
+- [Motor](../docs/reference/engine/classes/Motor.md) — Makes a movable `Class.JointInstance` between two parts.
+- [Motor6D](../docs/reference/engine/classes/Motor6D.md) — Creates an animatable joint between two `Class.BasePart|BaseParts`.
+- [MotorFeature](../docs/reference/engine/classes/MotorFeature.md)
+- [Mouse](../docs/reference/engine/classes/Mouse.md) — Legacy object that contains members useful for pointer input.
+- [MouseService](../docs/reference/engine/classes/MouseService.md) — Engine service that manages mouse cursor rendering, mouse lock behavior, the cursor-icon stack, delta sensitivity, and mouse position, delta, and button tracking.
+- [NegateOperation](../docs/reference/engine/classes/NegateOperation.md) — Result of a part that has been negated for use in solid modeling.
+- [NetworkClient](../docs/reference/engine/classes/NetworkClient.md) — A service that manages a network connection's properties server.
+- [NetworkMarker](../docs/reference/engine/classes/NetworkMarker.md) — The NetworkMarker is used to tell the client when the server has finished loading the world for the client.
+- [NetworkPeer](../docs/reference/engine/classes/NetworkPeer.md) — The `NetworkPeer` object is the most basic class of the network objects.
+- [NetworkReplicator](../docs/reference/engine/classes/NetworkReplicator.md) — An object which handles the replication of other objects either from the server to the client, or from the client to the server.
+- [NetworkServer](../docs/reference/engine/classes/NetworkServer.md) — A server-side service that manages all `Class.NetworkReplicator` instances and handles incoming client connections.
+- [NetworkSettings](../docs/reference/engine/classes/NetworkSettings.md) — Settings related to networked engine behaviors.
+- [NoCollisionConstraint](../docs/reference/engine/classes/NoCollisionConstraint.md) — An instance used to prevent collisions between two specific parts.
+- [NumberPose](../docs/reference/engine/classes/NumberPose.md) — Holds the value applied to a specific FACS control.
+- [NumberValue](../docs/reference/engine/classes/NumberValue.md) — A container object for a single double-precision floating point number.
+- [Object](../docs/reference/engine/classes/Object.md) — `Object` is the base class for all classes in the Roblox class hierarchy.
+- [ObjectValue](../docs/reference/engine/classes/ObjectValue.md) — A container object for a reference to another instance.
+- [OpenCloudApiV1](../docs/reference/engine/classes/OpenCloudApiV1.md) — Deprecated Open Cloud API surface for in-experience cloud operations such as user notifications.
+- [OpenCloudService](../docs/reference/engine/classes/OpenCloudService.md) — Deprecated. Do not use for new work; prefer `Class.HttpService` for in-experience HTTP requests.
+- [OrderedDataStore](../docs/reference/engine/classes/OrderedDataStore.md) — A GlobalDataStore that also allows for ordered data store entries.
+- [OutfitPages](../docs/reference/engine/classes/OutfitPages.md) — The `OutfitPages` class is used in the case of iterating over a user's outfits.
+- [PackageLink](../docs/reference/engine/classes/PackageLink.md) — Links a `Class.DataModel` instance to a corresponding asset in the cloud.
+- [PackageService](../docs/reference/engine/classes/PackageService.md) — Manages Roblox Studio packages, tracking their metadata and versions and handling updates to package contents.
+- [Pages](../docs/reference/engine/classes/Pages.md) — An abstract class for pages objects.
+- [Pants](../docs/reference/engine/classes/Pants.md) — Displays a Pants texture from the Roblox website to display on a `Class.Humanoid` rig.
+- [Part](../docs/reference/engine/classes/Part.md) — A common type of `Class.BasePart` that comes in different primitive shapes.
+- [PartAdornment](../docs/reference/engine/classes/PartAdornment.md) — An abstract class for GUI elements that are adorned to (displayed as attached to) objects deriving from `Class.BasePart`.
+- [ParticleEmitter](../docs/reference/engine/classes/ParticleEmitter.md) — A special object that emits customizable 2D particles into the world.
+- [ParticleEmitter2D](../docs/reference/engine/classes/ParticleEmitter2D.md) — A special object that emits customizable 2D particles from a `Class.GuiObject`.
+- [PartOperation](../docs/reference/engine/classes/PartOperation.md) — An abstract class that all parts based on solid modeling inherit from.
+- [PartOperationAsset](../docs/reference/engine/classes/PartOperationAsset.md) — An internal service which cannot be used by developers.
+- [Path](../docs/reference/engine/classes/Path.md) — Stores the result of paths created by `Class.PathfindingService:CreatePath()`.
+- [Path2D](../docs/reference/engine/classes/Path2D.md) — Represents a 2D cubic spline path that renders a stroked curve under any `Class.GuiObject`.
+- [PathfindingLink](../docs/reference/engine/classes/PathfindingLink.md) — Connects two locations which otherwise by default are unconnected.
+- [PathfindingModifier](../docs/reference/engine/classes/PathfindingModifier.md) — Modifiers used to represent space that has a higher or lower cost to be traversed when creating paths using `Class.PathfindingService`.
+- [PathfindingService](../docs/reference/engine/classes/PathfindingService.md) — Used to find logical paths between two points.
+- [PhysicsService](../docs/reference/engine/classes/PhysicsService.md) — Service that provides methods for creating and managing collision groups, which control whether sets of `Class.BasePart|BaseParts` collide with each other.
+- [PhysicsSettings](../docs/reference/engine/classes/PhysicsSettings.md) — Lets you view debugging features in Roblox's physics engine, found under the Physics tab in Studio's settings menu.
+- [PitchShiftSoundEffect](../docs/reference/engine/classes/PitchShiftSoundEffect.md) — Adjusts the pitch of a sound without changing its playback speed.
+- [PlaceSettings](../docs/reference/engine/classes/PlaceSettings.md) — A service that reads and sets temporary rollout settings that stage engine behavior changes in a place.
+- [Plane](../docs/reference/engine/classes/Plane.md) — Constrains Attachment0 and Attachment1 such that both points lie in a plane with origin at Attachment0's position and unit normal vector equal to Attachment0's primary axis.
+- [PlaneConstraint](../docs/reference/engine/classes/PlaneConstraint.md) — Moves its attachments into a position/orientation along a plane whose normal vector is the primary axis of `Class.Constraint.Attachment0|Attachment0`.
+- [Platform](../docs/reference/engine/classes/Platform.md) — Historically a form of `Class.Seat` that wouldn't place the player in a sitting pose.
+- [Player](../docs/reference/engine/classes/Player.md) — An object that represents a presently connected client to the experience.
+- [PlayerGui](../docs/reference/engine/classes/PlayerGui.md) — A container that holds a player's UI.
+- [PlayerListConfiguration](../docs/reference/engine/classes/PlayerListConfiguration.md) — Controls the built-in player list, the `Class.CoreGui` element that displays the players currently in the experience.
+- [PlayerMouse](../docs/reference/engine/classes/PlayerMouse.md) — The PlayerMouse behaves identically to the `Class.Mouse` object that is obtained using `Class.Tool.Equipped`.
+- [Players](../docs/reference/engine/classes/Players.md) — A service that contains presently connected `Class.Player` objects.
+- [PlayerScripts](../docs/reference/engine/classes/PlayerScripts.md) — A container for client-side scripts to be run inside `Class.Player` objects within the `Class.Players` service.
+- [PlayerViewService](../docs/reference/engine/classes/PlayerViewService.md) — Provides a way to get additional information about a player's view.
+- [Plugin](../docs/reference/engine/classes/Plugin.md) — The main object responsible for creating custom Studio widgets, toolbars, buttons, and other plugin UI elements.
+- [PluginAction](../docs/reference/engine/classes/PluginAction.md) — Represents a generic performable action in Roblox Studio that can optionally be bound to a keyboard shortcut.
+- [PluginCapabilities](../docs/reference/engine/classes/PluginCapabilities.md) — Declares a plugin's capabilities (the data models it targets and the permissions it requests) through a JSON manifest.
+- [PluginConnection](../docs/reference/engine/classes/PluginConnection.md) — Encapsulates a connection between the current data model and another for plugin communication.
+- [PluginConnectionService](../docs/reference/engine/classes/PluginConnectionService.md) — This service is used by plugins to communicate with other instances of themselves running in other data models.
+- [PluginDebugService](../docs/reference/engine/classes/PluginDebugService.md) — A service that holds the debuggable `Class.Plugin` instances that are currently being debugged in Studio, parenting them into the data model.
+- [PluginDragEvent](../docs/reference/engine/classes/PluginDragEvent.md) — Provides information about an in-progress drag for the drag events that plugins can respond to.
+- [PluginGui](../docs/reference/engine/classes/PluginGui.md) — An abstract base class for GUIs that display `Class.GuiObject|GuiObjects` in Roblox Studio widgets.
+- [PluginGuiService](../docs/reference/engine/classes/PluginGuiService.md) — A service that stores `Class.PluginGui` objects to be displayed in Roblox Studio.
+- [PluginManagementService](../docs/reference/engine/classes/PluginManagementService.md) — Studio service that manages installed plugins; not intended for creator scripts or plugins.
+- [PluginManager](../docs/reference/engine/classes/PluginManager.md) — A deprecated singleton that was previously required to create plugins.
+- [PluginManagerInterface](../docs/reference/engine/classes/PluginManagerInterface.md) — The singleton object returned by the global `PluginManager()` function, exposing a small set of legacy Studio plugin utilities.
+- [PluginMenu](../docs/reference/engine/classes/PluginMenu.md) — A context menu that can be shown in Studio.
+- [PluginMouse](../docs/reference/engine/classes/PluginMouse.md) — The PluginMouse object gives `Class.Plugin|Plugins` access to the mouse.
+- [PluginService](../docs/reference/engine/classes/PluginService.md) — Service for inspecting, creating, deleting, installing, and uninstalling plugins.
+- [PluginToolbar](../docs/reference/engine/classes/PluginToolbar.md) — A toolbar created by `Class.Plugin:CreateToolbar()` that groups `Class.PluginToolbarButton|PluginToolbarButtons` in the Studio ribbon.
+- [PluginToolbarButton](../docs/reference/engine/classes/PluginToolbarButton.md) — A button on a `Class.PluginToolbar` in the Studio ribbon, created by `Class.PluginToolbar:CreateButton()`, that fires `Class.PluginToolbarButton.Click|Click` when pressed.
+- [PointLight](../docs/reference/engine/classes/PointLight.md) — A light source that emits illumination from a single point.
+- [PointsService](../docs/reference/engine/classes/PointsService.md) — This service controls the points award system used to showcase a player's achievements and participation throughout Roblox.
+- [PolicyService](../docs/reference/engine/classes/PolicyService.md) — Helps you query information regarding policy compliance for players around the world based on age range, location, and platform type.
+- [Pose](../docs/reference/engine/classes/Pose.md) — Holds the `Datatype.CFrame` applied to the `Class.Motor6D` connected to its associated `Class.BasePart`.
+- [PoseBase](../docs/reference/engine/classes/PoseBase.md) — Base class of all 'Pose Instance' objects.
+- [PostEffect](../docs/reference/engine/classes/PostEffect.md) — Abstract base class for post-processing effects.
+- [PrismaticConstraint](../docs/reference/engine/classes/PrismaticConstraint.md) — Constraint which creates a rigid joint between two `Class.Attachment|Attachments`, allowing them to slide along one axis but not rotate.
+- [ProceduralModel](../docs/reference/engine/classes/ProceduralModel.md) — Procedural models support edit-time procedural generation.
+- [ProcessInstancePhysicsService](../docs/reference/engine/classes/ProcessInstancePhysicsService.md) — An internal engine service that generates collision geometry (physics data) for `Class.MeshPart` and `Class.PartOperation` instances that need new physics.
+- [ProximityPrompt](../docs/reference/engine/classes/ProximityPrompt.md) — An object that lets you prompt players to interact with an object in the 3D world.
+- [ProximityPromptService](../docs/reference/engine/classes/ProximityPromptService.md) — Allows developers to interact with `Class.ProximityPrompt` objects in a global way.
+- [PublishService](../docs/reference/engine/classes/PublishService.md) — A service that centralizes uploading assets to Roblox, including publishing cage mesh edits and creating assets or asset versions.
+- [PVAdornment](../docs/reference/engine/classes/PVAdornment.md) — An abstract class of which the inheritors can be adorned to objects of the `Class.PVInstance` class.
+- [PVInstance](../docs/reference/engine/classes/PVInstance.md) — Abstract class for all objects that have a physical location in the world.
+- [PyramidHandleAdornment](../docs/reference/engine/classes/PyramidHandleAdornment.md) — A pyramid-shaped handle that can be adorned to a `Class.BasePart`.
+- [RayValue](../docs/reference/engine/classes/RayValue.md) — A container object for a single Ray.
+- [RecommendationPages](../docs/reference/engine/classes/RecommendationPages.md) — A special version of the `Class.Pages` class returned by `Class.RecommendationService.GenerateItemListAsync|GenerateItemListAsync`.
+- [RecommendationService](../docs/reference/engine/classes/RecommendationService.md) — A service that provides an interface for you to manage and display personalized content recommendations.
+- [ReflectionMetadata](../docs/reference/engine/classes/ReflectionMetadata.md) — A currently unused object whose functionality was split into `Class.ReflectionMetadataClasses` and `Class.ReflectionMetadataEnums`.
+- [ReflectionMetadataCallbacks](../docs/reference/engine/classes/ReflectionMetadataCallbacks.md) — Acts as a `Class.Folder` containing information about callbacks for a `Class.ReflectionMetadataClass`, and should be parented to it.
+- [ReflectionMetadataClass](../docs/reference/engine/classes/ReflectionMetadataClass.md) — Registers information about a class, and its members.
+- [ReflectionMetadataClasses](../docs/reference/engine/classes/ReflectionMetadataClasses.md) — An internal object which cannot be used by developers.
+- [ReflectionMetadataEnum](../docs/reference/engine/classes/ReflectionMetadataEnum.md) — Registers information about an `Datatype.Enum` and its EnumItems.
+- [ReflectionMetadataEnumItem](../docs/reference/engine/classes/ReflectionMetadataEnumItem.md) — Contains information about a specific EnumItem embedded within an Enum.
+- [ReflectionMetadataEnums](../docs/reference/engine/classes/ReflectionMetadataEnums.md) — Acts as a `Class.Folder` for `Class.ReflectionMetadataEnum` objects.
+- [ReflectionMetadataEvents](../docs/reference/engine/classes/ReflectionMetadataEvents.md) — Acts as a `Class.Folder` containing information about events for a `Class.ReflectionMetadataClass`, and should be parented to it.
+- [ReflectionMetadataFunctions](../docs/reference/engine/classes/ReflectionMetadataFunctions.md) — Acts as a `Class.Folder` containing information about functions for a `Class.ReflectionMetadataClass`, and should be parented to it.
+- [ReflectionMetadataItem](../docs/reference/engine/classes/ReflectionMetadataItem.md) — Acts as abstract properties for generic information about Classes, Members, Enums, and EnumItems.
+- [ReflectionMetadataMember](../docs/reference/engine/classes/ReflectionMetadataMember.md) — An internal object which cannot be used by developers.
+- [ReflectionMetadataProperties](../docs/reference/engine/classes/ReflectionMetadataProperties.md) — Acts as a `Class.Folder` containing information about properties for a `Class.ReflectionMetadataClass`, and should be parented to it.
+- [ReflectionMetadataYieldFunctions](../docs/reference/engine/classes/ReflectionMetadataYieldFunctions.md) — Acts as a `Class.Folder` containing information about yielding functions for a `Class.ReflectionMetadataClass`, and should be parented to it.
+- [ReflectionService](../docs/reference/engine/classes/ReflectionService.md) — A service that allows scripts to query the engine's API at runtime for information about classes, properties, methods, and events.
+- [RemoteCommandService](../docs/reference/engine/classes/RemoteCommandService.md) — Team Create service that executes Luau commands sent from a Studio client on the collaborative editing server and relays their output back to that client.
+- [RemoteDebuggerServer](../docs/reference/engine/classes/RemoteDebuggerServer.md) — Studio service that runs the server side of Luau remote debugging over DAP; not created during normal script execution.
+- [RemoteEvent](../docs/reference/engine/classes/RemoteEvent.md) — An object which facilitates asynchronous, one-way communication across the client-server boundary.
+- [RemoteFunction](../docs/reference/engine/classes/RemoteFunction.md) — An object which facilitates synchronous, two-way communication across the client-server boundary.
+- [RenderSettings](../docs/reference/engine/classes/RenderSettings.md) — A singleton settings class that exposes rendering configuration for graphics quality, framerate management, and debug visualization in Roblox Studio.
+- [ReplicatedFirst](../docs/reference/engine/classes/ReplicatedFirst.md) — A container whose contents are replicated to all clients (but not back to the server) first before anything else.
+- [ReplicatedStorage](../docs/reference/engine/classes/ReplicatedStorage.md) — A container service for objects that are replicated to all clients.
+- [ReverbSoundEffect](../docs/reference/engine/classes/ReverbSoundEffect.md) — Reverberates audio, simulating the effect of bouncing off walls in a room.
+- [RigidConstraint](../docs/reference/engine/classes/RigidConstraint.md) — Creates a rigid connection between two `Class.Attachment|Attachments` or `Class.Bone|Bones`.
+- [RocketPropulsion](../docs/reference/engine/classes/RocketPropulsion.md) — Applies a force so that an assembly follows and faces a target part.
+- [RodConstraint](../docs/reference/engine/classes/RodConstraint.md) — Keeps two attachments separated by its defined `Class.RodConstraint.Length|Length`.
+- [RopeConstraint](../docs/reference/engine/classes/RopeConstraint.md) — Simulates rope dynamics, preventing two attachments from separating further than a defined length.
+- [Rotate](../docs/reference/engine/classes/Rotate.md)
+- [RotateP](../docs/reference/engine/classes/RotateP.md)
+- [RotateV](../docs/reference/engine/classes/RotateV.md) — Joins two parts and allows rotation driven by angular velocity from the Motor surface type.
+- [RotationCurve](../docs/reference/engine/classes/RotationCurve.md) — Represents a sequence of rotations and the interpolation curve between them.
+- [RunningAverageItemDouble](../docs/reference/engine/classes/RunningAverageItemDouble.md) — Measures the runtime average of a **double** value.
+- [RunningAverageItemInt](../docs/reference/engine/classes/RunningAverageItemInt.md) — Measures the runtime average of an **integer** value.
+- [RunningAverageTimeIntervalItem](../docs/reference/engine/classes/RunningAverageTimeIntervalItem.md) — Measures the runtime average of a time interval value.
+- [RunService](../docs/reference/engine/classes/RunService.md) — Service responsible for all runtime activity and progression of time.
+- [SceneAnalysisService](../docs/reference/engine/classes/SceneAnalysisService.md)
+- [ScreenGui](../docs/reference/engine/classes/ScreenGui.md) — Primary container of on-screen 2D user interface elements.
+- [ScreenshotCapture](../docs/reference/engine/classes/ScreenshotCapture.md) — A child class of `Class.Capture` for screenshots.
+- [ScreenshotHud](../docs/reference/engine/classes/ScreenshotHud.md) — A 2D user interface that allows users to capture and save screenshots to their local device.
+- [Script](../docs/reference/engine/classes/Script.md) — An object that contains and runs Luau code on the server.
+- [ScriptContext](../docs/reference/engine/classes/ScriptContext.md) — A service that manages the execution of all `Class.BaseScript` objects.
+- [ScriptDebuggerService](../docs/reference/engine/classes/ScriptDebuggerService.md) — Provides programmatic breakpoint management, execution control, and runtime inspection of Luau scripts during a playtest.
+- [ScriptDocument](../docs/reference/engine/classes/ScriptDocument.md) — Represents the ephemeral state of an open document in the Studio Script Editor, providing APIs for reading and editing code.
+- [ScriptEditorService](../docs/reference/engine/classes/ScriptEditorService.md) — This service is used for interacting with `Class.ScriptDocument` instances.
+- [ScriptProfilerService](../docs/reference/engine/classes/ScriptProfilerService.md) — A service that captures sampling-based profiles of Luau script execution on the server or on a client.
+- [ScriptService](../docs/reference/engine/classes/ScriptService.md) — An unimplemented service that has zero functionality, in a similar manner to the `LocalWorkspace` service.
+- [ScrollingFrame](../docs/reference/engine/classes/ScrollingFrame.md) — `ScrollingFrame` is a special `Class.Frame` type with built-in scrolling interactivity and different ways to customize how the scrolling works.
+- [Seat](../docs/reference/engine/classes/Seat.md) — A type of `Class.BasePart` that characters can 'sit' in.
+- [Selection](../docs/reference/engine/classes/Selection.md) — The Selection service controls the `Class.Instance|Instances` that are selected in Roblox Studio.
+- [SelectionBox](../docs/reference/engine/classes/SelectionBox.md) — Renders a 3D box around its `Class.PVAdornment.Adornee|Adornee`.
+- [SelectionHighlightManager](../docs/reference/engine/classes/SelectionHighlightManager.md) — Studio service that draws selection outline highlights for the local user's selection and for Team Create collaborators' selections.
+- [SelectionLasso](../docs/reference/engine/classes/SelectionLasso.md) — Abstract class for `Class.SelectionPartLasso` and `Class.SelectionPartLasso`.
+- [SelectionPartLasso](../docs/reference/engine/classes/SelectionPartLasso.md) — An instance used to display a "lasso" between a `Class.Humanoid` Torso and a `Class.BasePart`.
+- [SelectionPointLasso](../docs/reference/engine/classes/SelectionPointLasso.md)
+- [SelectionSphere](../docs/reference/engine/classes/SelectionSphere.md) — Renders a 3D sphere around its `Class.PVAdornment.Adornee|Adornee`.
+- [SelfViewConfiguration](../docs/reference/engine/classes/SelfViewConfiguration.md) — Controls the built-in self view, the `Class.CoreGui` element that shows a player a preview of their own character within an experience.
+- [SensorBase](../docs/reference/engine/classes/SensorBase.md) — An abstract class for various sensor instance types.
+- [SerializationService](../docs/reference/engine/classes/SerializationService.md) — Serializes and deserializes `Class.Instance|instances` to and from the `.rbxm` format.
+- [ServerReplicator](../docs/reference/engine/classes/ServerReplicator.md) — The server-side `Class.NetworkReplicator` that manages replication of data model changes between the server to a single connected client.
+- [ServerScriptService](../docs/reference/engine/classes/ServerScriptService.md) — A container service for server-only `Class.Script` objects.
+- [ServerStorage](../docs/reference/engine/classes/ServerStorage.md) — A container whose contents are only accessible on the server.
+- [ServiceProvider](../docs/reference/engine/classes/ServiceProvider.md) — A ServiceProvider is an abstract class, which stores, and provides certain singleton classes, depending on what inherited class you are using its members with.
+- [SharedTableRegistry](../docs/reference/engine/classes/SharedTableRegistry.md) — Provides a global registry of named `Datatype.SharedTable` objects.
+- [Shirt](../docs/reference/engine/classes/Shirt.md) — Displays a shirt texture on a `Class.Humanoid` rig.
+- [ShirtGraphic](../docs/reference/engine/classes/ShirtGraphic.md) — Applies a texture to the front surface of a character's torso, used to display t-shirts.
+- [SkateboardController](../docs/reference/engine/classes/SkateboardController.md) — Translates player input into throttle and steer axis values for a `Class.SkateboardPlatform`.
+- [SkateboardPlatform](../docs/reference/engine/classes/SkateboardPlatform.md) — A SkateboardPlatform can be used to create a skateboard.
+- [Skin](../docs/reference/engine/classes/Skin.md) — Historically changed the colors of body parts to match the `Class.Skin.SkinColor` property.
+- [Sky](../docs/reference/engine/classes/Sky.md) — Changes the default appearance of the experience's sky.
+- [SlidingBallConstraint](../docs/reference/engine/classes/SlidingBallConstraint.md) — The base class for constraints that allow their attachments to slide along an axis.
+- [SlimContentProvider](../docs/reference/engine/classes/SlimContentProvider.md) — A service that fetches and caches SLIM (Scalable Lightweight Interactive Models) asset content representations for model rendering.
+- [Smoke](../docs/reference/engine/classes/Smoke.md) — A particle emitter with the visual aesthetic of smoke.
+- [Snap](../docs/reference/engine/classes/Snap.md) — Holds two parts together and functions identically to `Class.Weld`.
+- [SocialService](../docs/reference/engine/classes/SocialService.md) — Facilitates social functions that impact relationships made on the Roblox platform.
+- [SolidModelContentProvider](../docs/reference/engine/classes/SolidModelContentProvider.md) — An internal service which serves no functionality to developers.
+- [Sound](../docs/reference/engine/classes/Sound.md) — An object that emits sound.
+- [SoundEffect](../docs/reference/engine/classes/SoundEffect.md) — SoundEffect is the base class that all other sound effects derive from.
+- [SoundGroup](../docs/reference/engine/classes/SoundGroup.md) — A `Class.SoundGroup` is used to manage the volume and sound effects on multiple `Class.Sound|Sounds` at once.
+- [SoundService](../docs/reference/engine/classes/SoundService.md) — A service that determines various aspects of how the audio engine works.
+- [Sparkles](../docs/reference/engine/classes/Sparkles.md) — A particle emitter with the visual aesthetic of sparkles.
+- [SpawnerService](../docs/reference/engine/classes/SpawnerService.md) — An internal service that is responsible for the behavior of `Class.SpawnLocation|SpawnLocations`.
+- [SpawnLocation](../docs/reference/engine/classes/SpawnLocation.md) — `Class.SpawnLocation|SpawnLocations`, or "spawns" determine where a `Class.Player` respawns when they die.
+- [SpecialMesh](../docs/reference/engine/classes/SpecialMesh.md) — The `Class.SpecialMesh` object applies a mesh to a `Class.BasePart` depending on the `Class.SpecialMesh.MeshType|MeshType` property.
+- [SphereHandleAdornment](../docs/reference/engine/classes/SphereHandleAdornment.md) — A sphere-shaped handle that can be adorned to a `Class.BasePart`.
+- [SpotLight](../docs/reference/engine/classes/SpotLight.md) — A light source that emits light directionally in the shape of a cone with a spherical base.
+- [SpringConstraint](../docs/reference/engine/classes/SpringConstraint.md) — Simulates spring and damper behavior between two attachments.
+- [StandalonePluginScripts](../docs/reference/engine/classes/StandalonePluginScripts.md) — A container for `Class.Script|Scripts` that run only in the standalone plugin `Class.DataModel` at Roblox Studio startup.
+- [StandardPages](../docs/reference/engine/classes/StandardPages.md) — A generic Pages object that can contain variable data depending on the method that returned it.
+- [StarterCharacterScripts](../docs/reference/engine/classes/StarterCharacterScripts.md) — Stores instances to be parented to a player's character when it spawns.
+- [StarterGear](../docs/reference/engine/classes/StarterGear.md) — If the game allows gear, `StarterGear` is a container automatically inserted into each `Class.Player` object when the player joins the game.
+- [StarterGui](../docs/reference/engine/classes/StarterGui.md) — A container for `Class.LayerCollector` objects to be copied into the `Class.PlayerGui` of `Class.Player|Players`.
+- [StarterPack](../docs/reference/engine/classes/StarterPack.md) — A container whose contents are copied into each player's `Class.Backpack` when their player character spawns.
+- [StarterPlayer](../docs/reference/engine/classes/StarterPlayer.md) — A service which allows the defaults of properties in the `Class.Player` object to be set.
+- [StarterPlayerScripts](../docs/reference/engine/classes/StarterPlayerScripts.md) — A container for objects to be copied to a Player's PlayerScripts when they join a game.
+- [Stats](../docs/reference/engine/classes/Stats.md) — Performance metrics for a game.
+- [StatsItem](../docs/reference/engine/classes/StatsItem.md) — A single performance metric.
+- [Status](../docs/reference/engine/classes/Status.md) — An unfinished object which offers no functionality to developers.
+- [StopWatchReporter](../docs/reference/engine/classes/StopWatchReporter.md) — A service that times named tasks and reports their durations, classified by device platform and country code.
+- [StringValue](../docs/reference/engine/classes/StringValue.md) — A container object for a single string.
+- [Studio](../docs/reference/engine/classes/Studio.md) — Represents Roblox Studio's script editor settings.
+- [StudioCaptureService](../docs/reference/engine/classes/StudioCaptureService.md) — A Studio-only service that lets plugins capture screenshots of the active place's 3D viewport.
+- [StudioDeviceSimulatorService](../docs/reference/engine/classes/StudioDeviceSimulatorService.md) — Service allowing you to control Studio's Device Simulator.
+- [StudioScreenshotCapture](../docs/reference/engine/classes/StudioScreenshotCapture.md) — Represents a single screenshot captured from Studio, exposing the resulting image buffer and the parameters the capture was taken with.
+- [StudioService](../docs/reference/engine/classes/StudioService.md) — Provides access to configuration of Roblox Studio and allows importing files from the user's file system.
+- [StudioTestService](../docs/reference/engine/classes/StudioTestService.md) — Service allowing plugins to automate and customize Test and Run mode testing.
+- [StudioTheme](../docs/reference/engine/classes/StudioTheme.md) — A collection of colors that make up a Roblox Studio theme, letting a plugin query the color of a Studio UI element for the theme the user currently has active.
+- [StyleBase](../docs/reference/engine/classes/StyleBase.md) — The base class for `Class.StyleSheet` and `Class.StyleRule`.
+- [StyleDerive](../docs/reference/engine/classes/StyleDerive.md) — When parented to a `Class.StyleSheet`, references another `Class.StyleSheet` from which the parent inherits `Class.StyleRule|StyleRules` and token definitions.
+- [StyleLink](../docs/reference/engine/classes/StyleLink.md) — Links a `Class.StyleSheet` to the instance tree whose root is the parent of the `StyleLink`.
+- [StyleQuery](../docs/reference/engine/classes/StyleQuery.md) — Instance used to set conditions such as `"MaxSize"` and `"PreferredInput"` for a `Class.StyleRule`.
+- [StyleRule](../docs/reference/engine/classes/StyleRule.md) — Defines style properties which override properties on the instances affected by the `Class.StyleRule.Selector|Selector` property.
+- [StyleSheet](../docs/reference/engine/classes/StyleSheet.md) — Aggregates `Class.StyleRule|StyleRules` and can be linked to `Class.DataModel` trees to apply style properties to instances.
+- [SunRaysEffect](../docs/reference/engine/classes/SunRaysEffect.md) — Renders dynamic rays from the sun.
+- [SurfaceAppearance](../docs/reference/engine/classes/SurfaceAppearance.md) — An object that allows developers to override the appearance of a MeshPart with advanced graphics options.
+- [SurfaceGui](../docs/reference/engine/classes/SurfaceGui.md) — Container for GuiObjects that are rendered on the surface of a part.
+- [SurfaceGuiBase](../docs/reference/engine/classes/SurfaceGuiBase.md) — Base class for containers that render `Class.GuiObject|GuiObjects` onto a face of a `Class.BasePart` in the 3D world.
+- [SurfaceLight](../docs/reference/engine/classes/SurfaceLight.md) — A light source that emits illumination of a specified color and brightness from a face for a specified range.
+- [SurfaceSelection](../docs/reference/engine/classes/SurfaceSelection.md) — Highlights a face of a surface in a configurable color.
+- [SwimController](../docs/reference/engine/classes/SwimController.md) — The `Class.ControllerBase` that moves a `Class.ControllerManager` character while it is swimming.
+- [TaskScheduler](../docs/reference/engine/classes/TaskScheduler.md) — Collection of settings for the _Task Scheduler_ feature.
+- [Team](../docs/reference/engine/classes/Team.md) — The `Class.Team` class represents a faction in a Roblox place.
+- [Teams](../docs/reference/engine/classes/Teams.md) — The Teams service holds a game's `Class.Team` objects.
+- [TeleportAsyncResult](../docs/reference/engine/classes/TeleportAsyncResult.md) — The return structure of the `TeleportAsync` function call.
+- [TeleportOptions](../docs/reference/engine/classes/TeleportOptions.md) — Optional input arguments to the `Class.TeleportService:TeleportAsync()` function.
+- [TeleportService](../docs/reference/engine/classes/TeleportService.md) — Enables transporting `Class.Player|Players` between places and servers.
+- [Terrain](../docs/reference/engine/classes/Terrain.md) — `Terrain` lets you to create dynamically morphable environments.
+- [TerrainDetail](../docs/reference/engine/classes/TerrainDetail.md) — Determines appearance of a certain terrain face direction.
+- [TerrainRegion](../docs/reference/engine/classes/TerrainRegion.md) — An object that stores a chunk of terrain voxel data, produced by `Class.Terrain:CopyRegion()` and consumed by `Class.Terrain:PasteRegion()`.
+- [TestCase](../docs/reference/engine/classes/TestCase.md) — A registered test, used inside its callback to check values.
+- [TestExecutionContext](../docs/reference/engine/classes/TestExecutionContext.md) — Passed to a running test's callback to control how the test runs.
+- [TestFailure](../docs/reference/engine/classes/TestFailure.md) — Details of one failed check in a test.
+- [TestResult](../docs/reference/engine/classes/TestResult.md) — The outcome of one test in a test run.
+- [TestRunResult](../docs/reference/engine/classes/TestRunResult.md) — The outcome of a test run started by `Class.TestService:RunTestsAsync()`.
+- [TestService](../docs/reference/engine/classes/TestService.md) — Registers and runs automated tests written in Luau while playtesting your experience.
+- [TestSuite](../docs/reference/engine/classes/TestSuite.md) — A named group of tests that share tags and a timeout.
+- [TextBox](../docs/reference/engine/classes/TextBox.md) — A 2D user interface element that displays player-editable text.
+- [TextBoxService](../docs/reference/engine/classes/TextBoxService.md) — A service that manages a user's `Class.TextBox` state during gameplay.
+- [TextButton](../docs/reference/engine/classes/TextButton.md) — A 2D user interface element that displays interactive text.
+- [TextChannel](../docs/reference/engine/classes/TextChannel.md) — Represents a text chat channel.
+- [TextChannelWindow](../docs/reference/engine/classes/TextChannelWindow.md) — A GuiObject that displays chat messages from an associated TextChannel.
+- [TextChatCommand](../docs/reference/engine/classes/TextChatCommand.md) — Represents a text chat command.
+- [TextChatConfigurations](../docs/reference/engine/classes/TextChatConfigurations.md) — The parental class of all text chat configurations.
+- [TextChatMessage](../docs/reference/engine/classes/TextChatMessage.md) — A data object representing a text chat message.
+- [TextChatMessageProperties](../docs/reference/engine/classes/TextChatMessageProperties.md) — Overrides `Class.TextChatMessage` properties when returned by callbacks defined in `Class.TextChatService.OnIncomingMessage` or `Class.TextChannel.OnIncomingMessage`.
+- [TextChatService](../docs/reference/engine/classes/TextChatService.md) — A service handling in-experience text chat.
+- [TextFilterResult](../docs/reference/engine/classes/TextFilterResult.md) — Represents the result of a call to `Class.TextService:FilterStringAsync()`, used to distribute a filtered string accordingly.
+- [TextFilterTranslatedResult](../docs/reference/engine/classes/TextFilterTranslatedResult.md) — Holds the filtered source text and its filtered translations produced by `Class.TextService:FilterAndTranslateStringAsync()`.
+- [TextGenerator](../docs/reference/engine/classes/TextGenerator.md) — Gives access to a large language model for text generation.
+- [TextLabel](../docs/reference/engine/classes/TextLabel.md) — A 2D user interface element that displays non-interactive text.
+- [TextService](../docs/reference/engine/classes/TextService.md) — Service internally responsible for handling the display of text.
+- [TextSource](../docs/reference/engine/classes/TextSource.md) — Represents a speaker in a `Class.TextChannel`.
+- [Texture](../docs/reference/engine/classes/Texture.md) — Applies a repeating image texture to the face of a parent `Class.BasePart`.
+- [TimerService](../docs/reference/engine/classes/TimerService.md) — An internal service responsible for scheduling timed events.
+- [Tool](../docs/reference/engine/classes/Tool.md) — An object, such as a weapon, that can be equipped by a `Class.Humanoid`.
+- [Torque](../docs/reference/engine/classes/Torque.md) — Applies constant torque to an assembly from its center of mass.
+- [TorsionSpringConstraint](../docs/reference/engine/classes/TorsionSpringConstraint.md) — A rotational spring that opposes the angular motion between two axes.
+- [TotalCountTimeIntervalItem](../docs/reference/engine/classes/TotalCountTimeIntervalItem.md) — Measures a total-count-over-time interval.
+- [TouchInputService](../docs/reference/engine/classes/TouchInputService.md) — An internal service responsible for touch inputs on mobile devices.
+- [TouchTransmitter](../docs/reference/engine/classes/TouchTransmitter.md) — An internal object used by networking and replication code to transmit `Class.BasePart.Touched` and `Class.BasePart.TouchEnded` events.
+- [Trail](../docs/reference/engine/classes/Trail.md) — Used to create a trail effect between two attachments.
+- [Translator](../docs/reference/engine/classes/Translator.md) — The role of a Translator is to manufacture/return strings localized for the viewing player.
+- [TremoloSoundEffect](../docs/reference/engine/classes/TremoloSoundEffect.md) — Creates a trembling effect on a sound by varying the volume of the sound up and down.
+- [TriangleMeshPart](../docs/reference/engine/classes/TriangleMeshPart.md) — Abstract intermediate class that manages physical geometry properties for PartOperations and MeshParts.
+- [TrussPart](../docs/reference/engine/classes/TrussPart.md) — Similar to a `Class.Part` but with a different visual `Class.TrussPart.Style|Style` and the important distinction that default characters are able to climb it.
+- [Tween](../docs/reference/engine/classes/Tween.md) — The `Class.Tween` object controls the playback of an interpolation.
+- [TweenBase](../docs/reference/engine/classes/TweenBase.md) — Abstract base class for in-between interpolation handlers.
+- [TweenService](../docs/reference/engine/classes/TweenService.md) — Used to create `Class.Tween|Tweens` which interpolate, or tween, the properties of instances.
+- [UIAspectRatioConstraint](../docs/reference/engine/classes/UIAspectRatioConstraint.md) — Ensures the parent UI element maintains a particular aspect ratio.
+- [UIBase](../docs/reference/engine/classes/UIBase.md) — `Class.UIBase` is the base class for UI layout and constraint classes.
+- [UIBlur](../docs/reference/engine/classes/UIBlur.md) — Applies a background blur effect to the parent `Class.GuiObject`.
+- [UIComponent](../docs/reference/engine/classes/UIComponent.md) — A base class for UI constraint and layout classes.
+- [UIConstraint](../docs/reference/engine/classes/UIConstraint.md) — The base class for UI constraint classes.
+- [UICorner](../docs/reference/engine/classes/UICorner.md) — UI modifier which applies deformation to corners of its parent `Class.GuiObject`.
+- [UIDragDetector](../docs/reference/engine/classes/UIDragDetector.md) — Instance which facilitates and encourages interaction with UI elements in an experience.
+- [UIFlexItem](../docs/reference/engine/classes/UIFlexItem.md) — Defines flex behavior for a `Class.GuiObject` within a `Class.UIListLayout`.
+- [UIGradient](../docs/reference/engine/classes/UIGradient.md) — Applies a color and transparency gradient to the parent `Class.GuiObject`.
+- [UIGridLayout](../docs/reference/engine/classes/UIGridLayout.md) — Positions sibling UI elements by filling rows using the space of the parent UI element.
+- [UIGridStyleLayout](../docs/reference/engine/classes/UIGridStyleLayout.md) — The base class for grid style UI layouts.
+- [UILayout](../docs/reference/engine/classes/UILayout.md) — The base class for UI layout classes.
+- [UIListLayout](../docs/reference/engine/classes/UIListLayout.md) — Positions sibling UI elements in rows or columns within the parent UI container.
+- [UIPadding](../docs/reference/engine/classes/UIPadding.md) — Applies padding to the borders of the parent `Class.GuiObject`.
+- [UIPageLayout](../docs/reference/engine/classes/UIPageLayout.md) — Positions sibling UI elements as full-size pages in a single row or column that users can scroll or animate through one page at a time.
+- [UIScale](../docs/reference/engine/classes/UIScale.md) — An object that acts as a multiplier for the size of the parent UI element's scale.
+- [UIShadow](../docs/reference/engine/classes/UIShadow.md) — Renders configurable shape or text shadows for the parent UI instance.
+- [UISizeConstraint](../docs/reference/engine/classes/UISizeConstraint.md) — Ensures a `Class.GuiObject` does not become larger or smaller than the constraint's maximum size or minimum size.
+- [UIStroke](../docs/reference/engine/classes/UIStroke.md) — Applies an outline to text or a UI border.
+- [UITableLayout](../docs/reference/engine/classes/UITableLayout.md) — Lays out sibling UI elements and their child UI elements as rows/columns and cells in a table.
+- [UITextSizeConstraint](../docs/reference/engine/classes/UITextSizeConstraint.md) — Ensures that the size of text rendered by certain `Class.GuiObject` classes lies within the range described by `Class.UITextSizeConstraint.MaxTextSize|MaxTextSi
+- [UnionOperation](../docs/reference/engine/classes/UnionOperation.md) — Result of parts that have been joined together into a single solid model.
+- [UniqueIdLookupService](../docs/reference/engine/classes/UniqueIdLookupService.md) — Team Create service that maps `Class.Instance.UniqueId|UniqueId` to and from RFC-4122 strings; not for experience scripts.
+- [UniversalConstraint](../docs/reference/engine/classes/UniversalConstraint.md) — Ensures two axes on two bodies remain perpendicular.
+- [UnreliableRemoteEvent](../docs/reference/engine/classes/UnreliableRemoteEvent.md) — An object which facilitates asynchronous, unordered and unreliable, one-way communication across the client-server boundary.
+- [UserGameSettings](../docs/reference/engine/classes/UserGameSettings.md) — `UserGameSettings` is a singleton class found inside of the `Class.UserSettings` singleton.
+- [UserInputService](../docs/reference/engine/classes/UserInputService.md) — `UserInputService` is primarily used to detect the input types available on a user's device, as well as detect input events.
+- [UserService](../docs/reference/engine/classes/UserService.md) — A service that handles queries regarding users on the Roblox platform.
+- [UserSettings](../docs/reference/engine/classes/UserSettings.md) — A singleton object that houses basic user settings, which persist across all games on Roblox.
+- [ValueBase](../docs/reference/engine/classes/ValueBase.md) — Base class of all "value instance" objects.
+- [ValueCurve](../docs/reference/engine/classes/ValueCurve.md) — A sorted list of time-value pairs that define a curve.
+- [Vector3Curve](../docs/reference/engine/classes/Vector3Curve.md) — Represents a 3D vector curve, grouping three `Class.FloatCurve` instances.
+- [Vector3Value](../docs/reference/engine/classes/Vector3Value.md) — A container object for a single Vector3 value.
+- [VectorForce](../docs/reference/engine/classes/VectorForce.md) — Applies constant force to an assembly.
+- [VehicleController](../docs/reference/engine/classes/VehicleController.md) — An object responsible for translating a seated player's directional input into throttle and steering for a `Class.VehicleSeat`.
+- [VehicleSeat](../docs/reference/engine/classes/VehicleSeat.md) — A seat object that can be used to control a vehicle.
+- [VelocityMotor](../docs/reference/engine/classes/VelocityMotor.md) — A `Class.Motor`-like `Class.JointInstance` that forms its connection using a `Class.MotorFeature` and a `Class.Hole`.
+- [VideoCapture](../docs/reference/engine/classes/VideoCapture.md) — A child class of `Class.Capture` for videos.
+- [VideoCaptureService](../docs/reference/engine/classes/VideoCaptureService.md) — Service that manages camera capture for features such as avatar facial-animation tracking.
+- [VideoDisplay](../docs/reference/engine/classes/VideoDisplay.md) — A GUI object that displays video content from a connected `Class.VideoPlayer`.
+- [VideoFrame](../docs/reference/engine/classes/VideoFrame.md) — A GUI object that renders a rectangle, like a `Class.Frame` does, with a moving video image.
+- [VideoPlayer](../docs/reference/engine/classes/VideoPlayer.md) — Used to play video assets.
+- [VideoSampler](../docs/reference/engine/classes/VideoSampler.md) — An object for sampling frames from video content.
+- [VideoService](../docs/reference/engine/classes/VideoService.md) — An internal service that offers no functionality to developers.
+- [ViewportCamera](../docs/reference/engine/classes/ViewportCamera.md) — A `Class.Camera` that replicates and is saved as authored content, for use with `Class.ViewportFrame|ViewportFrames` or as a ThumbnailCamera.
+- [ViewportFrame](../docs/reference/engine/classes/ViewportFrame.md) — `Class.GuiObject` that renders 3D objects inside its bounds.
+- [VirtualInput](../docs/reference/engine/classes/VirtualInput.md) — Simulates mouse, keyboard, pointer, and touch input as if it were performed by a real player.
+- [VirtualInputManager](../docs/reference/engine/classes/VirtualInputManager.md) — An internal service that offers no functionality to developers.
+- [VirtualUser](../docs/reference/engine/classes/VirtualUser.md) — VirtualUser is a service that allows you to record the inputs of a user, and then play it back to a limited extent.
+- [VisibilityCheckDispatcher](../docs/reference/engine/classes/VisibilityCheckDispatcher.md) — Service that schedules and runs viewability checks for immersive ad instances in a place.
+- [Visit](../docs/reference/engine/classes/Visit.md) — The Visit service is a backend service used by Roblox.
+- [VoiceChatService](../docs/reference/engine/classes/VoiceChatService.md) — **VoiceChatService** is responsible for voice chat's high-level functionality.
+- [VRService](../docs/reference/engine/classes/VRService.md) — Service responsible for handling interactions between Roblox and Virtual Reality (VR).
+- [WebStreamClient](../docs/reference/engine/classes/WebStreamClient.md) — Maintains a streaming connection.
+- [WedgePart](../docs/reference/engine/classes/WedgePart.md) — A type of `Class.BasePart` that has a wedge shape.
+- [Weld](../docs/reference/engine/classes/Weld.md) — Holds two `Class.BasePart|BaseParts` together in a fixed relative position, regardless of whether they're touching.
+- [WeldConstraint](../docs/reference/engine/classes/WeldConstraint.md) — Connects two `Class.BasePart|BaseParts` together such that their relative position and orientation remain the same.
+- [Wire](../docs/reference/engine/classes/Wire.md) — Connects one or more `Class.Instance|Instances` to form a processing graph of their streams.
+- [WireframeHandleAdornment](../docs/reference/engine/classes/WireframeHandleAdornment.md) — Renders a wireframe adornment consisting of one or more lines onto a `Class.BasePart` (including `Class.Terrain`) or into the `Class.Workspace`.
+- [Workspace](../docs/reference/engine/classes/Workspace.md) — `Workspace` houses 3D objects which are rendered to the 3D world.
+- [WorldModel](../docs/reference/engine/classes/WorldModel.md) — Extends limited physics to its children.
+- [WorldRoot](../docs/reference/engine/classes/WorldRoot.md) — Base class for handling physics simulation and 3D spatial queries.
+- [WrapDeformer](../docs/reference/engine/classes/WrapDeformer.md) — Allows for the real-time deformation of a `Class.MeshPart`.
+- [WrapLayer](../docs/reference/engine/classes/WrapLayer.md) — The WrapLayer object defines a 3D accessory's inner and outer surfaces and other properties related to layering accessories.
+- [WrapTarget](../docs/reference/engine/classes/WrapTarget.md) — The WrapTarget object defines a target.
+- [WrapTextureTransfer](../docs/reference/engine/classes/WrapTextureTransfer.md) — `Class.WrapTextureTransfer` allows a parent `Class.Decal` to be wrapped around its parent `Class.MeshPart` based on the cage of its `Class.WrapTarget`.

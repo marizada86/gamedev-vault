@@ -1,0 +1,536 @@
+---
+title: "Map: engine enums (A–Z)"
+tags:
+  - roblox
+  - roblox/map
+vault_kind: map
+vault_status: "generated index; not Roblox content"
+---
+
+# Map: engine enums (A–Z)
+
+523 pages. Generated from the mirrored API pages; each line is the page title and the first sentence of its summary.
+
+- [AccessModifierType](../docs/reference/engine/enums/AccessModifierType.md) — Determines whether an `Class.AudioDeviceInput` user ID access list acts as an allow-list or a deny-list.
+- [AccessoryType](../docs/reference/engine/enums/AccessoryType.md) — A subset of AssetTypes which are relevant to only accessories.
+- [ActionOnStopSync](../docs/reference/engine/enums/ActionOnStopSync.md) — Specifies how Roblox Studio handles local files when file sync stops.
+- [ActionType](../docs/reference/engine/enums/ActionType.md) — Describes the outcome of a game action, such as winning, losing, or drawing.
+- [ActivePayerStatus](../docs/reference/engine/enums/ActivePayerStatus.md) — Describes a player's payer status bucket for the current experience.
+- [ActuatorRelativeTo](../docs/reference/engine/enums/ActuatorRelativeTo.md) — Determines the coordinate frame in which a mover constraint's directional properties are expressed.
+- [ActuatorType](../docs/reference/engine/enums/ActuatorType.md) — The active physics component of the constraint.
+- [AdAvailabilityResult](../docs/reference/engine/enums/AdAvailabilityResult.md) — Indicates whether an ad is available or the reason it cannot be shown.
+- [AdFormat](../docs/reference/engine/enums/AdFormat.md) — Specifies the format of an ad used with `Class.AdService` methods.
+- [AdornCullingMode](../docs/reference/engine/enums/AdornCullingMode.md) — Culling method used for adornments.
+- [AdornShading](../docs/reference/engine/enums/AdornShading.md) — Determines the shading material and render pass used to draw a handle adornment.
+- [AdShape](../docs/reference/engine/enums/AdShape.md) — Describes the form factor of an ad in an `Class.AdGui`.
+- [AdTeleportMethod](../docs/reference/engine/enums/AdTeleportMethod.md) — Describes the method by which a player teleports during an immersive ad portal flow.
+- [AdUIEventType](../docs/reference/engine/enums/AdUIEventType.md) — Describes the type of user-interaction or system event that occurred on the immersive ad UI overlay of an `Class.AdGui`.
+- [AdUIType](../docs/reference/engine/enums/AdUIType.md) — Describes the type of ad creative currently rendered by an `Class.AdGui`.
+- [AdUnitStatus](../docs/reference/engine/enums/AdUnitStatus.md) — Exposes the status of an immersive ad.
+- [AgeCheckStatus](../docs/reference/engine/enums/AgeCheckStatus.md) — Indicates whether a player has completed age verification.
+- [AlignType](../docs/reference/engine/enums/AlignType.md) — An enum that specifies how the constraint will attempt to align the body associated with the constraint.
+- [AlphaMode](../docs/reference/engine/enums/AlphaMode.md) — Used by `Class.SurfaceAppearance.AlphaMode` to determine how the alpha channel of the `Class.SurfaceAppearance.ColorMap` of a `Class.SurfaceAppearance` is used.
+- [AnalyticsCustomFieldKeys](../docs/reference/engine/enums/AnalyticsCustomFieldKeys.md) — Used to form a dictionary of custom fields to provide breakdowns in Roblox-provided charts.
+- [AnalyticsEconomyAction](../docs/reference/engine/enums/AnalyticsEconomyAction.md) — Describes the type of economic transaction in `Class.AnalyticsService:FireInGameEconomyEvent()`.
+- [AnalyticsEconomyFlowType](../docs/reference/engine/enums/AnalyticsEconomyFlowType.md) — Specifies the direction of currency flow in an economy event logged by `Class.AnalyticsService:LogEconomyEvent()`.
+- [AnalyticsEconomyTransactionType](../docs/reference/engine/enums/AnalyticsEconomyTransactionType.md) — Categorizes the context of an in-experience economic transaction for use with `Class.AnalyticsService:LogEconomyEvent()`.
+- [AnalyticsLogLevel](../docs/reference/engine/enums/AnalyticsLogLevel.md) — Specifies the severity level of an analytics log event passed to `Class.AnalyticsService:FireLogEvent()`.
+- [AnalyticsProgressionStatus](../docs/reference/engine/enums/AnalyticsProgressionStatus.md) — This enum is used as an argument in `Class.AnalyticsService:FirePlayerProgressionEvent()` to describe the status of progression.
+- [AnalyticsProgressionType](../docs/reference/engine/enums/AnalyticsProgressionType.md) — Specifies the player's progression status in a level-progression event logged by `Class.AnalyticsService:LogProgressionEvent()`.
+- [AnimationClipFromVideoStatus](../docs/reference/engine/enums/AnimationClipFromVideoStatus.md) — Indicates the current status or final outcome of a video-to-animation conversion started by `Class.AssetService:PromptImportAnimationClipFromVideoAsync()`.
+- [AnimationNodeBlendMode](../docs/reference/engine/enums/AnimationNodeBlendMode.md) — Specifies the blend operation a node uses to layer one pose over another.
+- [AnimationNodeType](../docs/reference/engine/enums/AnimationNodeType.md) — Specifies the type of an animation graph node, determining how it processes or combines animation data.
+- [AnimationPriority](../docs/reference/engine/enums/AnimationPriority.md) — The AnimationPriority Enum determines how concurrently-playing AnimationTracks contribute to the final animation.
+- [AnimationValueNodeType](../docs/reference/engine/enums/AnimationValueNodeType.md) — Specifies the type of an animation graph value node, determining how it computes the value it publishes.
+- [AnimatorRetargetingMode](../docs/reference/engine/enums/AnimatorRetargetingMode.md) — Animation Retargeting setting.
+- [AntiAliasing](../docs/reference/engine/enums/AntiAliasing.md) — Determines whether anti-aliasing is applied when drawing on the instance.
+- [AppLifecycleManagerState](../docs/reference/engine/enums/AppLifecycleManagerState.md) — Describes the current lifecycle state of the Roblox application as reported by `AppLifecycleObserverService:GetCurrentState()`.
+- [ApplyShadowMode](../docs/reference/engine/enums/ApplyShadowMode.md) — Controls which part of a parent UI element a `Class.UIShadow` applies its drop shadow to.
+- [ApplyStrokeMode](../docs/reference/engine/enums/ApplyStrokeMode.md) — Used by `Class.UIStroke.ApplyStrokeMode` to determine where to apply the stroke.
+- [AppUpdateStatus](../docs/reference/engine/enums/AppUpdateStatus.md) — Indicates the result of an application update check performed by `AppUpdateService`.
+- [AspectType](../docs/reference/engine/enums/AspectType.md) — Used by `Class.UIAspectRatioConstraint.AspectType` to control sizing behavior.
+- [AssetCreatorType](../docs/reference/engine/enums/AssetCreatorType.md) — Indicates whether an asset is owned by an individual user or a group.
+- [AssetFetchStatus](../docs/reference/engine/enums/AssetFetchStatus.md) — Describes the download state of an asset requested through `Class.ContentProvider`.
+- [AssetType](../docs/reference/engine/enums/AssetType.md) — This Enum can be used to match the AssetTypeId from `Class.MarketplaceService:GetProductInfoAsync()` to an asset type.
+- [AssetTypeVerification](../docs/reference/engine/enums/AssetTypeVerification.md) — Determines the asset type verification mode.
+- [AudioApiRollout](../docs/reference/engine/enums/AudioApiRollout.md) — Used to determine whether voice chat is represented and controlled by `Class.AudioDeviceInput` objects.
+- [AudioChannelLayout](../docs/reference/engine/enums/AudioChannelLayout.md) — Describes the channel layout of an audio stream.
+- [AudioFilterType](../docs/reference/engine/enums/AudioFilterType.md) — Filter types used for `Class.AudioFilter` instances.
+- [AudioSampleFormat](../docs/reference/engine/enums/AudioSampleFormat.md) — Describes the numeric format used to represent individual audio samples.
+- [AudioSimulationFidelity](../docs/reference/engine/enums/AudioSimulationFidelity.md) — Enum which determines how detailed audio simulation should be for `Class.AudioEmitter|AudioEmitters` and `Class.AudioListener|AudioListeners`.
+- [AudioSortType](../docs/reference/engine/enums/AudioSortType.md) — The ordering of audio search results.
+- [AudioSubType](../docs/reference/engine/enums/AudioSubType.md) — The categorization of an audio asset.
+- [AudioWindowSize](../docs/reference/engine/enums/AudioWindowSize.md) — For audio effects that use some internal buffering, determines the window-size used.
+- [AuthorityMode](../docs/reference/engine/enums/AuthorityMode.md) — Enum used with `Class.Workspace.AuthorityMode`.
+- [AutoIndentRule](../docs/reference/engine/enums/AutoIndentRule.md) — Specifies how Roblox Studio automatically indents lines in the script editor.
+- [AutomaticSize](../docs/reference/engine/enums/AutomaticSize.md) — UI objects with `Class.GuiObject.AutomaticSize|AutomaticSize` enabled will increase in size up to maximum size allowed by the parent (if there is one) and no sm
+- [AvatarAssetType](../docs/reference/engine/enums/AvatarAssetType.md) — Describes the asset types that an avatar can equip.
+- [AvatarChatServiceFeature](../docs/reference/engine/enums/AvatarChatServiceFeature.md) — A bitmask enum whose items represent individual avatar chat capabilities for voice and video communication within an experience.
+- [AvatarContextMenuOption](../docs/reference/engine/enums/AvatarContextMenuOption.md) — Options for the Avatar Context Menu, a menu that allows users to interact with other players' characters in an experience.
+- [AvatarItemType](../docs/reference/engine/enums/AvatarItemType.md) — The type (Asset or Bundle) of avatar items.
+- [AvatarPromptResult](../docs/reference/engine/enums/AvatarPromptResult.md) — The result of prompt operations of `Class.AvatarEditorService`.
+- [AvatarSettingsAccessoryLimitMethod](../docs/reference/engine/enums/AvatarSettingsAccessoryLimitMethod.md) — What happens to a rigid accessory that extends outside `Class.AvatarAccessoryRules.LimitBounds`.
+- [AvatarSettingsAccessoryMode](../docs/reference/engine/enums/AvatarSettingsAccessoryMode.md) — Whether rigid accessories are limited to `Class.AvatarAccessoryRules.LimitBounds`.
+- [AvatarSettingsAnimationPacksMode](../docs/reference/engine/enums/AvatarSettingsAnimationPacksMode.md) — Whether characters play the player's own animation packs, the standard R15 animations, or R6-style animations.
+- [AvatarSettingsBuildMode](../docs/reference/engine/enums/AvatarSettingsBuildMode.md) — Whether a character's body scales are clamped into the `CustomBuild` ranges of `Class.AvatarBodyRules`.
+- [AvatarSettingsClothingMode](../docs/reference/engine/enums/AvatarSettingsClothingMode.md) — Whether layered clothing is limited to `Class.AvatarClothingRules.LimitBounds`.
+- [AvatarSettingsCollisionMode](../docs/reference/engine/enums/AvatarSettingsCollisionMode.md) — Whether a character collides through its body parts, through inner boxes, or through a single box collider.
+- [AvatarSettingsScaleMode](../docs/reference/engine/enums/AvatarSettingsScaleMode.md) — Whether a character is scaled to fit `Class.AvatarBodyRules.CustomWorldHeight`.
+- [AvatarSettingsTouchAndQueryDetectionMode](../docs/reference/engine/enums/AvatarSettingsTouchAndQueryDetectionMode.md) — Whether a character's parts, its single collider, or a separate hitbox detect touches and spatial queries.
+- [AvatarUnificationMode](../docs/reference/engine/enums/AvatarUnificationMode.md) — Controls whether the R6 to R15 adapter is active, allowing R15 avatars to join R6 experiences.
+- [Axis](../docs/reference/engine/enums/Axis.md) — One of the 3D axes.
+- [BenefitType](../docs/reference/engine/enums/BenefitType.md) — Indicates the type of virtual benefit granted to a user when they purchase a commerce product through `Class.CommerceService`.
+- [BinType](../docs/reference/engine/enums/BinType.md)
+- [BodyPart](../docs/reference/engine/enums/BodyPart.md) — The BodyPart Enum determines which BodyPart a `Class.CharacterMesh` affects.
+- [BodyPartR15](../docs/reference/engine/enums/BodyPartR15.md) — BodyPartR15 is an enum with entries for each of the 15 body parts of an R15 character (plus an entry for the HumanoidRootPart).
+- [BorderMode](../docs/reference/engine/enums/BorderMode.md) — Used by `Class.GuiObject.BorderMode` to determine where borders are placed.
+- [BorderStrokePosition](../docs/reference/engine/enums/BorderStrokePosition.md) — Used by `Class.UIStroke.BorderStrokePosition` to determine the stroke's position on its parent's border.
+- [BreakpointRemoveReason](../docs/reference/engine/enums/BreakpointRemoveReason.md) — Reason that a breakpoint was removed.
+- [BreakReason](../docs/reference/engine/enums/BreakReason.md) — Reason for the breakpoint hit.
+- [BulkMoveMode](../docs/reference/engine/enums/BulkMoveMode.md) — Determines the set of property changed events that fire when parts are moved by `Class.WorldRoot:BulkMoveTo()`.
+- [BundleType](../docs/reference/engine/enums/BundleType.md) — The type of a bundle of assets.
+- [Button](../docs/reference/engine/enums/Button.md) — One of the buttons used by `Class.Controller`.
+- [ButtonStyle](../docs/reference/engine/enums/ButtonStyle.md) — Used by `Class.GuiButton.Style` to set a special hardcoded appearance.
+- [CageType](../docs/reference/engine/enums/CageType.md) — Specifies which cage surface — inner or outer — to read or write on a `Class.BaseWrap` object.
+- [CameraMode](../docs/reference/engine/enums/CameraMode.md) — Used to set `Class.Player.CameraMode` to determine when first person and third person cameras should be used.
+- [CameraNavigationModel](../docs/reference/engine/enums/CameraNavigationModel.md) — Determines the camera navigation paradigm used in the Roblox Studio editor viewport.
+- [CameraPanMode](../docs/reference/engine/enums/CameraPanMode.md) — The CameraPanMode Enum represents the available pan modes for `Class.Camera:SetCameraPanMode()`.
+- [CameraSpeedAdjustBinding](../docs/reference/engine/enums/CameraSpeedAdjustBinding.md) — Controls which input gesture adjusts the Studio camera's fly speed while navigating.
+- [CameraType](../docs/reference/engine/enums/CameraType.md) — Describes the camera behavior mode if using the default PlayerScripts.
+- [CaptureGalleryPermission](../docs/reference/engine/enums/CaptureGalleryPermission.md) — Specifies the scope of permissions an experience requests for accessing the device's capture gallery.
+- [CaptureType](../docs/reference/engine/enums/CaptureType.md) — Indicates whether a capture is a screenshot or a video recording.
+- [CatalogCategoryFilter](../docs/reference/engine/enums/CatalogCategoryFilter.md) — Filters Avatar Shop catalog search results by a predefined category such as Featured, Premium, or Recommended.
+- [CatalogSortAggregation](../docs/reference/engine/enums/CatalogSortAggregation.md) — Specifies the time window over which catalog items are aggregated when sorting `Datatype.CatalogSearchParams` results.
+- [CatalogSortType](../docs/reference/engine/enums/CatalogSortType.md) — Specifies the sort order for catalog search results returned by `Class.AvatarEditorService:SearchCatalogAsync()`.
+- [CellBlock](../docs/reference/engine/enums/CellBlock.md) — Deprecated enum specifying the geometric block shape of a legacy voxel terrain cell, used with the removed `Class.Terrain:SetCell()` method.
+- [CellMaterial](../docs/reference/engine/enums/CellMaterial.md) — Material values for individual cells in the deprecated legacy voxel-based `Class.Terrain` engine.
+- [CellOrientation](../docs/reference/engine/enums/CellOrientation.md) — Specifies the corner orientation of a legacy terrain cell, used with the deprecated `Class.Terrain:SetCell()` method.
+- [CharacterControlMode](../docs/reference/engine/enums/CharacterControlMode.md) — Specifies which character controller implementation an experience uses.
+- [ChatCallbackType](../docs/reference/engine/enums/ChatCallbackType.md) — Identifies a hook point in the legacy Luau chat pipeline for use with `Class.Chat:RegisterChatCallback()` and `Class.Chat:InvokeChatCallback()`.
+- [ChatColor](../docs/reference/engine/enums/ChatColor.md) — Describes the chat color.
+- [ChatMode](../docs/reference/engine/enums/ChatMode.md) — Describes the methods of communication available to a player.
+- [ChatPrivacyMode](../docs/reference/engine/enums/ChatPrivacyMode.md) — Describes which other users a player is permitted to exchange in-game chat messages with.
+- [ChatRestrictionStatus](../docs/reference/engine/enums/ChatRestrictionStatus.md) — Describes the chat restriction status that a third-party platform reports for a user.
+- [ChatStyle](../docs/reference/engine/enums/ChatStyle.md) — The ChatStyle Enum is used to set the style of `Class.Chat` used in a game via the `Class.Players:SetChatStyle()` method.
+- [ChatVersion](../docs/reference/engine/enums/ChatVersion.md) — Determines whether `Class.TextChatService` should be fully enabled or to allow the legacy system.
+- [ClientAnimatorThrottlingMode](../docs/reference/engine/enums/ClientAnimatorThrottlingMode.md) — An Enum describing various animation throttling modes on clients.
+- [CloseReason](../docs/reference/engine/enums/CloseReason.md) — Specifies the reason for the experience server shutdown.
+- [CollaboratorStatus](../docs/reference/engine/enums/CollaboratorStatus.md) — Describes the current editing activity of a collaborator in a Team Create session.
+- [CollisionFidelity](../docs/reference/engine/enums/CollisionFidelity.md) — Determines behavior of the collision hitbox for `Class.MeshPart` and `Class.PartOperation` instances.
+- [CommandPermission](../docs/reference/engine/enums/CommandPermission.md) — Specifies the minimum security permission level required to invoke a Studio command.
+- [CompletionAcceptanceBehavior](../docs/reference/engine/enums/CompletionAcceptanceBehavior.md) — Controls how the Script Editor inserts or replaces text when an autocomplete suggestion is accepted with Enter or Tab.
+- [CompletionItemKind](../docs/reference/engine/enums/CompletionItemKind.md) — Indicates the category of a script editor autocomplete suggestion, controlling its icon and display in the completion list.
+- [CompletionItemTag](../docs/reference/engine/enums/CompletionItemTag.md) — Determines the tags for completion items in `Class.ScriptEditorService:RegisterAutocompleteCallback()`.
+- [CompositeValueCurveType](../docs/reference/engine/enums/CompositeValueCurveType.md) — Describes the type of value animated by a `Class.CompositeValueCurve`.
+- [CompressionAlgorithm](../docs/reference/engine/enums/CompressionAlgorithm.md) — A compression algorithm to use in `Class.EncodingService` methods.
+- [ComputerCameraMovementMode](../docs/reference/engine/enums/ComputerCameraMovementMode.md) — The camera movement mode currently in-use by the client.
+- [ComputerMovementMode](../docs/reference/engine/enums/ComputerMovementMode.md) — The computer movement type in-use by the client.
+- [ConfigSnapshotErrorState](../docs/reference/engine/enums/ConfigSnapshotErrorState.md) — Describes the error state of a `Class.ConfigSnapshot` object.
+- [ConnectionState](../docs/reference/engine/enums/ConnectionState.md) — Used to determine the connection state of the client to the game server.
+- [ContentSourceType](../docs/reference/engine/enums/ContentSourceType.md) — The source type of a `Datatype.Content` value.
+- [ContextActionPriority](../docs/reference/engine/enums/ContextActionPriority.md) — Describes the priority of a context action.
+- [ContextActionResult](../docs/reference/engine/enums/ContextActionResult.md) — Describes whether a contextual action should sink or pass input events.
+- [ControlMode](../docs/reference/engine/enums/ControlMode.md) — The ControlMode Enum sets how the player is controlled.
+- [CoreGuiType](../docs/reference/engine/enums/CoreGuiType.md) — Represents all available `Class.CoreGui` "types" such as the `Class.Backpack` and text chat window.
+- [CreateAssetResult](../docs/reference/engine/enums/CreateAssetResult.md) — Indicates the outcome of a call to `Class.AssetService:CreateAssetAsync()` or `Class.AssetService:CreateAssetVersionAsync()`.
+- [CreateContentResult](../docs/reference/engine/enums/CreateContentResult.md) — Indicates the result of a `Class.AssetService:CreateDataModelContentAsync()` call.
+- [CreateOutfitFailure](../docs/reference/engine/enums/CreateOutfitFailure.md) — Indicates why a `Class.AvatarEditorService:PromptCreateOutfit()` call failed.
+- [CreatorType](../docs/reference/engine/enums/CreatorType.md) — Indicates whether the currently running place is owned by an individual user or a group.
+- [CreatorTypeFilter](../docs/reference/engine/enums/CreatorTypeFilter.md) — Specifies which creator type to include when filtering catalog search results in `Datatype.CatalogSearchParams`.
+- [CurrencyType](../docs/reference/engine/enums/CurrencyType.md) — The CurrencyType Enum is used with `Class.MarketplaceService` to set the currency used.
+- [CustomCameraMode](../docs/reference/engine/enums/CustomCameraMode.md) — Changes the player's camera mode.
+- [DataStoreRequestType](../docs/reference/engine/enums/DataStoreRequestType.md) — Indicates the type of data store request being made.
+- [DebugBreakModeType](../docs/reference/engine/enums/DebugBreakModeType.md) — Controls when the debugger pauses on exceptions.
+- [DebuggerEndReason](../docs/reference/engine/enums/DebuggerEndReason.md) — Reason for the end of the debugger session.
+- [DebuggerExceptionBreakMode](../docs/reference/engine/enums/DebuggerExceptionBreakMode.md) — Controls when the Luau debugger pauses script execution in response to a runtime exception.
+- [DebuggerFrameType](../docs/reference/engine/enums/DebuggerFrameType.md) — Call stack frame type.
+- [DebuggerPauseReason](../docs/reference/engine/enums/DebuggerPauseReason.md) — Reason that the DataModel was paused.
+- [DebuggerResumeType](../docs/reference/engine/enums/DebuggerResumeType.md) — Specifies how the debugger should resume execution after a pause.
+- [DebuggerStatus](../docs/reference/engine/enums/DebuggerStatus.md) — Result of a debugger request.
+- [DefaultScriptSyncFileType](../docs/reference/engine/enums/DefaultScriptSyncFileType.md) — Controls the file extension used when Studio's script sync feature saves script instances to the filesystem.
+- [DevCameraOcclusionMode](../docs/reference/engine/enums/DevCameraOcclusionMode.md) — Determines how the default camera handles objects that are in-between the camera and the camera subject.
+- [DevComputerCameraMovementMode](../docs/reference/engine/enums/DevComputerCameraMovementMode.md) — Overwrites the player's camera movement mode setting on a computer.
+- [DevComputerMovementMode](../docs/reference/engine/enums/DevComputerMovementMode.md) — Sets the movement mode of players who are playing on computers.
+- [DeveloperMemoryTag](../docs/reference/engine/enums/DeveloperMemoryTag.md) — A memory tracking category.
+- [DeviceForm](../docs/reference/engine/enums/DeviceForm.md) — Describes the physical form factor of a device used during Studio device emulation.
+- [DeviceLevel](../docs/reference/engine/enums/DeviceLevel.md) — Classifies a device's hardware capability tier.
+- [DeviceSimulatorScalingMode](../docs/reference/engine/enums/DeviceSimulatorScalingMode.md) — Controls how the Device Simulator viewport scales the simulated device resolution within the Studio window.
+- [DeviceType](../docs/reference/engine/enums/DeviceType.md) — Device category of the client.
+- [DevTouchCameraMovementMode](../docs/reference/engine/enums/DevTouchCameraMovementMode.md) — Overwrites the camera mode if the player is on a touch device.
+- [DevTouchMovementMode](../docs/reference/engine/enums/DevTouchMovementMode.md) — Overrides the movement mode of players who are playing on touch-enabled devices.
+- [DialogBehaviorType](../docs/reference/engine/enums/DialogBehaviorType.md) — Controls whether multiple people can use this dialog, or only one person at a time can use it.
+- [DialogPurpose](../docs/reference/engine/enums/DialogPurpose.md) — The DialogPurpose enum is used to set the icon of a `Class.Dialog`.
+- [DialogTone](../docs/reference/engine/enums/DialogTone.md) — Sets the `Class.Dialog.Tone` of a `Class.Dialog` object, which influences how the dialog appears.
+- [DigitsRigDescriptionSide](../docs/reference/engine/enums/DigitsRigDescriptionSide.md) — Specifies which hand side a `Class.DigitsRigDescription` instance is assigned to.
+- [DisplaySize](../docs/reference/engine/enums/DisplaySize.md) — This enum is used with `Class.GuiService.ViewportDisplaySize` to indicate the internally-categorized rendering size of the viewport.
+- [DistanceAttenuationMode](../docs/reference/engine/enums/DistanceAttenuationMode.md) — Determines how an `Class.AudioEmitter` attenuates (fades out) as the distance between the `Class.AudioEmitter` and an interacting `Class.AudioListener` increases.
+- [DomainType](../docs/reference/engine/enums/DomainType.md) — Specifies the type of domain that a `Datatype.User` is scoped to.
+- [DominantAxis](../docs/reference/engine/enums/DominantAxis.md) — Used by `Class.UIAspectRatioConstraint.DominantAxis` for resizing the object to maintain the aspect ratio.
+- [DraftStatusCode](../docs/reference/engine/enums/DraftStatusCode.md) — Describes the state of a script draft tracked by `Class.DraftsService`.
+- [DragDetectorDragStyle](../docs/reference/engine/enums/DragDetectorDragStyle.md) — Used with `Class.DragDetector` as the paradigm to generate proposed motion, given a stream of cursor rays.
+- [DragDetectorPermissionPolicy](../docs/reference/engine/enums/DragDetectorPermissionPolicy.md) — Used to control the permission level for which players can interact with a `Class.DragDetector`.
+- [DragDetectorResponseStyle](../docs/reference/engine/enums/DragDetectorResponseStyle.md) — Describes how the clicked object will be treated once the desired motion has been calculated.
+- [DraggerCoordinateSpace](../docs/reference/engine/enums/DraggerCoordinateSpace.md) — Determines the coordinate space used when dragging objects in Studio.
+- [DraggerMovementMode](../docs/reference/engine/enums/DraggerMovementMode.md) — Controls whether `Class.DraggerService` moves parts geometrically or with physics simulation during Studio drag operations.
+- [EasingDirection](../docs/reference/engine/enums/EasingDirection.md) — Enum used with `Datatype.TweenInfo.new()` to control the direction `Class.Tween|Tweens` play in.
+- [EasingStyle](../docs/reference/engine/enums/EasingStyle.md) — Enum used with `Datatype.TweenInfo|TweenInfo.new` to control the motion of a `Class.Tween`.
+- [ElasticBehavior](../docs/reference/engine/enums/ElasticBehavior.md) — This enum is used by `Class.ScrollingFrame.ElasticBehavior` to control when elastic scrolling is active on touch‑enabled devices.
+- [EmitterPositionType](../docs/reference/engine/enums/EmitterPositionType.md) — Defines where and how an `Class.AudioEmitter` is positioned when sending out spatial audio.
+- [EngagementLevel](../docs/reference/engine/enums/EngagementLevel.md) — Describes how many days a player played the current experience in the last 7 days, represented as a bucket.
+- [EnviromentalPhysicsThrottle](../docs/reference/engine/enums/EnviromentalPhysicsThrottle.md) — Used to control the throttle rate of Roblox's physics engine.
+- [ExperienceActivationStatus](../docs/reference/engine/enums/ExperienceActivationStatus.md) — Describes whether a player is new, active, lapsed, or reactivated in the current experience.
+- [ExperienceAuthScope](../docs/reference/engine/enums/ExperienceAuthScope.md) — Enumerates the authorization scopes an experience can request when prompting a creator for permission to access their assets.
+- [ExperienceEventStatus](../docs/reference/engine/enums/ExperienceEventStatus.md) — Describes the lifecycle state of a Roblox experience event as returned by `Class.SocialService`.
+- [ExplosionType](../docs/reference/engine/enums/ExplosionType.md) — Determines whether an `Class.Explosion` creates craters when it detonates.
+- [ExternalEditorMode](../docs/reference/engine/enums/ExternalEditorMode.md) — Controls whether Roblox Studio opens scripts in the operating system's default editor or in a user-selected external editor.
+- [FacialAgeEstimationResultType](../docs/reference/engine/enums/FacialAgeEstimationResultType.md) — Describes the outcome of a facial age estimation inquiry initiated by `Class.FacialAgeEstimationService`.
+- [FacialAnimationStreamingState](../docs/reference/engine/enums/FacialAnimationStreamingState.md) — A bitmask enum describing which facial animation streaming capabilities are active for a user or service.
+- [FacsActionUnit](../docs/reference/engine/enums/FacsActionUnit.md) — Identifies a Facial Action Coding System pose for facial animation.
+- [FACSDataLod](../docs/reference/engine/enums/FACSDataLod.md) — Specifies the level of detail for FACS blendshape data transmitted by the face tracking system.
+- [FieldOfViewMode](../docs/reference/engine/enums/FieldOfViewMode.md) — Determines which field-of-view angle a `Class.Camera` holds constant when the viewport is resized.
+- [FileMode](../docs/reference/engine/enums/FileMode.md) — Controls whether `Class.FileSystemService` normalizes line endings when reading or writing files.
+- [FileSystemWalkMode](../docs/reference/engine/enums/FileSystemWalkMode.md) — Controls whether `Class.FileSystemService:Walk()` descends into subdirectories.
+- [FillDirection](../docs/reference/engine/enums/FillDirection.md) — Used by `Class.UIGridStyleLayout.FillDirection` to control which direction elements are placed.
+- [FilterErrorType](../docs/reference/engine/enums/FilterErrorType.md) — Identifies the category of a parse or validation error produced by the Studio Explorer filter expression engine.
+- [FilterResult](../docs/reference/engine/enums/FilterResult.md) — Used to determine the result of a text filter request.
+- [FinishRecordingOperation](../docs/reference/engine/enums/FinishRecordingOperation.md) — Controls how `Class.ChangeHistoryService:FinishRecording()` completes or discards a recording session.
+- [FluidFidelity](../docs/reference/engine/enums/FluidFidelity.md) — Determines the geometric representation used to compute aerodynamic forces.
+- [FluidForces](../docs/reference/engine/enums/FluidForces.md) — Controls the enablement of aerodynamic forces on parts and assemblies in the workspace.
+- [Font](../docs/reference/engine/enums/Font.md) — Determines the font used to render text in GUI objects such as Class.TextLabel, Class.TextButton, and Class.TextBox.
+- [FontSize](../docs/reference/engine/enums/FontSize.md) — Specifies preset font sizes for text-rendering UI objects such as `Class.TextLabel`, `Class.TextButton`, and `Class.TextBox`.
+- [FontStyle](../docs/reference/engine/enums/FontStyle.md) — Describes whether a `Datatype.Font` style is normal or italic.
+- [ForceLimitMode](../docs/reference/engine/enums/ForceLimitMode.md) — The **ForceLimitMode** enum determines how the maximum force for a constraint is specified and how that limit is enforced by the constraint.
+- [FormFactor](../docs/reference/engine/enums/FormFactor.md) — Deprecated enum that previously controlled the minimum size and resize increment of a `Class.FormFactorPart` along each axis.
+- [FramerateManagerMode](../docs/reference/engine/enums/FramerateManagerMode.md) — Controls how the Frame Rate Manager (FRM) adjusts rendering quality to maintain target frame rates.
+- [FrameStyle](../docs/reference/engine/enums/FrameStyle.md) — Used to set the style of a `Class.Frame`.
+- [FrustumStreamingMode](../docs/reference/engine/enums/FrustumStreamingMode.md) — Used with `Class.Player.FrustumStreaming` to control the engine's instance streaming behavior for their camera view
+- [FunctionalTestResult](../docs/reference/engine/enums/FunctionalTestResult.md) — Status of a single functional test run.
+- [GameAvatarType](../docs/reference/engine/enums/GameAvatarType.md) — Value indicating which type of avatar an experience uses.
+- [GamepadType](../docs/reference/engine/enums/GamepadType.md) — Identifies the hardware type of a connected gamepad controller.
+- [GearGenreSetting](../docs/reference/engine/enums/GearGenreSetting.md) — Controls which gear genres are permitted in a place.
+- [GearType](../docs/reference/engine/enums/GearType.md) — Categorizes gear items by type for use with deprecated gear-allowlist properties.
+- [Genre](../docs/reference/engine/enums/Genre.md) — Used to represent the type of game.
+- [GradientTileMode](../docs/reference/engine/enums/GradientTileMode.md) — Used alongside `Class.UIGradient.TileMode` to set how the gradient repeats.
+- [GradientType](../docs/reference/engine/enums/GradientType.md) — Used alongside `Class.UIGradient.Type` to set the shape of the gradient.
+- [GraphicsMode](../docs/reference/engine/enums/GraphicsMode.md) — Used to set the graphics API that Roblox uses to render the game.
+- [GraphicsOptimizationMode](../docs/reference/engine/enums/GraphicsOptimizationMode.md) — Specifies the player's preferred trade-off between rendering quality and frame rate when using manual graphics quality.
+- [GroupMembershipStatus](../docs/reference/engine/enums/GroupMembershipStatus.md) — Defines the possible outcomes of the `Class.GroupService:PromptJoinAsync()` method.
+- [GuiNavigationDirection](../docs/reference/engine/enums/GuiNavigationDirection.md) — The possible ways in which the gui navigation can be moved.
+- [GuiState](../docs/reference/engine/enums/GuiState.md) — Describes the current interaction state of a `Class.GuiObject`.
+- [HandlesStyle](../docs/reference/engine/enums/HandlesStyle.md) — Determines the visual style of `Class.Handles` object handles.
+- [HapticEffectType](../docs/reference/engine/enums/HapticEffectType.md) — Enum used alongside `Class.HapticEffect.Type`.
+- [HashAlgorithm](../docs/reference/engine/enums/HashAlgorithm.md) — A Cryptographic hash function to use in `Class.EncodingService` methods.
+- [HighlightDepthMode](../docs/reference/engine/enums/HighlightDepthMode.md) — Controls how the `Class.Highlight` effect displays with respect to other objects in the world.
+- [HorizontalAlignment](../docs/reference/engine/enums/HorizontalAlignment.md) — Used by `Class.UIGridStyleLayout.HorizontalAlignment` to align the layout horizontally within its parent.
+- [HoverAnimateSpeed](../docs/reference/engine/enums/HoverAnimateSpeed.md) — Specifies the animation speed of the hover highlight in Roblox Studio.
+- [HttpCompression](../docs/reference/engine/enums/HttpCompression.md) — Specifies the compression algorithm applied to HTTP request body sent via `Class.HttpService`.
+- [HttpContentType](../docs/reference/engine/enums/HttpContentType.md) — Specifies the value of the HTTP Content-Type header which describes the HTTP request data type.
+- [HttpError](../docs/reference/engine/enums/HttpError.md) — Enum representing errors that can occur when making HTTP requests, unrelated to HTTP status codes returned by the server.
+- [HumanoidCollisionType](../docs/reference/engine/enums/HumanoidCollisionType.md) — The collision `Class.Humanoid` uses.
+- [HumanoidDisplayDistanceType](../docs/reference/engine/enums/HumanoidDisplayDistanceType.md) — HumanoidDisplayDistanceType determines how `Class.Humanoid.HealthDisplayDistance`, and `Class.Humanoid.NameDisplayDistance` are used in determining whether a pl
+- [HumanoidHealthDisplayType](../docs/reference/engine/enums/HumanoidHealthDisplayType.md) — Controls under what circumstances the `Class.Humanoid` health bar is displayed.
+- [HumanoidRigType](../docs/reference/engine/enums/HumanoidRigType.md) — Describes whether or not a character is using an R15 rig or the legacy R6 rig.
+- [HumanoidStateType](../docs/reference/engine/enums/HumanoidStateType.md) — Describes the physics control states within the Humanoid.
+- [IKCollisionsMode](../docs/reference/engine/enums/IKCollisionsMode.md) — Controls which parts in the workspace participate in collision resolution when `Class.WorldRoot:IKMoveTo()` drives a part toward a target `Datatype.CFrame`.
+- [IKControlConstraintSupport](../docs/reference/engine/enums/IKControlConstraintSupport.md) — Values for `Class.Workspace.IKControlConstraintSupport`.
+- [IKControlType](../docs/reference/engine/enums/IKControlType.md) — Used on `Class.IKControl` to specify their `Class.IKControl.Type|Type`, to change their behavior.
+- [ImageAlphaType](../docs/reference/engine/enums/ImageAlphaType.md) — Enum for determining if the alpha or color is locked while combining two images.
+- [ImageCombineType](../docs/reference/engine/enums/ImageCombineType.md) — Enum for determining how two images are combined together.
+- [InfoType](../docs/reference/engine/enums/InfoType.md) — Specifies the type of product information returned by `Class.MarketplaceService:GetProductInfoAsync()`.
+- [InitialDockState](../docs/reference/engine/enums/InitialDockState.md) — Describes the initial docking state of a `Class.DockWidgetPluginGui`.
+- [InOut](../docs/reference/engine/enums/InOut.md) — The InOut Enum is used to set where the object is on the side of its parent.
+- [InputActionType](../docs/reference/engine/enums/InputActionType.md) — This enum is used by `Class.InputAction.Type` to determine which input data type the `Class.InputAction` will receive.
+- [InputBindingType](../docs/reference/engine/enums/InputBindingType.md) — This enum is used by `Class.InputBinding.Type` to determine whether the binding responds to hardware input or is driven programmatically.
+- [InputSink](../docs/reference/engine/enums/InputSink.md) — Controls how a `Class.GuiObject` or `Class.GuiButton` absorbs pointer and activation input events relative to GUI elements beneath it.
+- [InputType](../docs/reference/engine/enums/InputType.md) — The InputType Enum controls the SurfaceInputs of `Class.Part`.
+- [InstanceFileSyncStatus](../docs/reference/engine/enums/InstanceFileSyncStatus.md) — Describes the file sync status of an Instance.
+- [IntermediateMeshGenerationResult](../docs/reference/engine/enums/IntermediateMeshGenerationResult.md) — Indicates the type of result delivered via the intermediate-result callback during an asynchronous mesh-generation operation.
+- [InterpolationThrottlingMode](../docs/reference/engine/enums/InterpolationThrottlingMode.md) — Controls whether the engine reduces the physics interpolation update rate for distant assemblies when the client is under load.
+- [InviteState](../docs/reference/engine/enums/InviteState.md) — Describes a player's call invite state.
+- [ItemLineAlignment](../docs/reference/engine/enums/ItemLineAlignment.md) — Used for `Class.UIListLayout.ItemLineAlignment` and `Class.UIFlexItem.ItemLineAlignment` in a flex layout to define the cross-directional alignment of siblings or the parent within a line.
+- [IXPLoadingStatus](../docs/reference/engine/enums/IXPLoadingStatus.md) — Describes the loading state of an IXP (in-experience experiment) layer fetch operation.
+- [JoinSource](../docs/reference/engine/enums/JoinSource.md) — Identifies the context in which a player joined an experience via a deeplink.
+- [JointCreationMode](../docs/reference/engine/enums/JointCreationMode.md) — The way joints are created between two surfaces.
+- [KeyCode](../docs/reference/engine/enums/KeyCode.md) — Byte keycodes that represent the key or button involved in user input.
+- [KeyCodeStringFormat](../docs/reference/engine/enums/KeyCodeStringFormat.md) — Determines the string format returned by `Class.UserInputService:GetStringForKeyCode()`.
+- [KeyInterpolationMode](../docs/reference/engine/enums/KeyInterpolationMode.md) — Describes the interpolation method between two keys.
+- [LeftRight](../docs/reference/engine/enums/LeftRight.md) — The LeftRight Enum is used to set where the object is on the side of its parent.
+- [LexemeType](../docs/reference/engine/enums/LexemeType.md) — Identifies the category of a token produced when the Studio Explorer filter bar lexes a filter expression.
+- [LightingStyle](../docs/reference/engine/enums/LightingStyle.md) — Enum used by `Class.Lighting.LightingStyle` to indicate the artistic intent behind lighting in the experience.
+- [Limb](../docs/reference/engine/enums/Limb.md) — Describes which limb a particular Instance belongs to (assuming the Instance is part of a Humanoid).
+- [LineJoinMode](../docs/reference/engine/enums/LineJoinMode.md) — This enum is used by `Class.UIStroke.LineJoinMode` to determine how corners are interpreted.
+- [ListDisplayMode](../docs/reference/engine/enums/ListDisplayMode.md) — Used to set the scrolling mode of the Advanced Objects tab.
+- [ListenerLocation](../docs/reference/engine/enums/ListenerLocation.md) — Enum used with `Class.SoundService.DefaultListenerLocation` to determine where an `Class.AudioListener` is placed by default.
+- [ListenerPositionType](../docs/reference/engine/enums/ListenerPositionType.md) — Defines where and how an `Class.AudioListener` is positioned when receiving spatial audio.
+- [ListenerType](../docs/reference/engine/enums/ListenerType.md) — Defines where and how the listener is positioned when picking up spatial audio.
+- [LoadCharacterLayeredClothing](../docs/reference/engine/enums/LoadCharacterLayeredClothing.md) — Indicates whether characters spawning into an experience will have layered clothing accessories equipped on them.
+- [LoadDynamicHeads](../docs/reference/engine/enums/LoadDynamicHeads.md) — Specifies whether player characters load dynamic heads.
+- [LocationType](../docs/reference/engine/enums/LocationType.md) — Specifies how `HeatmapService` determines a player's representative world position for heatmap data collection.
+- [LuauTypeCheckMode](../docs/reference/engine/enums/LuauTypeCheckMode.md) — The Luau type checking mode for scripts in the experience.
+- [MakeupType](../docs/reference/engine/enums/MakeupType.md) — The category of makeup asset applied to an avatar through a `Class.MakeupDescription`.
+- [MarketplaceBulkPurchasePromptStatus](../docs/reference/engine/enums/MarketplaceBulkPurchasePromptStatus.md) — The status of the BulkPurchasePrompt after player interaction.
+- [MarketplaceItemPurchaseStatus](../docs/reference/engine/enums/MarketplaceItemPurchaseStatus.md) — The status of the item purchase through MarketplaceService.
+- [MarketplaceProductType](../docs/reference/engine/enums/MarketplaceProductType.md) — Indicates if an avatar item is an asset or bundle.
+- [MatchmakingType](../docs/reference/engine/enums/MatchmakingType.md) — Used with `Class.DataModel.MatchmakingType` to represent how players in the server are handled by matchmaking.
+- [Material](../docs/reference/engine/enums/Material.md) — Materials used for parts and/or terrain.
+- [MaterialPattern](../docs/reference/engine/enums/MaterialPattern.md) — Describes the pattern of material.
+- [MembershipType](../docs/reference/engine/enums/MembershipType.md) — The membership type of a Player.
+- [MeshAttribute](../docs/reference/engine/enums/MeshAttribute.md) — Identifies a mesh attribute when calling the batch methods on `Class.EditableMesh`.
+- [MeshPartDetailLevel](../docs/reference/engine/enums/MeshPartDetailLevel.md) — The level of detail of `MeshParts` displayed in Studio.
+- [MeshPartHeadsAndAccessories](../docs/reference/engine/enums/MeshPartHeadsAndAccessories.md) — Controls the `Class.Workspace.MeshPartHeadsAndAccessories` feature.
+- [MeshScaleUnit](../docs/reference/engine/enums/MeshScaleUnit.md) — Specifies the real-world unit of length that a source 3D mesh file was authored in, used by the mesh importer to scale geometry to Roblox studs.
+- [MeshType](../docs/reference/engine/enums/MeshType.md) — The MeshType Enum is used to set what type of mesh the `Class.SpecialMesh` is.
+- [MessageType](../docs/reference/engine/enums/MessageType.md) — Message category and severity level.
+- [ModelLevelOfDetail](../docs/reference/engine/enums/ModelLevelOfDetail.md) — Controls the level of detail for `Class.Model|Models` in experiences with instance streaming enabled.
+- [ModelStreamingBehavior](../docs/reference/engine/enums/ModelStreamingBehavior.md) — Controls how `Class.Model|Models` are sent to clients in experiences with instance streaming enabled.
+- [ModelStreamingMode](../docs/reference/engine/enums/ModelStreamingMode.md) — Controls stream in and out behavior of a model.
+- [ModerationResultLabel](../docs/reference/engine/enums/ModerationResultLabel.md) — Identifies the policy category a moderation violation falls under.
+- [ModerationStatus](../docs/reference/engine/enums/ModerationStatus.md) — Indicates the moderation review state of an avatar outfit or asset.
+- [ModifierKey](../docs/reference/engine/enums/ModifierKey.md) — Identifies a keyboard modifier key for use with `Class.InputObject:IsModifierKeyDown()`.
+- [MouseBehavior](../docs/reference/engine/enums/MouseBehavior.md) — Sets the user's mouse behavior.
+- [MoveState](../docs/reference/engine/enums/MoveState.md) — Represents the state of a `Class.SkateboardPlatform`.
+- [MuteState](../docs/reference/engine/enums/MuteState.md) — Describes whether a voice chat participant's microphone is actively transmitting audio.
+- [NameOcclusion](../docs/reference/engine/enums/NameOcclusion.md) — The NameOcclusion Enum is used to set the `Class.Humanoid.NameOcclusion` property.
+- [NegateOperationHiddenHistory](../docs/reference/engine/enums/NegateOperationHiddenHistory.md) — Records the CSG combination operation — Union or Intersection — that previously merged multiple `Class.NegateOperation` parts, allowing the engine to restore th
+- [NetworkOwnership](../docs/reference/engine/enums/NetworkOwnership.md) — Defines how simulation authority is determined for the Network Ownership Unit/Mechanism this part is attached to.
+- [NetworkStatus](../docs/reference/engine/enums/NetworkStatus.md) — Describes the device's current network reachability state as reported by `ConnectivityService`.
+- [NoiseType](../docs/reference/engine/enums/NoiseType.md) — Specifies the noise algorithm used by a `Noise` instance's `NoiseType` property.
+- [NormalId](../docs/reference/engine/enums/NormalId.md) — The NormalId Enum sets which side/face of a Part is used.
+- [OrientationAlignmentMode](../docs/reference/engine/enums/OrientationAlignmentMode.md) — The OrientationAlignmentMode Enum is used to select the number of `Class.Attachment|Attachments` used in an alignment.
+- [OrthographicMode](../docs/reference/engine/enums/OrthographicMode.md) — Sets which screen axis `Class.Camera.OrthographicSize|OrthographicSize` is applied to.
+- [OutfitSource](../docs/reference/engine/enums/OutfitSource.md) — Filters which outfits are returned by `Class.AvatarEditorService:GetOutfitsAsync()` based on how they were obtained.
+- [OutfitType](../docs/reference/engine/enums/OutfitType.md) — Categorizes a saved player outfit by its content type, used to filter or specify outfit type in `Class.AvatarEditorService` methods.
+- [OutputLayoutMode](../docs/reference/engine/enums/OutputLayoutMode.md) — Specifies the orientation of the Output panel in Roblox Studio.
+- [OverrideMouseIconBehavior](../docs/reference/engine/enums/OverrideMouseIconBehavior.md) — Overrides the behavior of the mouse icon to either force that it is always shown or force that it is always hidden.
+- [PackagePermission](../docs/reference/engine/enums/PackagePermission.md) — Indicates the current user's or group roleset's permission to the package.
+- [ParticleEmitter2DEmissionMode](../docs/reference/engine/enums/ParticleEmitter2DEmissionMode.md) — Determines the region of a `Class.ParticleEmitter2D` object's parent `Class.GuiObject` that particles emit from.
+- [ParticleEmitterShape](../docs/reference/engine/enums/ParticleEmitterShape.md) — Specifies the geometric shape from which a particle emitter emits particles.
+- [ParticleEmitterShapeInOut](../docs/reference/engine/enums/ParticleEmitterShapeInOut.md) — Controls the direction particles travel when emitted from a shaped `Class.ParticleEmitter`.
+- [ParticleEmitterShapeStyle](../docs/reference/engine/enums/ParticleEmitterShapeStyle.md) — Controls whether a `Class.ParticleEmitter` emits particles from the surface or the volume of its shape.
+- [ParticleFlipbookLayout](../docs/reference/engine/enums/ParticleFlipbookLayout.md) — Determines the layout of the flipbook texture.
+- [ParticleFlipbookMode](../docs/reference/engine/enums/ParticleFlipbookMode.md) — Determines the type of the flipbook animation.
+- [ParticleFlipbookTextureCompatible](../docs/reference/engine/enums/ParticleFlipbookTextureCompatible.md) — Indicates whether a `Class.ParticleEmitter`'s flipbook texture dimensions are compatible with the selected flipbook layout.
+- [ParticleOrientation](../docs/reference/engine/enums/ParticleOrientation.md) — Specifies how a particle's rendered geometry is oriented.
+- [PartType](../docs/reference/engine/enums/PartType.md) — Controls the `Class.Part.Shape` of an object.
+- [PathfindingUseImprovedSearch](../docs/reference/engine/enums/PathfindingUseImprovedSearch.md) — Controls whether `Class.PathfindingService` uses an improved search algorithm.
+- [PathStatus](../docs/reference/engine/enums/PathStatus.md) — The success of a `Class.Path` generated by `Class.PathfindingService`.
+- [PathWaypointAction](../docs/reference/engine/enums/PathWaypointAction.md) — Describes the action to take when a `Datatype.PathWaypoint` is reached.
+- [PeoplePageLayout](../docs/reference/engine/enums/PeoplePageLayout.md)
+- [PermissionLevelShown](../docs/reference/engine/enums/PermissionLevelShown.md) — Used to set the highest permission level that APIs have to have in order to be shown in the Object Browser.
+- [PhysicalConstraintType](../docs/reference/engine/enums/PhysicalConstraintType.md) — Specifies the type of physical joint created when importing a rigged asset.
+- [PhysicsSteppingMethod](../docs/reference/engine/enums/PhysicsSteppingMethod.md) — Controls how the physics engine advances simulation time for assemblies in a `Class.Workspace`.
+- [Platform](../docs/reference/engine/enums/Platform.md) — Host operating system of the client.
+- [PlaybackState](../docs/reference/engine/enums/PlaybackState.md) — Describes the current state of a `Class.Tween` in its `Class.Tween.PlaybackState` property.
+- [PlayerActions](../docs/reference/engine/enums/PlayerActions.md) — References a movement action taken by a player.
+- [PlayerCharacterDestroyBehavior](../docs/reference/engine/enums/PlayerCharacterDestroyBehavior.md) — Controls destruction behavior when a player character is removed.
+- [PlayerChatType](../docs/reference/engine/enums/PlayerChatType.md) — Determines the style of a chat message.
+- [PlayerDeviceTrustDecision](../docs/reference/engine/enums/PlayerDeviceTrustDecision.md) — The decision that `Class.IntegrityService.EvaluatePlayerDeviceTrust` returns for a player.
+- [PlayerDeviceTrustLevel](../docs/reference/engine/enums/PlayerDeviceTrustLevel.md) — The trust level of a player's device.
+- [PlayerExitReason](../docs/reference/engine/enums/PlayerExitReason.md) — An enum that specifies the reason for **Players.PlayerRemoving** signal.
+- [PlayerPlatformActivationStatus](../docs/reference/engine/enums/PlayerPlatformActivationStatus.md) — Describes whether a player is new, active, lapsed, or reactivated on Roblox.
+- [PlayerPlatformSpenderStatus](../docs/reference/engine/enums/PlayerPlatformSpenderStatus.md) — Describes a player's platform-wide spender status bucket.
+- [PlayerPresence](../docs/reference/engine/enums/PlayerPresence.md) — Indicates whether a player's device has finished loading the experience.
+- [PluginConnectionTargetType](../docs/reference/engine/enums/PluginConnectionTargetType.md) — Describes the data model type that the remote end of a `Class.PluginConnection` runs in.
+- [PoseEasingDirection](../docs/reference/engine/enums/PoseEasingDirection.md) — Used exclusively by Pose.EasingDirection to specify direction of the EasingStyle curve.
+- [PoseEasingStyle](../docs/reference/engine/enums/PoseEasingStyle.md) — Specifies the interpolation curve used when blending between keyframe `Class.Pose|Poses` in a `Class.KeyframeSequence`.
+- [PositionAlignmentMode](../docs/reference/engine/enums/PositionAlignmentMode.md) — The PositionAlignmentMode Enum is used to select the number of `Class.Attachment|Attachments` used in an alignment.
+- [PredictionMode](../docs/reference/engine/enums/PredictionMode.md) — Enum used with `Class.RunService:SetPredictionMode()` to define the prediction mode for the instance.
+- [PredictionStatus](../docs/reference/engine/enums/PredictionStatus.md) — Enum used with `Class.RunService:GetPredictionStatus()` to check the status of a specific instance.
+- [PredictiveStreamingMode](../docs/reference/engine/enums/PredictiveStreamingMode.md) — Used with `Class.Workspace.PredictiveStreamingMode` to control whether the engine streams instances predictively.
+- [PreferredInput](../docs/reference/engine/enums/PreferredInput.md) — This enum is used with `Class.UserInputService.PreferredInput` to indicate the primary input type a player is likely using.
+- [PreferredTextSize](../docs/reference/engine/enums/PreferredTextSize.md) — This enum is used with `Class.GuiService.PreferredTextSize` to indicate the player's preferred text size.
+- [PrimitiveType](../docs/reference/engine/enums/PrimitiveType.md) — Identifies the base primitive shape of a `Class.BasePart` node within a CSG operation graph.
+- [ProductLocationRestriction](../docs/reference/engine/enums/ProductLocationRestriction.md) — Specifies the purchase locations permitted for an avatar item.
+- [ProductPurchaseChannel](../docs/reference/engine/enums/ProductPurchaseChannel.md) — Enum which works with `Class.MarketplaceService` to represent how the user acquired the developer product.
+- [ProductPurchaseDecision](../docs/reference/engine/enums/ProductPurchaseDecision.md) — The `ProductPurchaseDecisionEnum` works with `Class.MarketplaceService` to indicate the status of the sale of developer products.
+- [ProjectionType](../docs/reference/engine/enums/ProjectionType.md) — Chooses between perspective and orthographic cameras.
+- [PromptCreateAssetResult](../docs/reference/engine/enums/PromptCreateAssetResult.md) — Describes the result of a `Class.AvatarCreationService:PromptCreateAvatarAssetAsync()` call.
+- [PromptCreateAvatarResult](../docs/reference/engine/enums/PromptCreateAvatarResult.md) — Result codes returned by `Class.AvatarCreationService:PromptCreateAvatarAsync()` indicating whether avatar creation succeeded or why it failed.
+- [PromptCreateOutfitResult](../docs/reference/engine/enums/PromptCreateOutfitResult.md) — Result codes returned by `Class.AvatarCreationService:PromptCreateMakeupAsync()` that describe the overall makeup look creation outcome.
+- [PromptExperienceDetailsResult](../docs/reference/engine/enums/PromptExperienceDetailsResult.md) — Indicates how the player dismissed the experience details prompt shown by `Class.TeleportService:PromptExperienceDetailsAsync()`.
+- [PromptPublishAssetResult](../docs/reference/engine/enums/PromptPublishAssetResult.md) — Deprecated result enum for the `OpenPublishResultModal` event.
+- [PropertyStatus](../docs/reference/engine/enums/PropertyStatus.md) — Indicates the validation state of a property as displayed in Roblox Studio's Properties panel.
+- [ProximityPromptExclusivity](../docs/reference/engine/enums/ProximityPromptExclusivity.md) — Controls how a `Class.ProximityPrompt` competes with other prompts for screen visibility.
+- [ProximityPromptInputType](../docs/reference/engine/enums/ProximityPromptInputType.md) — Identifies the input method a player is using when a `Class.ProximityPrompt` is shown.
+- [ProximityPromptStyle](../docs/reference/engine/enums/ProximityPromptStyle.md) — Specifies the visual style of a `Class.ProximityPrompt`.
+- [PurchaseOption](../docs/reference/engine/enums/PurchaseOption.md) — Specifies the type of purchase option in a bulk purchase prompt.
+- [QualityLevel](../docs/reference/engine/enums/QualityLevel.md) — Controls the rendering quality of the game.
+- [R15CollisionType](../docs/reference/engine/enums/R15CollisionType.md) — Collision behavior type for a R15 character.
+- [RaycastFilterType](../docs/reference/engine/enums/RaycastFilterType.md) — Used in a `Datatype.RaycastParams` object to determine how its `Datatype.RaycastParams.FilterDescendantsInstances|FilterDescendantsInstances` list will be used.
+- [ReadCapturesFromGalleryResult](../docs/reference/engine/enums/ReadCapturesFromGalleryResult.md) — Describes the outcome of a `Class.CaptureService:ReadCapturesFromGalleryAsync()` call.
+- [ReceiptDecision](../docs/reference/engine/enums/ReceiptDecision.md) — `ReceiptDecision` works with `Class.MarketplaceService` to indicate the acknowledgement of receipts.
+- [ReceiptType](../docs/reference/engine/enums/ReceiptType.md) — `ReceiptType` is used to work with server-sided receipt processing.
+- [RecommendationActionType](../docs/reference/engine/enums/RecommendationActionType.md) — Describes the type of action a user took on a recommended item, used when logging action events via `Class.RecommendationService:LogActionEvent()`.
+- [RecommendationImpressionType](../docs/reference/engine/enums/RecommendationImpressionType.md) — Specifies the outcome of rendering a recommended item, passed to `Class.RecommendationService:LogImpressionEvent()` to indicate whether the item was shown to the user.
+- [RecommendationItemContentType](../docs/reference/engine/enums/RecommendationItemContentType.md) — Describes the content type of an item registered with `Class.RecommendationService`.
+- [RecommendationItemVisibility](../docs/reference/engine/enums/RecommendationItemVisibility.md) — Controls whether a registered recommendation item is publicly discoverable or restricted to private access.
+- [RecommendationPreferenceTargetType](../docs/reference/engine/enums/RecommendationPreferenceTargetType.md) — Identifies the kind of entity that a preference signal targets when logged via `Class.RecommendationService:LogPreferenceEvent()|LogPreferenceEvent()`.
+- [RecommendationPreferenceType](../docs/reference/engine/enums/RecommendationPreferenceType.md) — Identifies the type of preference action (follow, unfollow, mute, or unmute) passed to `Class.RecommendationService:LogPreferenceEvent()|LogPreferenceEvent()`.
+- [RejectCharacterDeletions](../docs/reference/engine/enums/RejectCharacterDeletions.md) — Controls whether the server rejects client attempts to delete player characters.
+- [RenderFidelity](../docs/reference/engine/enums/RenderFidelity.md) — Determines the level of detail that solid modeled and mesh parts will be shown in.
+- [RenderingCacheOptimizationMode](../docs/reference/engine/enums/RenderingCacheOptimizationMode.md) — Controls rendering cache optimization behavior.
+- [RenderPriority](../docs/reference/engine/enums/RenderPriority.md) — A list of standard reserved values in BindToRenderStep.
+- [ReplicateInstanceDestroySetting](../docs/reference/engine/enums/ReplicateInstanceDestroySetting.md) — Controls how `Instance:Destroy()` calls are replicated from server to clients.
+- [ReplicationMode](../docs/reference/engine/enums/ReplicationMode.md) — Used by `Class.Workspace.ReplicationFrequency` and `Class.Workspace.ReplicationThroughput`.
+- [ResamplerMode](../docs/reference/engine/enums/ResamplerMode.md) — Determines the image filtering used.
+- [ReservedHighlightId](../docs/reference/engine/enums/ReservedHighlightId.md) — Identifies the built-in reserved role assigned to a `Class.Highlight` via its `ReservedId` property.
+- [RestPose](../docs/reference/engine/enums/RestPose.md) — Determines how the initial joint rest pose is established when importing a rigged 3D model.
+- [ReverbType](../docs/reference/engine/enums/ReverbType.md) — The ReverbType Enum allows you to make audio in your game sound different, depending on what "area" the sounds are in.
+- [RibbonTool](../docs/reference/engine/enums/RibbonTool.md) — Identifies a Studio ribbon toolbar tool, used with `Class.Plugin:GetSelectedRibbonTool()` and `Class.Plugin:SelectRibbonTool()`.
+- [RollOffMode](../docs/reference/engine/enums/RollOffMode.md) — How `Class.Sound|Sounds` parented to a `Class.BasePart` or `Class.Attachment` attenuate (fade out) as the distance between the listener and the parent increases.
+- [RolloutState](../docs/reference/engine/enums/RolloutState.md) — A three-phase rollout state used to opt in or out of engine features.
+- [RotationOrder](../docs/reference/engine/enums/RotationOrder.md) — The order of rotation axes used for Euler angles encoding of rotations.
+- [RotationType](../docs/reference/engine/enums/RotationType.md) — Controls how a player character's body rotation is determined — relative to the camera direction or relative to the movement direction.
+- [RsvpStatus](../docs/reference/engine/enums/RsvpStatus.md) — Indicates a player's RSVP response to a Roblox experience event.
+- [RtlTextSupport](../docs/reference/engine/enums/RtlTextSupport.md) — Controls whether right-to-left text rendering is enabled for the experience.
+- [RunContext](../docs/reference/engine/enums/RunContext.md) — Controls the execution context of a `Class.Script`, determining whether it runs as server, client, plugin, or legacy container-based code.
+- [RunState](../docs/reference/engine/enums/RunState.md) — Specifies the current run state of Roblox Studio's simulation.
+- [RuntimeUndoBehavior](../docs/reference/engine/enums/RuntimeUndoBehavior.md) — Controls how `Class.ChangeHistoryService` records and handles undo history during a Studio playtest session.
+- [SafeAreaCompatibility](../docs/reference/engine/enums/SafeAreaCompatibility.md) — Describes how descendants of a `Class.ScreenGui` adapt to screens with cutouts.
+- [SalesTypeFilter](../docs/reference/engine/enums/SalesTypeFilter.md) — Filters catalog search results by sales type.
+- [SandboxedInstanceMode](../docs/reference/engine/enums/SandboxedInstanceMode.md) — Controls whether sandboxed instance mode (script capabilities) is enabled.
+- [SavedQualitySetting](../docs/reference/engine/enums/SavedQualitySetting.md) — Represents the user's saved graphics quality preference, stored in `Class.UserGameSettings.SavedQualityLevel`.
+- [SaveFilter](../docs/reference/engine/enums/SaveFilter.md) — Used by `Class.DataModel.SavePlace` to determine the type of save operation This enum determines which aspects of the current place are saved, based on the following options.
+- [ScaleType](../docs/reference/engine/enums/ScaleType.md) — Determines how an image (of a `Class.ImageLabel` or `Class.ImageButton`) is scaled.
+- [ScopeCheckResult](../docs/reference/engine/enums/ScopeCheckResult.md) — Indicates the outcome of an `ExperienceAuthService` scope-authorization request.
+- [ScreenInsets](../docs/reference/engine/enums/ScreenInsets.md) — Insets associated with various screen safe areas.
+- [ScreenOrientation](../docs/reference/engine/enums/ScreenOrientation.md) — The preference of in-game screen orientation on hand-held devices.
+- [ScreenshotCaptureResult](../docs/reference/engine/enums/ScreenshotCaptureResult.md) — Describes the result of a screenshot capture initiated by `Class.CaptureService:TakeScreenshotCaptureAsync()`.
+- [ScriptStoppedReason](../docs/reference/engine/enums/ScriptStoppedReason.md) — Describes why the debugger paused execution.
+- [ScriptVariableScope](../docs/reference/engine/enums/ScriptVariableScope.md) — Indicates the scope category of a variable returned by the debugger.
+- [ScrollBarInset](../docs/reference/engine/enums/ScrollBarInset.md) — This enum is used with `Class.ScrollingFrame.HorizontalScrollBarInset` and `Class.ScrollingFrame.VerticalScrollBarInset` to indicate whether the canvas should b
+- [ScrollingDirection](../docs/reference/engine/enums/ScrollingDirection.md) — This enum is used by `Class.ScrollingFrame.ScrollingDirection` to specify the direction(s) in which scrolling is allowed.
+- [SecurityCapability](../docs/reference/engine/enums/SecurityCapability.md) — Identifies a specific permission capability that a sandboxed script container may grant or restrict.
+- [SelectionBehavior](../docs/reference/engine/enums/SelectionBehavior.md) — Customization options for gamepad selection when `Class.GuiBase2d.SelectionGroup` is true.
+- [SelectionRenderMode](../docs/reference/engine/enums/SelectionRenderMode.md) — Controls how selected objects are highlighted in Roblox Studio.
+- [SelfViewPosition](../docs/reference/engine/enums/SelfViewPosition.md) — Defines the screen location of the current player's self view.
+- [SensorMode](../docs/reference/engine/enums/SensorMode.md) — Specifies whether a `Class.ControllerPartSensor` targets floor or ladder geometry, and which detection algorithm to use.
+- [SensorUpdateType](../docs/reference/engine/enums/SensorUpdateType.md) — Controls when a sensor recalculates its output properties.
+- [SerializationFormat](../docs/reference/engine/enums/SerializationFormat.md) — The format `Class.SerializationService:SerializeValue()` writes and `Class.SerializationService:DeserializeValue()` reads.
+- [ServiceVisibility](../docs/reference/engine/enums/ServiceVisibility.md) — Controls when a service is displayed in the Explorer window in Roblox Studio.
+- [Severity](../docs/reference/engine/enums/Severity.md) — Classifies the severity level of a Luau LSP diagnostic reported by a Script Analysis callback.
+- [ShowAdResult](../docs/reference/engine/enums/ShowAdResult.md) — Result codes returned by `Class.AdService:ShowRewardedVideoAdAsync()` indicating whether a rewarded video ad completed successfully or why it did not.
+- [SignalBehavior](../docs/reference/engine/enums/SignalBehavior.md) — Determines when the engine resumes event handlers.
+- [SizeConstraint](../docs/reference/engine/enums/SizeConstraint.md) — Used to constrain the scale of a GUI object.
+- [SlimTintMode](../docs/reference/engine/enums/SlimTintMode.md) — Determines the color-coding mode used by the SLIM debug tint overlay in the Developer Console.
+- [SlimTranscoderStatus](../docs/reference/engine/enums/SlimTranscoderStatus.md) — Describes the backend transcoding state of a SLIM model, from upload through transcoding to success or failure.
+- [SolverConvergenceMetricType](../docs/reference/engine/enums/SolverConvergenceMetricType.md) — Specifies the metric used to identify the least-converged constraint when visualizing physics solver convergence.
+- [SolverConvergenceVisualizationMode](../docs/reference/engine/enums/SolverConvergenceVisualizationMode.md) — Controls whether and at what granularity the physics solver's convergence quality is overlaid as a debug visualization in Studio.
+- [SortDirection](../docs/reference/engine/enums/SortDirection.md) — Controls whether results are ordered from lowest to highest or from highest to lowest.
+- [SortOrder](../docs/reference/engine/enums/SortOrder.md) — Used by `Class.UIGridStyleLayout.SortOrder` to order the elements in the layout.
+- [StartCorner](../docs/reference/engine/enums/StartCorner.md) — Used by `Class.UIGridLayout.StartCorner` to decide where the first element is placed.
+- [StateObjectFieldType](../docs/reference/engine/enums/StateObjectFieldType.md) — Identifies the data type of a field in a deprecated `StateObject`; all values are deprecated and the enum is retained only for backward compatibility.
+- [Status](../docs/reference/engine/enums/Status.md) — This enum was used with the unfinished `Class.Status` library.
+- [StepFrequency](../docs/reference/engine/enums/StepFrequency.md) — Enum used with `Class.RunService:BindToSimulation()` to indicate the frequency at which the bound function is called.
+- [StreamingIntegrityMode](../docs/reference/engine/enums/StreamingIntegrityMode.md) — Determines how a user's client should handle not having enough content streamed in.
+- [StreamingPauseMode](../docs/reference/engine/enums/StreamingPauseMode.md) — Determines how a client should handle not having enough content streamed in to continue playing properly.
+- [StreamOutBehavior](../docs/reference/engine/enums/StreamOutBehavior.md) — Determines how content is streamed out from `Class.Player` clients.
+- [StrokeSizingMode](../docs/reference/engine/enums/StrokeSizingMode.md) — Used by `Class.UIStroke.StrokeSizingMode` to determine whether the stroke's `Class.UIStroke.Thickness|Thickness` will be measured in pixels or be relative to the parent.
+- [StudioCaptureBufferStatus](../docs/reference/engine/enums/StudioCaptureBufferStatus.md)
+- [StudioCaptureScreenshotFormat](../docs/reference/engine/enums/StudioCaptureScreenshotFormat.md) — Specifies the pixel format of the image buffer stored in a `Class.StudioScreenshotCapture` object.
+- [StudioPlaceUpdateFailureReason](../docs/reference/engine/enums/StudioPlaceUpdateFailureReason.md) — Describes why a place publish or update operation failed in Roblox Studio.
+- [StudioScriptEditorColorCategories](../docs/reference/engine/enums/StudioScriptEditorColorCategories.md) — Color categories used to theme the Script Editor in Roblox Studio.
+- [StudioScriptEditorColorPresets](../docs/reference/engine/enums/StudioScriptEditorColorPresets.md) — Specifies a script editor syntax-color preset in Roblox Studio.
+- [StudioStyleGuideColor](../docs/reference/engine/enums/StudioStyleGuideColor.md) — An enum that lists color roles used by Studio themes, passed to `Class.StudioTheme:GetColor()` to retrieve the correct theme color for a given UI element in a plugin.
+- [StudioStyleGuideModifier](../docs/reference/engine/enums/StudioStyleGuideModifier.md) — Specifies the interaction state of a Roblox Studio interface element.
+- [Style](../docs/reference/engine/enums/Style.md) — The Style Enum is used to set what style of supports the `Class.TrussPart` has.
+- [SubscriptionExpirationReason](../docs/reference/engine/enums/SubscriptionExpirationReason.md) — Describes the reason a user's subscription has expired.
+- [SubscriptionPaymentStatus](../docs/reference/engine/enums/SubscriptionPaymentStatus.md) — Describes the payment outcome for a single entry in a user's subscription payment history.
+- [SubscriptionPeriod](../docs/reference/engine/enums/SubscriptionPeriod.md) — Describes the billing period for a `Class.MarketplaceService` subscription product.
+- [SubscriptionState](../docs/reference/engine/enums/SubscriptionState.md) — Describes the current subscription state of a user's in-experience subscription product.
+- [SurfaceConstraint](../docs/reference/engine/enums/SurfaceConstraint.md) — This item is deprecated and is replaced by the `Enum.SurfaceType` enum.
+- [SurfaceGuiSizingMode](../docs/reference/engine/enums/SurfaceGuiSizingMode.md) — Used by `Class.SurfaceGui.SizingMode` to control the sizing behavior of a `Class.SurfaceGui`.
+- [SurfaceType](../docs/reference/engine/enums/SurfaceType.md) — Used to determine how a surface should be displayed on a part and how automatic surface joints should behave.
+- [SwipeDirection](../docs/reference/engine/enums/SwipeDirection.md) — The direction that a user is swiping on their touch screen.
+- [TableMajorAxis](../docs/reference/engine/enums/TableMajorAxis.md) — Used by `Class.UITableLayout.MajorAxis` to decide whether direct siblings are rows or columns.
+- [TeamCreateErrorState](../docs/reference/engine/enums/TeamCreateErrorState.md) — Indicates the outcome of a Team Create place-upload attempt, as reported by the `TeamCreateErrorStatus` event on `TeamCreatePublishService`.
+- [Technology](../docs/reference/engine/enums/Technology.md) — Enum used by `Class.Lighting.Technology` to represent the different lighting systems available for rendering the 3D world.
+- [TeleportMethod](../docs/reference/engine/enums/TeleportMethod.md) — Identifies which `Class.TeleportService` API method initiated a teleport.
+- [TeleportResult](../docs/reference/engine/enums/TeleportResult.md) — Describes the result of a teleport.
+- [TeleportState](../docs/reference/engine/enums/TeleportState.md) — Determines the current teleportation state of a player.
+- [TeleportType](../docs/reference/engine/enums/TeleportType.md) — Determines the type of teleport destination for a `Class.TeleportService` teleport call.
+- [TerrainAcquisitionMethod](../docs/reference/engine/enums/TerrainAcquisitionMethod.md) — Describes how terrain in a place was originally created or last substantially modified.
+- [TerrainFace](../docs/reference/engine/enums/TerrainFace.md) — Identifies which face direction of a terrain voxel a `Class.TerrainDetail` object overrides.
+- [TestCaseStatus](../docs/reference/engine/enums/TestCaseStatus.md) — How a test ended in a run started by `Class.TestService:RunTestsAsync()`.
+- [TestRunStatus](../docs/reference/engine/enums/TestRunStatus.md) — The outcome of a run started by `Class.TestService:RunTestsAsync()`.
+- [TextChannelDisplayMode](../docs/reference/engine/enums/TextChannelDisplayMode.md) — Determines which text channels the default chat window displays.
+- [TextChatCommandMatchMode](../docs/reference/engine/enums/TextChatCommandMatchMode.md) — How `Class.TextChatCommand` compares a message to its aliases.
+- [TextChatMessageStatus](../docs/reference/engine/enums/TextChatMessageStatus.md) — Indicates the status of a `Class.TextChatMessage`.
+- [TextDirection](../docs/reference/engine/enums/TextDirection.md) — Controls the base text rendering direction for `Class.TextLabel`, `Class.TextButton`, and `Class.TextBox` instances.
+- [TextFilterContext](../docs/reference/engine/enums/TextFilterContext.md) — Indicates whether text submitted to `Class.TextService:FilterStringAsync()` or `Class.TextService:FilterAndTranslateStringAsync()` is intended for a public or p
+- [TextTruncate](../docs/reference/engine/enums/TextTruncate.md) — Controls the truncation of text when using the `TextTruncate` property.
+- [TextureMode](../docs/reference/engine/enums/TextureMode.md) — Describes how the texture of a `Class.Trail` or `Class.Beam` behaves.
+- [TextureQueryType](../docs/reference/engine/enums/TextureQueryType.md) — Used to get memory information about textures.
+- [TextXAlignment](../docs/reference/engine/enums/TextXAlignment.md) — Determines horizontal alignment of text.
+- [TextYAlignment](../docs/reference/engine/enums/TextYAlignment.md) — Determines vertical alignment of text.
+- [ThreadPoolConfig](../docs/reference/engine/enums/ThreadPoolConfig.md) — Thread pooling scheme for the task scheduler.
+- [ThrottlingPriority](../docs/reference/engine/enums/ThrottlingPriority.md) — Amount of throttling to apply.
+- [ThumbnailSize](../docs/reference/engine/enums/ThumbnailSize.md) — Describes the pixel resolution of a user thumbnail returned by `Class.Players:GetUserThumbnailAsync()`.
+- [ThumbnailType](../docs/reference/engine/enums/ThumbnailType.md) — Describes the type of user thumbnail returned by `Class.Players:GetUserThumbnailAsync()`.
+- [TickCountSampleMethod](../docs/reference/engine/enums/TickCountSampleMethod.md) — Controls the precision and performance trade-off used when sampling the current time.
+- [TonemapperPreset](../docs/reference/engine/enums/TonemapperPreset.md) — Controls which tone-mapping algorithm `Class.ColorGradingEffect` applies to the rendered scene.
+- [TopBottom](../docs/reference/engine/enums/TopBottom.md) — Sets where the object is on the side of its parent.
+- [TouchCameraMovementMode](../docs/reference/engine/enums/TouchCameraMovementMode.md) — Changes the touch camera movement mode currently in-use by the client using a TouchEnabled device.
+- [TouchMovementMode](../docs/reference/engine/enums/TouchMovementMode.md) — The movement mode used by a client with a TouchEnabled device.
+- [TrackerError](../docs/reference/engine/enums/TrackerError.md) — Status and error codes reported by the face-tracking subsystem through the `TrackerError` events on `RTAnimationTracker` and `FaceAnimatorService`.
+- [TrackerExtrapolationFlagMode](../docs/reference/engine/enums/TrackerExtrapolationFlagMode.md) — Controls how the face-tracking pipeline extrapolates animation data between camera frames on the `TrackerLodController`.
+- [TrackerFaceTrackingStatus](../docs/reference/engine/enums/TrackerFaceTrackingStatus.md) — Describes the current state of face tracking for the device camera used by `FaceAnimatorService`.
+- [TrackerLodFlagMode](../docs/reference/engine/enums/TrackerLodFlagMode.md) — Controls whether a real-time face-tracker feature (audio or video) is forced on, forced off, or left to the automatic LOD system.
+- [TrackerLodValueMode](../docs/reference/engine/enums/TrackerLodValueMode.md) — Controls how the video LOD level is selected for the face-tracking pipeline in `TrackerLodController`.
+- [TrackerMode](../docs/reference/engine/enums/TrackerMode.md) — Describes the combination of input sources an `RTAnimationTracker` is currently using to drive animation.
+- [TrackerPromptEvent](../docs/reference/engine/enums/TrackerPromptEvent.md) — Indicates the type of prompt fired by the face tracker when a runtime condition requires user attention.
+- [TrackerType](../docs/reference/engine/enums/TrackerType.md) — Specifies the type of motion tracking that an `RTAnimationTracker` performs.
+- [TriStateBoolean](../docs/reference/engine/enums/TriStateBoolean.md) — A three-state boolean enumeration used by `Class.PolicyService` to represent a value that is explicitly `True`, explicitly `False`, or not yet resolved (`Unknown`).
+- [TweenStatus](../docs/reference/engine/enums/TweenStatus.md) — The completion status of a `Class.GuiObject` tween function.
+- [UIBlurStrength](../docs/reference/engine/enums/UIBlurStrength.md) — The intensity of a `Class.UIBlur` effect.
+- [UICaptureMode](../docs/reference/engine/enums/UICaptureMode.md) — Used to determine what UI elements should be captured with `Class.CaptureService`.
+- [UIDragDetectorBoundingBehavior](../docs/reference/engine/enums/UIDragDetectorBoundingBehavior.md) — Used with `Class.UIDragDetector` to determine bounding behavior of the dragged UI object when `Class.UIDragDetector.BoundingUI` is set.
+- [UIDragDetectorDragRelativity](../docs/reference/engine/enums/UIDragDetectorDragRelativity.md) — Used with `Class.DragDetector` to set the paradigm which defines the relativity of inputs/outputs from a custom drag function.
+- [UIDragDetectorDragSpace](../docs/reference/engine/enums/UIDragDetectorDragSpace.md) — Used with `Class.DragDetector` to set the paradigm which defines the space of inputs/outputs from a custom drag function.
+- [UIDragDetectorDragStyle](../docs/reference/engine/enums/UIDragDetectorDragStyle.md) — Used with `Class.UIDragDetector` as the paradigm to generate proposed motion, given a stream of input position vectors.
+- [UIDragDetectorResponseStyle](../docs/reference/engine/enums/UIDragDetectorResponseStyle.md) — Describes how the clicked `Class.GuiObject` will be treated once the desired motion has been calculated.
+- [UIDragSpeedAxisMapping](../docs/reference/engine/enums/UIDragSpeedAxisMapping.md) — Used with `Class.UIDragDetector.UIDragSpeedAxisMapping` to determine the **X**/**Y** dimension dragging speeds.
+- [UIFlexAlignment](../docs/reference/engine/enums/UIFlexAlignment.md) — In a `Class.UIListLayout` flex layout, specifies how to distribute extra space in the parent container.
+- [UIFlexMode](../docs/reference/engine/enums/UIFlexMode.md) — Used with `Class.UIFlexItem.FlexMode` to define how the parent `Class.GuiObject` grows or shrinks.
+- [UITheme](../docs/reference/engine/enums/UITheme.md) — Deprecated Studio UI color theme (`Light` or `Dark`).
+- [UploadCaptureResult](../docs/reference/engine/enums/UploadCaptureResult.md) — Describes the outcome of a `Class.CaptureService:UploadCaptureAsync()` call.
+- [UserAcquisitionSource](../docs/reference/engine/enums/UserAcquisitionSource.md) — Describes how a player first found the current experience.
+- [UserCFrame](../docs/reference/engine/enums/UserCFrame.md) — Determines what body part is being tracked by a VR device, and what its `Datatype.CFrame` actually is.
+- [UserInputState](../docs/reference/engine/enums/UserInputState.md) — This enum describes the state of an input that is currently or was recently performed.
+- [UserInputType](../docs/reference/engine/enums/UserInputType.md) — Describes the type of a user input event.
+- [UserNewReturningStatus](../docs/reference/engine/enums/UserNewReturningStatus.md) — Describes whether a player is new to the current experience or has played it before.
+- [VelocityConstraintMode](../docs/reference/engine/enums/VelocityConstraintMode.md) — The velocity constraint mode property controls how the linear velocity of the attachment(s) is constrained.
+- [VerifiedLevel](../docs/reference/engine/enums/VerifiedLevel.md) — Specifies the level of player verification required by `Class.Player:IsVerified()`.
+- [VerticalAlignment](../docs/reference/engine/enums/VerticalAlignment.md) — Used by `Class.UIGridStyleLayout.VerticalAlignment` to align the layout vertically within its parent.
+- [VerticalScrollBarPosition](../docs/reference/engine/enums/VerticalScrollBarPosition.md) — This enum is used for `Class.ScrollingFrame.VerticalScrollBarPosition` to indicate vertical scroll bar positioning.
+- [VibrationMotor](../docs/reference/engine/enums/VibrationMotor.md) — Describes various types of haptic motor sizes and locations.
+- [VideoCaptureResult](../docs/reference/engine/enums/VideoCaptureResult.md) — Indicates whether a video capture session ended successfully or the reason it was interrupted.
+- [VideoCaptureStartedResult](../docs/reference/engine/enums/VideoCaptureStartedResult.md) — Describes the outcome of a video capture start request made through `Class.CaptureService`.
+- [VideoDeviceCaptureQuality](../docs/reference/engine/enums/VideoDeviceCaptureQuality.md) — Specifies the capture resolution and frame rate used by a `VideoDeviceInput` when reading from a camera device.
+- [VideoError](../docs/reference/engine/enums/VideoError.md) — Indicates the result of a video operation in the engine's video subsystem.
+- [VideoSampleSize](../docs/reference/engine/enums/VideoSampleSize.md) — The size of textures produced by `Class.VideoSampler`.
+- [ViewMode](../docs/reference/engine/enums/ViewMode.md) — Controls which debug rendering visualization overlay is displayed in the Studio viewport via `Class.RenderSettings.ViewMode`.
+- [VirtualCursorMode](../docs/reference/engine/enums/VirtualCursorMode.md) — Enables Virtual Cursor mode within an experience.
+- [VirtualInputMode](../docs/reference/engine/enums/VirtualInputMode.md) — Describes the current operational state of a `Class.VirtualInputManager`.
+- [VoiceChatDistanceAttenuationType](../docs/reference/engine/enums/VoiceChatDistanceAttenuationType.md) — Enum used for preset distance attenuation curve options in the default voice chat setup.
+- [VoiceChatState](../docs/reference/engine/enums/VoiceChatState.md) — Describes the connection state of a local player's voice chat session.
+- [VoiceControlPath](../docs/reference/engine/enums/VoiceControlPath.md) — Identifies which leg of a voice chat control-plane operation is being reported.
+- [VolumetricAudio](../docs/reference/engine/enums/VolumetricAudio.md) — Controls how the engine renders volumetric audio effects.
+- [VRComfortSetting](../docs/reference/engine/enums/VRComfortSetting.md) — Named presets for VR comfort assists such as vignette, smooth rotation, and third-person follow camera.
+- [VRControllerModelMode](../docs/reference/engine/enums/VRControllerModelMode.md) — Controls whether and how the player's VR hand controller models are rendered in an experience.
+- [VRLaserPointerMode](../docs/reference/engine/enums/VRLaserPointerMode.md) — Specifies the display mode of the VR laser pointer used to interact with the user interface.
+- [VRScaling](../docs/reference/engine/enums/VRScaling.md) — Controls whether `Class.VRService` automatically adjusts the perceived scale of the world in VR to match the player's avatar size.
+- [VRSessionState](../docs/reference/engine/enums/VRSessionState.md) — The lifecycle state of the active VR session, as reported by the `VRSessionState` property of `Class.VRService`.
+- [VRTouchpad](../docs/reference/engine/enums/VRTouchpad.md) — Used to universally identify a VR touchpad that is used by either the left, or right hand.
+- [VRTouchpadMode](../docs/reference/engine/enums/VRTouchpadMode.md) — Used to identify the behavior of a specified VR touchpad.
+- [WaterDirection](../docs/reference/engine/enums/WaterDirection.md) — This Enum was once used to set the direction of `Class.Terrain` water.
+- [WaterForce](../docs/reference/engine/enums/WaterForce.md) — The WaterForce Enum is used to work with `Class.Terrain` water cells.
+- [WebStreamClientState](../docs/reference/engine/enums/WebStreamClientState.md) — WebStreamClientState indicates the current state of a WebStreamClient object.
+- [WebStreamClientType](../docs/reference/engine/enums/WebStreamClientType.md) — Specifies what type of streaming to use when creating a `Class.WebStreamClient`.
+- [WeldConstraintPreserve](../docs/reference/engine/enums/WeldConstraintPreserve.md) — Controls which `Class.WeldConstraint|WeldConstraints` are included in the recommendation table returned by `Class.GeometryService:CalculateConstraintsToPreserve()`.
+- [WhenUserFirstPlayed](../docs/reference/engine/enums/WhenUserFirstPlayed.md) — Describes when a player first played the current experience, represented as a bucket.
+- [WhisperChatPrivacyMode](../docs/reference/engine/enums/WhisperChatPrivacyMode.md) — Describes which other players a player allows to initiate a whisper (direct) chat with them in an experience.
+- [WrapLayerAutoSkin](../docs/reference/engine/enums/WrapLayerAutoSkin.md) — Controls how automatic bone weight transfer from the body is applied to a `Class.WrapLayer` accessory's mesh.
+- [WrapLayerDebugMode](../docs/reference/engine/enums/WrapLayerDebugMode.md) — The Studio-only property for quickly visualizing and debugging meshes with inner cage and outer cages.
+- [WrapTargetDebugMode](../docs/reference/engine/enums/WrapTargetDebugMode.md) — The Studio-only property for quickly visualizing and debugging meshes with only outer cages.
+- [ZIndexBehavior](../docs/reference/engine/enums/ZIndexBehavior.md) — Used by `Class.LayerCollector.ZIndexBehavior` to control how the `Class.GuiObject.ZIndex` property behaves for descendants.
